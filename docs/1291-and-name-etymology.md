@@ -34,7 +34,7 @@ Dokumento tekste *Loke* ir *Dames* pakartotinai priskiriami Donzare ir Megowe ž
 | 1252-07-29 | **Megowwe / Megouwe** | Bezzenbergerio originalo skaitymas / Herder-Institut transkripcija to paties pergamento. |
 | 1252 m. rugpjūtis | **Megowe** | Vyskupo atsakomojo akto XIV a. vokiško vertimo tradicija; Herder antraštė 08-01, Salys/Bunge 08-12, teksto dienos skaitmens nėra. |
 | 1253-04-04 | **Megowe** | Du atskiri susiję aktai: Bauer020 (vyskupo) ir erg0205 (ordino pusės); skirtingos kopijų tradicijos. |
-| 1253-07-20 | **Megowe / Megowen** | Bauer024 lotyniškas aktas: Megowe; Bauer025 vokiško vertimo tradicija: Megowen. |
+| 1253-07-20 | **Megowe / Megowen** | Bauer024 lotyniškas aktas: Megowe; Bauer025 pagrindinis vokiško teksto skaitymas: Megowen, variantų liudijimas C: Megowe. |
 | 1291-01-06 | **Megowe** | Lotyniškas tekstas, kurio leidimo pagrindas – XVI a. pradžios kopialinė knyga. |
 
 **Megowen** paliudyta Bauer025 vokiškoje XIV a. vertimo tradicijoje. Tai dokumentinis liudijimas per vėlyvesnį vertimą, ne XIII a. lotyniško originalo tiesioginė rašyba.
