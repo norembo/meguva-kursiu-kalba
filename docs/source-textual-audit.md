@@ -7,8 +7,8 @@ Projektas turi atskirti dokumento originalą, kritinio leidimo tekstą, vėlyvą
 ## 1. 1252 m. liepos 29 d. forma
 
 - Herder-Institut, erg0203, nurodo originalų pergamentą ir transkribuoja **Megouwe**: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
-- A. Salys, *Die žemaitischen Mundarten* (1930), p. 150, cituodamas Bunge Urkundenbuch I, p. 295, pateikia **Negouwe**.
-- Šiuo metu tai yra dviejų publikuotų teksto pateikimų neatitikimas. Originalaus pergamento vaizdo / kritinio aparato patikra būtina prieš nusprendžiant, ar tai M/N raidės perskaitymo, spaudos ar redakcinio varianto klausimas.
+- A. Salys, *Die žemaitischen Mundarten* (1930), p. 245–246, pastaboje apie Bunge *UB I*, Nr. 236, sp. 295, aiškiai rašo, kad Bunge spaudinyje yra klaida **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**.
+- Taigi M/N klausimas išspręstas pagal Salio nurodytą originalo patikrą: originalo pradžia **M-**, ne **N-**. Herder-Institut **Megouwe** ir Salio **Megowwe** skirtumas (uw / ww) dar tikrintinas pagal pergamento vaizdą.
 
 ## 2. 1252 m. vyskupo atsakomojo akto data
 
@@ -22,17 +22,19 @@ Projektas turi atskirti dokumento originalą, kritinio leidimo tekstą, vėlyvą
 - **Bauer025**: Kuršo vyskupo atsakomasis aktas; tekstas remiasi XIV a. vokišku vertimu iš Goldingeno kopialinės knygos. Jame randama Megowen ir Palanghen: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1
 - Tai atskiri susiję aktai. Bauer025 vokiškos formos nėra tiesioginė lotyniško originalo transkripcija.
 
-## 4. Salio etimologinė hipotezė
+## 4. Salio analizė: galūnė ir etimologijos ribos
 
-Salys teigia, kad Megouwe / Megowe / Megowen rašybos variantuose atpažįstama lietuvių vietovardžiams būdinga priesaga **-uva**; šaknies balsio kokybę jis siūlo lyginti su Mēgalis vietovardžiu. Jis taip pat remiasi Bezzenbergerio argumentu, kad Megowe negalima tapatinti su Mēgaliai prie Klaipėdos.
+Svarbi ankstesnės projekto versijos korekcija: **Salys nesiūlo paprastos -uva priesagos analizės**. Jis teigia, kad Megowe galūnė pagal formą gali būti lyginama su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua (1930, p. 245–246). Jis aiškiai pažymi, kad šių galūnių aiškinimas kaip „vandenys“ yra aksioma, kuriai trūksta įrodymo.
 
-Tai yra mokslininko etimologinė analizė, o ne pirminio dokumento reikšmės paaiškinimas. Kol nepatikrintas Bezzenbergerio darbas, Salio išvada registruojama kaip hipotezė, o ne kaip įrodyta etimologija.
+Salys taip pat atskiria Mėguvos vardą nuo Megallen / Mėgaliai prie Klaipėdos: jo manymu, dabartinio Megallen vardo istorinė forma ir garsų raida neleidžia jo sutapatinti su Megowe. Jis rašo, kad Megowe priskyrimas lietuvių, o ne latvių kalbai nėra būtinas, bet yra bent jau galimas.
+
+Tai nėra galutinė Mėguvos šaknies etimologija. Salys atmeta kai kuriuos ankstesnius aiškinimus, bet nepateikia patikimos šaknies reikšmės. Todėl projekte **-uva** nelaikoma Salio išvada, o Mėguvos vardo kilmė lieka atvira.
 
 ## 5. Tyrimo būklė
 
 | Klausimas | Būsena |
 |---|---|
-| 1252-07-29 Megouwe / Negouwe | Neišspręstas transkripcijų neatitikimas |
+| 1252-07-29 Megowwe / Negowwe | M/N klaidą išsprendžia Salio pastaba apie originalą; ww / uw dar sutikrintina |
 | 1252-08-01 / 08-12 | Neišspręstas datos neatitikimas |
 | 1253-07-20 Bauer024 ir Bauer025 | Dokumentai atskirti; tekstų perdavimo grandinės užfiksuotos |
 | -uva analizė | Salio hipotezė; reikia patikrinti Bezzenbergerį ir ankstesnius darbus |
@@ -40,7 +42,7 @@ Tai yra mokslininko etimologinė analizė, o ne pirminio dokumento reikšmės pa
 
 ## Pagrindiniai šaltiniai
 
-- Salys, Antanas. *Die žemaitischen Mundarten*. Kaunas, 1930, p. 150, 159; perfotografuotas leidimas: *Raštai IV*, 1992: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- Salys, Antanas. *Die žemaitischen Mundarten*. Kaunas, 1930, p. 245–246 pagal originalią darbo puslapių numeraciją; skaitmeninis leidimas / perspaudas: *Raštai IV*, 1992: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
 - Herder-Institut erg0203, 1252-07-29: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
 - Herder-Institut Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
 - Herder-Institut Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
