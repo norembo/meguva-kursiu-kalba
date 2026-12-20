@@ -48,6 +48,8 @@ Antanas Salys veikale *Die žemaitischen Mundarten*, I dalyje (1930), skyriuje �
 
 Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kalbos kraštų vardams būdinga priesaga **-uva**. Tačiau jo paties ankstesnėje dokumentų citatoje (1930 m., p. 150) 1252 m. liepos 29 d. akto forma pateikta kaip **Negouwe**, o Herder-Institut dabartinė transkripcija pateikia **Megouwe**. Salys taip pat datuoja vyskupo atsakomąjį aktą rugpjūčio 12 d., o Herder-Institut – rugpjūčio 1 d. Šie skirtumai užregistruoti kaip neišspręsti tekstologiniai klausimai. Jis taip pat aptaria šaknies balsio kokybę ir atmeta sutapatinimą su Mėgaliais prie Klaipėdos, remdamasis Bezzenbergerio argumentu.
 
+Jonas Kabelka (1982, p. 68) vėliau pateikia ir formą **Mėgava**, šalia Megowe, Megowen, Negouwe, tačiau šiame fragmente Mėguvos šaknies etimologijos nesiūlo. Salio nuorodos į Būgą susijusios su vietovardžių medžiaga ir lokalizavimu; kol kas neturime pagrindo Būgai priskirti konkrečią Mėguvos vardo šaknies etimologiją.
+
 Tai svarbi mokslinė etimologinė hipotezė, bet ne galutinis įrodymas:
 - Salio analizė yra istorinės kalbotyros interpretacija, o ne tiesioginis dokumento teiginys.
 - Reikia patikrinti, kokiais ankstesniais tyrimais ir šaltinių formomis Salys rėmėsi.
