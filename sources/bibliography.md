@@ -45,6 +45,8 @@ Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal pat�
 - Pakalniškienė, D.; Lubienė, J. (2018). „Šiaurės žemaičių kūno dalių pavadinimai. Kuršiškasis pėdsakas?“ In: *Vakarykščio pasaulio atgarsiai*, p. 40–49. https://www.lituanistika.lt/content/80188. Substrato hipotezių tyrimas; atskiros tarmės leksemos nėra automatiniai xcu paliudijimai.
 - Lubienė, J.; Pakalniškienė, D. (2025). *Šiaurės žemaičių patarmės somatonimai*. D. 1: *Galūnių pavadinimai: paplitimas, semantika, konceptualieji požymiai*. Klaipėda: Klaipėdos universiteto leidykla. https://biblioteka.lt/klaipedos-knyga/nominantes/siaures-zemaiciu-patarmes-somatonimai/. Tarmės duomenų ir geografijos šaltinis, ne savaiminis kuršiškos kilmės įrodymas.
 
+- Lubienė, J.; Pakalniškienė, D. (2025). „Šiaurės žemaičių patarmės rankų teminio pogrupio somatonimai: etnoanatominė kategorizacija ir kognityviųjų požymių raiška“. *Baltistica*, 60(1), 95–113. https://doi.org/10.15388/baltistica.59.1.2553. https://www.journals.vu.lt/baltistica/en/article/download/44427/40956/128025. Naudoti tik kaip šiaurės žemaičių tarmės leksikos duomenų šaltinį; straipsnis neįrodo kuršiškos kilmės.
+
 ## Kuršių nerijos onomastika ir kuršininkų sluoksnis — atskirti nuo xcu
 - Kiseliūnaitė, D. (2005). *Kuršių nerijos vietų vardai*. Vietovardžių, istorinių formų ir kontaktų tyrimas. Skaitmeninė kopija: https://prussia.online/Data/Book/ku/kuriu-nerijos-vietu-vardai/Kiseli%C5%ABnait%C4%97%20D.%20Kur%C5%A1iu%CC%88%20Nerijos%20vietu%CC%88%20vardai%20%282005%29%2C%20OCR.pdf. Kuršininkų / vėlesnio sluoksnio duomenys nelaikomi tiesioginiu senosios xcu kalbos paliudijimu.
 
