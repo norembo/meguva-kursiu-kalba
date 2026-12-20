@@ -24,9 +24,9 @@ Projektas turi atskirti dokumento originalą, kritinio leidimo tekstą, vėlyvą
 
 ## 4. Salio analizė: galūnė ir etimologijos ribos
 
-Svarbi ankstesnės projekto versijos korekcija: **Salys nesiūlo paprastos -uva priesagos analizės**. Jis teigia, kad Megowe galūnė pagal formą gali būti lyginama su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua (1930, p. 245–246). Jis aiškiai pažymi, kad šių galūnių aiškinimas kaip „vandenys“ yra aksioma, kuriai trūksta įrodymo.
+Svarbi ankstesnės projekto versijos korekcija: **Salys nesiūlo paprastos -uva priesagos analizės**. Jis Megowe galūnę lygina su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua (1930, p. 245–246). Jis aiškiai pažymi, kad šių galūnių aiškinimas kaip „vandenys“ yra aksioma, kuriai trūksta įrodymo.
 
-Salys taip pat atskiria Mėguvos vardą nuo Megallen / Mėgaliai prie Klaipėdos: jo manymu, dabartinio Megallen vardo istorinė forma ir garsų raida neleidžia jo sutapatinti su Megowe. Jis rašo, kad Megowe priskyrimas lietuvių, o ne latvių kalbai nėra būtinas, bet yra bent jau galimas.
+Salys atskiria Mėguvos vardą nuo Megallen / Mėgaliai prie Klaipėdos: jo manymu, dabartinio Megallen vardo istorinė forma ir garsų raida neleidžia jo sutapatinti su Megowe. Jis rašo, kad Megowe priskyrimas lietuvių, o ne latvių kalbai nėra būtinas, bet yra bent jau galimas.
 
 Tai nėra galutinė Mėguvos šaknies etimologija. Salys atmeta kai kuriuos ankstesnius aiškinimus, bet nepateikia patikimos šaknies reikšmės. Todėl projekte **-uva** nelaikoma Salio išvada, o Mėguvos vardo kilmė lieka atvira.
 
@@ -34,7 +34,7 @@ Tai nėra galutinė Mėguvos šaknies etimologija. Salys atmeta kai kuriuos anks
 
 | Klausimas | Būsena |
 |---|---|
-| 1252-07-29 Megowwe / Negowwe | M/N klaidą išsprendžia Salio pastaba apie originalą; ww / uw dar sutikrintina |
+| 1252-07-29 Megowwe / Megouwe | Salys išsprendžia M/N klaidą; ww / uw skirtumas dar sutikrintinas |
 | 1252-08-01 / 08-12 | Neišspręstas datos neatitikimas |
 | 1253-07-20 Bauer024 ir Bauer025 | Dokumentai atskirti; tekstų perdavimo grandinės užfiksuotos |
 | -uva analizė | Salio hipotezė; reikia patikrinti Bezzenbergerį ir ankstesnius darbus |
