@@ -85,6 +85,7 @@ Pradinis žodynas sąmoningai tuščias: [dictionary/entries.json](dictionary/en
 - [1252 m. Megowe / Megouwe patikra](docs/1252-megowe-attestations.md)
 - [1291 m. liudijimas ir etimologija](docs/1291-and-name-etymology.md)
 - [Tekstologinė šaltinių patikra](docs/source-textual-audit.md)
+- [Kritinė 1252–1253 m. dokumentų kolacija](docs/critical-collation-1252-1253.md)
 - [Išsamus šaltinių auditas (2026-12-20)](docs/full-source-audit-2026-12-20.md)
 - [Leksinių pėdsakų registras](docs/lexical-leads.md)
 - [Netiesioginiai duomenys iš lyvių kalbos](docs/indirect-livonian-evidence.md)
