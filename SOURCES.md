@@ -100,3 +100,8 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 19. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer025, Kuršo vyskupo atsakomasis dalybų aktas, 1253-07-20.  
     https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1  
     Susijęs su Eberhardo von Sayn aktu Bauer024, bet tai atskiras dokumentas. Teksto pagrindas – A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje. Vokiškoje teksto tradicijoje paliudyta forma **Megowen**, taip pat **Palanghen**.
+
+
+20. **Kabelka, Jonas. (1982).** *Baltų filologijos įvadas.* Vilnius: Mokslas, p. 68.  
+    https://tautosmenta.lt/wp-content/uploads/lituanistika/Kabelka_1982_LT.pdf  
+    Pateikia Mėguvos / Mėgavos pavadinimo variantus (Megowe, Megowen, Negouwe) ir priskiria vardą kuršiškam sluoksniui, tačiau šiame fragmente nepateikia pačios šaknies etimologijos. Tai vėlesnė mokomoji sintezė, ne pirminis dokumentas.
