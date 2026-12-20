@@ -16,7 +16,7 @@ Skaitmeninis tekstas: https://journals.lki.lt/actalinguisticalithuanica/article/
 |---|---|---|---|
 | **cỹrulis, cyrulỹs, čyrulis** | vieversys, vyturys | Vitkauskas nurodo, kad etimologai žodį laiko kuršišku; lygina su latvių *cīrulis*. Jis taip pat svarsto onomatopėjinę kilmę. | substrate_candidate; vidutinis |
 | **kūlis, kūlýs** | akmuo; kai kur girnų akmuo | Vitkauskas pažymi, kad kitose baltų kalbose šio žodžio nerasta, o kuršišką kilmę laiko galima, ne įrodyta. Aptaria Būgos siūlytą sąsają su *kūlynas* ir latvių Kuršo tarmių *kūliens*. | uncertain; žemas |
-| **pỹlė** | antis | Vitkauskas remiasi Būgos argumentu, kad priegaidė ir arealas rodo galimą perėmimą iš kuršių; kartu nurodo onomatopėjinę kilmę ir galimus vokiškus / kitų kalbų atitikmenis. | substrate_candidate; vidutinis |
+| **pylė** | antis | Vitkauskas remiasi Būgos argumentu, kad priegaidė ir arealas rodo galimą perėmimą iš kuršių; kartu nurodo onomatopėjinę kilmę ir galimus vokiškus / kitų kalbų atitikmenis. | substrate_candidate; vidutinis |
 | **pūrai** | žieminiai kviečiai | Vitkauskas laiko kuronizmu, remdamasis arealu, kirčiavimu ir latvių *pūri* geografija; nurodo atitikmenų ir kitose indoeuropiečių kalbose. Tai stipresnė arealinė hipotezė, bet ne tiesioginis senosios kuršių formos paliudijimas. | substrate_candidate; vidutinis |
 
 ## 3. Ką tiksliai rodo šaltiniai?
@@ -47,7 +47,7 @@ Vitkauskas nurodo reikšmę „žieminiai kviečiai“, vartojimo arealą vakar�
 
 ## 4. Papildomi šaltiniai
 
-- Visuotinė lietuvių enciklopedija, „Kalbos reliktai“: cỹrulis / cyrulỹs, kūlis, pỹlė nurodomi kaip galimai iš kuršių paveldėti žemaičių kalbos substrato elementai. https://www.vle.lt/straipsnis/kalbos-reliktai/
+- Visuotinė lietuvių enciklopedija, „Kalbos reliktai“: cỹrulis / cyrulỹs, kūlis, pylė nurodomi kaip galimai iš kuršių paveldėti žemaičių kalbos substrato elementai. https://www.vle.lt/straipsnis/kalbos-reliktai/
 - Mažosios Lietuvos enciklopedija, „Kuršių kalba“: kaip kuronizmai išvardija cyrulis, pylė, kūlis, pūrai. https://www.mle.lt/straipsniai/kursiu-kalba
 - Mažosios Lietuvos enciklopedija, „cyrulis“: nurodo reikšmę „vieversys“ Klaipėdos ir Kuršių marių apylinkių gyventojų šnektoje. https://www.mle.lt/straipsniai/cyrulis
 - V. Vitkauskas (1966), p. 155–169: išsamus arealų, formų ir kilmės aptarimas. https://journals.lki.lt/actalinguisticalithuanica/article/download/1884/1985
