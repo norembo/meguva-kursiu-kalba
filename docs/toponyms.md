@@ -60,3 +60,10 @@ Išsamus tekstų ir formų palyginimas: [1252–1253 m. Mėguvos dokumentiniai d
 A. Salys nurodo, kad dokumentuose vartojamos formos Megouwe, Megowe, Megowen, ir siūlo priesagos **-uva** analizę. Tai etimologinė hipotezė, ne galutinis įrodymas.
 
 Išsamiau: [1291 m. liudijimas ir vardo etimologija](1291-and-name-etymology.md).
+
+
+## Mėguvos vardo tekstologinė pastaba
+
+A. Salys (1930, p. 245–246) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai atspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**. M/N klausimas išspręstas pagal Salio nurodytą originalo patikrą; skirtumas *ww / uw* lieka tikrintinas pagal pergamento vaizdą.
+
+Salys **neįrodo -uva priesagos**. Jis lygina Megowe galūnę su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua, o aiškinimą „vandenys“ vadina neįrodytu. Mėguvos šaknies reikšmė lieka nežinoma.
