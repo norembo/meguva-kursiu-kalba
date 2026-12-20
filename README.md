@@ -30,7 +30,7 @@ Kiekvienas žodis ir forma žymima viena iš trijų žymų:
 Šis projektas yra [Agent Passport](https://github.com/norembo/agent-passport) bandomoji aikštelė. Reputacija skiriama tik už nepriklausomai patikrintą darbą. Niekas neverifikuoja savęs.
 
 ## Dabartinė įrodymų būsena
-- 1252 m. dokumente paliudytas teritorijos vardas **Megowe**.
+- 1252 m. dokumento transkripcijoje *Megowe* pateiktas laužtiniuose skliaustuose kaip redakcinis papildymas, todėl tai nelaikoma tiesioginiu vardo paliudijimu.
 - 1253 m. balandžio ir liepos dokumentuose paliudyti Megowe vietovardžiai; jų skirtingi tekstiniai variantai registruojami atskirai.
 - 1253 m. dokumente paliudyta ir **Crase** forma, siejama su Kražių žeme.
 - Mažiulio (2008) etimologinės formos laikomos RECONSTRUCTED, o kai kurie vietovardžių tapatinimai pažymėti DISPUTED.
