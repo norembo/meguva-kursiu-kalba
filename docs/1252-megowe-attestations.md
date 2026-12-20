@@ -29,7 +29,7 @@ Lieka ortografinis klausimas: Bezzenbergeris perskaito originalą kaip **Megowwe
 
 Vokiškame tekste aiškiai randama **Megowe**: *Cecklis unde Megowe, Pilsaten unde Dovzare*.
 
-**Datavimo neatitikimas:** Herder-Institut antraštėje nurodo rugpjūčio 1 d., o Salys (1930, p. 150), cituodamas Bunge *UB* I, p. 298, – rugpjūčio 12 d. Herder-Institut publikuoto vokiško teksto pabaigoje dienos skaitmens nėra – pateikta tik formulė *in dem manede des oysten*. Todėl dienos negalima laikyti galutinai nustatyta, kol nepalygintas Bunge p. 298 ir jo datavimo pagrindas.
+**Datavimo neatitikimas:** Herder-Institut antraštėje nurodo rugpjūčio 1 d., o Salys (1930, p. 150), cituodamas Bunge *UB* I, p. 298, – rugpjūčio 12 d. Herder-Institut publikuoto vokiško teksto pabaigoje dienos skaitmens nėra – pateikta tik formulė *in dem manede des oysten*. EWA nurodo, kad viduramžių žemutinės vokiečių kalbos *oystenmaent / oysten maent* reiškia rugpjūčio mėnesį. Taigi pats tekstas patvirtina rugpjūtį, bet ne dieną; Herder antraštės 1 rugpjūčio ir Salio/Bunge 12 rugpjūčio neatitikimas lieka neišspręstas.
 
 ## 3. 1252 m. balandžio 19 d. aktas – neigiamoji patikra
 
