@@ -4,7 +4,9 @@
 
 ## 1. Pagrindinis dialektologinis šaltinis
 
-V. Vitkauskas, „Apie kai kurių žemaitiškų žodžių vartojimą“, *Lietuvių kalbotyros klausimai* VII (1966), p. 155–169. Straipsnis remiasi Lietuvių kalbos žodyno ir Lietuvių kalbos atlaso kartotekomis bei autoriaus užrašais; jame pateikiami žodžių vartojimo arealai, variantai ir kilmės argumentai.
+V. Vitkauskas, „Apie kai kurių žemaitiškų žodžių vartojimą“, *Lietuvių kalbotyros klausimai* VII (1966), p. 155–169. LKI skaitmeniniame archyve straipsnis pateikiamas kaip *Acta Linguistica Lithuanica*, Nr. 8 (1966). Straipsnis remiasi Lietuvių kalbos žodyno ir Lietuvių kalbos atlaso kartotekomis bei autoriaus užrašais; jame pateikiami žodžių vartojimo arealai, variantai ir kilmės argumentai.
+
+Apytikslės straipsnio dalys: cyrulis – p. 155–157; kūlis – p. 160–162; pylė – p. 162–165; pūrai – p. 165–167.
 
 Skaitmeninis tekstas: https://journals.lki.lt/actalinguisticalithuanica/article/download/1884/1985
 
