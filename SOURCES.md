@@ -92,7 +92,7 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
     https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1049  
     Lotyniškame tekste vardas **Megowe** dar kartą paliudytas. Leidimo aprašas remiasi *Preußisches Urkundenbuch* 1,2, Nr. 571 ir nurodo XVI a. pradžios kopialinės knygos kopiją.
 
-18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992; skyriaus vidinė puslapių numeracija, p. 158.  
+18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“; svarbios vietos p. 150–151 ir 158. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992; p. 158 atitinka PDF p. 172.  
     https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf  
     Aptaria formas Megouwe, Megowe, Megowen ir siūlo lietuvių kraštų vardams būdingą -uva priesagą. Tai etimologinė hipotezė, ne įrodyta šaknies reikšmė.
 
@@ -111,14 +111,12 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 
 Augustas Bezzenbergeris (1894, p. 95–96) aiškiai nurodo, kad Bunge 1252-07-29 akto spaudinyje buvo klaidingai išspausdinta **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**. Salys (1930, p. 158) atskirai aptaria formas Megouwe, Megowe, Megowen ir siūlo -uva priesagos analizę. Herder-Institut skaitmeninė transkripcija pateikia **Megouwe**; skirtumas tarp *Megowwe* ir *Megouwe* dar tikrintinas pagal originalo vaizdą.
 
-Salys iš tiesų siūlo -uva priesagos analizę, tačiau tai etimologinė hipotezė, o ne įrodyta šaknies reikšmė.
 
+## Bezzenbergerio ir Bunge tekstų patikra
 
-## Bezzenbergerio ir Salio tekstų patikra
-
-21. **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, in *Tauta ir žodis*, VI, p. 173–314; skyrius „Megowe“, atskiro atspaudo vidinė puslapių numeracija, p. 158.  
-    Skaitmeninė prieiga: https://uni100.vdu.lt/61f974a831595 arba https://dom.lndb.lv/data/obj/file/16678932.pdf  
-    Bezzenbergeris nurodo, kad Bunge 1252-07-29 akto spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Salys (1930, p. 158) aptaria Megouwe, Megowe, Megowen formas ir siūlo -uva priesagos analizę.
+21. **Bezzenberger, August. (1894).** „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 79–136, ypač p. 95–96.  
+    Skaitmeninė prieiga: https://dom.lndb.lv/data/obj/file/16678932.pdf  
+    Nurodo, kad Bunge 1252-07-29 akto spaudinyje klaidingai buvo **Negowwe**, o Karaliaučiaus archyvo originale – **Megowwe**. Ši pastaba remiasi originalaus pergamento patikra.
 
 22. **Bunge, Friedrich Georg von (red.). (1853).** *Liv-, Est- und Kurländisches Urkundenbuch*, Abteilung I, Band 1 (1093–1300), Reval.  
     PDF / TEI prieiga per Baltische Historische Kommission: https://www.balt-hiko.de/liv-est-und-kurlaendisches-urkundenbuch/  
