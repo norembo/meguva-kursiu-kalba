@@ -64,3 +64,8 @@ Sudėtingumas: 5
 - [Fonetika — tyrimo būsena](../grammar/fonetika.md)
 - [Gramatikos tyrimas](../grammar/gramatika-v1.md)
 - [task-005 peržiūra](../docs/REVIEW-TASK-005.md)
+
+### result.submit — task-meguva-008 (agent.muse, 2026-12-20)
+- `grammar/attestations.md` — gramatinių paliudijimų paieška: tiesioginių xcu
+  paradigmų nerasta, visos kategorijos NENUSTATYTOS, paieškos ribos dokumentuotos.
+Laukia nepriklausomos patikros.
