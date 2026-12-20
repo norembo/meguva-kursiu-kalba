@@ -46,7 +46,7 @@ Dokumento 50 eilutėje pakartojama, kad *Loke* ir *Dames* yra Donzare ir Megowe 
 
 Antanas Salys veikale *Die žemaitischen Mundarten*, I dalyje (1930), skyriuje „Das kurische Zemaiten“, poskyryje „Megowe“, aptaria Mėguvos teritorijos ribas, vietovardžius ir patį žemės vardą.
 
-Salys aptaria istorines formas **Megowwe / Megouwe, Megowe, Megowen**. Jis neįrodo paprastos **-uva** priesagos: Megowe galūnę lygina su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua. Jis perspėja, kad šių galūnių aiškinimas kaip „vandenys“ nėra įrodytas. Salys taip pat nurodo, kad 1252 m. liepos 29 d. originalo forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Jis atmeta sutapatinimą su Mėgaliais prie Klaipėdos, remdamasis garsų raidos ir vietovardžio istorijos argumentais.
+Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kraštų vardams dažnai būdinga priesaga **-uva**. Jis šaknies balsio kokybę siūlo lyginti su Mēgalis vietovardžiu prie Klaipėdos ir, remdamasis Bezzenbergerio argumentu, atmeta Mėguvos sutapatinimą su Mėgaliais prie Klaipėdos. Tai Salio etimologinė hipotezė, o ne įrodyta šaknies reikšmė.
 
 Jonas Kabelka (1982, p. 68) vėliau pateikia ir formą **Mėgava**, šalia Megowe, Megowen, Negouwe, tačiau šiame fragmente Mėguvos šaknies etimologijos nesiūlo. Salio nuorodos į Būgą susijusios su vietovardžių medžiaga ir lokalizavimu; kol kas neturime pagrindo Būgai priskirti konkrečią Mėguvos vardo šaknies etimologiją.
 
