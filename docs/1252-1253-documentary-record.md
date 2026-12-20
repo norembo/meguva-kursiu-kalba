@@ -90,3 +90,18 @@ Lentelė rodo dokumentuose užrašytų formų palyginimą, o ne įrodytą fonolo
 ## Ankstesni 1252 m. liudijimai
 
 Atskiras tyrimo failas [1252 m. Megowe paminėjimai](1252-megowe-attestations.md) nustato, kad ankstyviausias šiame projekte patikrintas liudijimas yra **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama **Megowe** (vėlyvesnio vokiško vertimo tradicija). 1252 m. balandžio 19 d. patikrintame akte šio vietovardžio nėra.
+
+
+## 7. Papildomas 1253 m. liepos 20 d. vyskupo atsakomasis aktas (Bauer025)
+
+Anksčiau šiame faile išsamiai aptartas Eberhardo von Sayn aktas **Bauer024** (lotyniškas tekstas, notaro patvirtinta 1253 m. kopija, išlikusi apie 1400 m. nuoraše). Tačiau egzistuoja ir susijęs Kuršo vyskupo atsakomasis aktas **Bauer025**:
+
+- Herder-Institut įrašas: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1
+- Data: 1253 m. liepos 20 d.
+- Teksto pagrindas: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; tai nėra lotyniškas originalo tekstas.
+- Vokiškame tekste teritorijos vardas pateikiamas kaip **Megowen**.
+- To paties dokumento variantų aparate nurodomos formos **Megowe (Megowen)** ir **Megowen**; prie vietovių pateikiama **Palanghen**, Maytenite, Kaukis, Dwiristen, Dupie, o kitoje dalyje – Nebarge, Laxdine, Aggenine.
+
+Taigi Megowen nėra vien Salio vėliau paminėta forma: ji paliudyta ir 1253 m. liepos 20 d. vokiškoje dokumento perdavimo tradicijoje. Tačiau jos kalbinė vertė turi būti vertinama atsižvelgiant į tai, kad tai XIV a. vertimas / kopialinė tradicija.
+
+**Svarbus atskyrimas:** Bauer024 (Eberhardo von Sayn lotyniškas aktas) ir Bauer025 (vyskupo vokiškas atsakomasis aktas) yra du atskiri, susiję dokumentai. Jų tekstų formų negalima sujungti į vieną tariamą originalo transkripciją.
