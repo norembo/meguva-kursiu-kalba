@@ -54,3 +54,6 @@ Patikrintame lotyniškame tekste **Megowe / Megouwe neminima**. Dokumentas susij
 - Herder-Institut, Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
 - Salys, Antanas. *Die žemaitischen Mundarten*, 1930, p. 150; nurodo 1252-08-12 ir BU I, p. 298.
 - Herder-Institut, Bauer013, 1252-04-19: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=18
+
+
+**Salio teksto niuansas:** 1930 m. p. 150 Salys, cituodamas Bunge 1853 m. leidinio tekstą, pagrindinėje 1252 m. sutarties citatoje taip pat pateikia **Negouwe**. Tačiau p. 158, aptardamas vietovardžio formas, jis jau nurodo **Megouwe** ir pateikia nuorodą į Bezzenbergerį. Tai rodo, kad Salio p. 150 forma perimta iš Bunge spaudinio, o originalo skaitymo korekcija turi būti siejama su Bezzenbergerio 1894 m. pastaba.
