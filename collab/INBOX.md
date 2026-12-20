@@ -33,7 +33,7 @@ Failas: dictionary/dictionary.csv
 Sudėtingumas: 5
 
 ### task-meguva-010 — Kuršiškų leksinių rekonstrukcijų nepriklausoma patikra
-Nepriklausomai įvertinti Mažiulio (2008) siūlomas *Girzdutā, *girzd-, *girzda-, *Kraźā́ ir *kreź- / *kraź- formas. Patikrinti visą straipsnį, istorinius vietovardžių užrašymus, argumentų grandinę ir alternatyvias etimologijas. Nenaudoti latvių kalbos kaip rekonstrukcijos modelio ar spragų užpildo. Kiekvieną formą palikti RECONSTRUCTED, kol nepriklausoma peržiūra patvirtins argumentą; neperkelti į ATTESTED žodyną.
+Nepriklausomai įvertinti Mažiulio (2008) siūlomas *Girzdutā, *girzd-, *girzda-, *Kraźā́, *kreź- / *kraź- ir *Kraźantē formas, taip pat Šatrijos ir Varnių vietovardžių kuršiškos kilmės hipotezes. Patikrinti visą straipsnį, istorinius vietovardžių užrašymus, argumentų grandinę ir alternatyvias etimologijas. Nenaudoti latvių kalbos kaip rekonstrukcijos modelio ar spragų užpildo. Kiekvieną formą palikti RECONSTRUCTED, kol nepriklausoma peržiūra patvirtins argumentą; neperkelti į ATTESTED žodyną.
 Failas: sources/lexical-hypotheses.md
 Sudėtingumas: 5
 **Pateikta:** pirminė santrauka pagal leidėjo pateiktą straipsnio anotaciją. **Laukia viso straipsnio ir nepriklausomos patikros.**
