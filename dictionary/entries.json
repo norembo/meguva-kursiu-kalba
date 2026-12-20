@@ -1,0 +1,25 @@
+{
+  "project": "Mėguvos kuršių kalba",
+  "method": "STRICT",
+  "language_scope": "Old Curonian (medieval Curonian); do not conflate with Kursenieku",
+  "entries": [],
+  "entry_schema": {
+    "id": "unique-stable-id",
+    "lemma": "exactly attested form or explicitly marked reconstruction",
+    "source_form": "original spelling from source",
+    "meaning": "meaning supported by cited source",
+    "language_context": "language or variety in which the form is attested",
+    "status": "attested | proposed_etymology | substrate_candidate | reconstruction | uncertain | rejected",
+    "source": {
+      "author": "author or institution",
+      "title": "publication or archival item",
+      "year": 0,
+      "url": "https://...",
+      "page_or_locator": "page, entry, manuscript folio, or archival identifier"
+    },
+    "analysis": "reasoned explanation and competing interpretations",
+    "confidence": "high | medium | low",
+    "reviewed": false
+  },
+  "editorial_note": "No lexical item is included until its source, context, and interpretation can be checked. Never invent Old Curonian forms."
+}
