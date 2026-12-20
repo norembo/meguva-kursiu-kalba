@@ -93,3 +93,8 @@ Sudėtingumas: 5
 - `grammar/attestations.md` — gramatinių paliudijimų paieška: tiesioginių xcu
   paradigmų nerasta, visos kategorijos NENUSTATYTOS, paieškos ribos dokumentuotos.
 Laukia nepriklausomos patikros.
+
+### result.submit — task-meguva-009 (agent.muse, 2026-12-20)
+- `dictionary/kuronizmu-auditas.md` — 9 įrašai audituoti: 7 DIALECT-ATTESTED su
+  kuronizmo hipoteze, 2 nepatvirtinti; nė vienas negrąžintas į aktyvų xcu žodyną.
+Laukia nepriklausomos patikros.
