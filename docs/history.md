@@ -38,11 +38,19 @@ Lembit Vaba (2014) nurodo, kad kuršių kalbos tekstų neišliko, išskyrus Simo
 
 Vytautas Kardelis (2017) dar griežčiau perspėja: patikimų kalbinių duomenų ir aiškių argumentų, leidžiančių atskirti kuršių kalbą nuo jotvingių, žiemgalių ir sėlių, nepakanka. Istorinės teritorijos ir vietovardžiai vieni patys nėra patikimas kalbos tapatybės kriterijus.
 
-## 6. Pagrindinė išvada
+## 6. Teritorija, gyventojai ir kalbos tapatybė
+
+A. Salys (1930, poskyris „Das kurische Zemaiten“) Mėguvą priskiria pietų Kuršo istorinėms žemėms ir teigia, kad XIII a. viduryje keturios pietų Kuršo žemės – Ceclis, Pilsaten, Duwsaren ir Megowe – buvo kuršių gyvenamos. Tai svarbi istorinės geografijos ir etnoistorijos interpretacija.
+
+Tačiau teritorijos pavadinimas ar gyventojų etnonimas savaime neatskleidžia tikslios jų kalbos struktūros. V. Kardelis (2017) pabrėžia, kad empiriniai kalbiniai duomenys ir aiškūs kriterijai, leidžiantys atskirti kuršių kalbą nuo jotvingių, žiemgalių ir sėlių, yra nepakankami; istorinės sritys ir vietovardžiai vieni patys nėra patikimas kalbos tapatybės kriterijus.
+
+Todėl projekte atskiriame tris teiginių lygius: (1) Mėguvos priklausymą istorinei pietų Kuršo / kuršių teritorijai, (2) Salio ir kitų istorikų etnoistorines išvadas apie gyventojus, (3) konkrečių vietovardžių ar kalbos formų kuršišką etimologiją. Vienas lygis automatiškai neįrodo kito.
+
+## 7. Pagrindinė išvada
 
 Mėguvos istorinis ryšys su pietų kuršiais yra dokumentuojamas enciklopediniuose ir istoriniuose šaltiniuose. Tačiau senosios kuršių kalbos rekonstrukcija lieka ribota. Projekto tikslas – ne sukurti tariamai pilną kalbą, o tiksliai parodyti, ką žinome, ką siūlo mokslininkai ir ko dar negalime įrodyti.
 
-## 7. Pagrindinė išvada
+## 8. Pagrindinė išvada
 
 Galima tirti kuršiškąjį paveldą, bet negalima sukurti tariamai pilnos „senosios kuršių kalbos“ iš kelių neaiškios kilmės žodžių. Projekto vertė bus jo šaltinių kokybė, aiškus neapibrėžtumo žymėjimas ir galimybė patikrinti kiekvieną teiginį.
 
