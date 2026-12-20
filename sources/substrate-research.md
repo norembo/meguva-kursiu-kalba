@@ -24,7 +24,7 @@ Autorės kelia hipotezę, kad šiaurės žemaičių patarmėje gali būti kurši
 - vietovardžių ir asmenvardžių duomenis;
 - kitų baltų kalbų ir tarmių lyginamąją medžiagą.
 
-Santraukoje autorės pabrėžia, kad šią grupę sudėtinga atskirti ir reikia tolesnių sisteminių leksikos bei onomastikos tyrimų.
+Santraukoje autorės pabrėžia, kad šią grupę sudėtinga atskirti ir reikia tolesnių sisteminių leksikos bei onomastikos tyrimų. Straipsnio santrauka taip pat nurodo, kad autorės lygino ir latvių somatonimų duomenis. MĖGUVA šių latviškų formų, palyginimų ar iš jų išvestų taisyklių nenaudos xcu rekonstrukcijai; šaltinis naudojamas tik kaip nuoroda į šiaurės žemaičių tarmės tyrimo kryptį, o konkretūs žemaitiški duomenys bus tikrinami atskirai.
 
 ### MĖGUVA išvada
 
