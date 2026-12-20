@@ -93,3 +93,8 @@ Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai 
 Pridėtas [dokumentų ir teiginių auditas](docs/full-source-audit-2026-12-20.md). Jame atskirti 1252-07-29 originalas, 1252 m. vyskupo atsakomojo akto datos neatitikimas, du 1253-04-04 dokumentai ir du 1253-07-20 dokumentai. Patikslinta, kad 1253 m. balandžio 5 d. Bunge leidinio data yra spaudos klaida pagal Salio nurodytą Engelmann pastabą; dokumentų data – balandžio 4 d.
 
 Pagrindiniai atviri klausimai: 1252 m. atsakomojo akto tiksli diena, 1252 m. originalo *Megowwe / Megouwe* raidžių kolacija ir atskirų 1253 m. vietovardžių lokalizacija.
+
+
+## Mėguvos vietovardžių lokalizacijos
+
+Pridėtas atskiras Salio siūlytų vietovardžių tapatybių registras: [docs/meguva-toponym-localizations.md](docs/meguva-toponym-localizations.md). Jame Palangen = Palanga atskirta nuo hipotetinių ar dar neišspręstų vardų. Taip pat atnaujintas senosios kuršių kalbos ir vėlesnio Kuršininkų geolekto chronologinis atskyrimas.
