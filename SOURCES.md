@@ -123,3 +123,15 @@ Salys iš tiesų siūlo -uva priesagos analizę, tačiau tai etimologinė hipote
 22. **Bunge, Friedrich Georg von (red.). (1853).** *Liv-, Est- und Kurländisches Urkundenbuch*, Abteilung I, Band 1 (1093–1300), Reval.  
     PDF / TEI prieiga per Baltische Historische Kommission: https://www.balt-hiko.de/liv-est-und-kurlaendisches-urkundenbuch/  
     Bunge spaudinio 1252-07-29 įrašą vėliau pataiso Bezzenbergeris, remdamasis originaliu pergamentu: spaudinyje Negowwe, originale Megowwe.
+
+
+## Papildyti pirminiai 1253 m. dokumentai ir tekstologija
+
+- **Herder-Institut, Bauer020**, 1253-04-04, Kuršo vyskupo dalybų aktas; kopija apie 1400 m., GStAPK XX. HA, OBA 19: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- **Herder-Institut, erg0205**, 1253-04-04, Eberhardo von Sayn ordino pusės aktas; leidimo tekstas pagal 1940 m. leidinį ir XVI a. kopijos tradiciją: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
+- **Herder-Institut, Bauer024**, 1253-07-20, Eberhardo von Sayn lotyniškas aktas; notaro patvirtinta 1253 m. kopija, išlikusi apie 1400 m. nuoraše: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+- **Herder-Institut, Bauer025**, 1253-07-20, Kuršo vyskupo Heinricho vokiškas atsakomasis aktas; A. Bauerio nuorašas iš XIV a. vertimo, taip pat išlikęs XV a. pergamentinis nuorašas: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, *Tauta ir žodis* VI, p. 173–314; svarbios vietos p. 150–151 ir poskyris „Megowe“, p. 158. Reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- **Engelmann**, *Mitteilungen* IX, p. 429, past. 227, kaip cituoja Salys (1930, p. 150–151): Bunge *UB* I, sp. 328 data 1253-04-05 yra spaudos klaida; data 1253-04-04.
+
+Išsamus dokumentų perdavimo grandinių ir datų auditas: [docs/full-source-audit-2026-12-20.md](docs/full-source-audit-2026-12-20.md).
