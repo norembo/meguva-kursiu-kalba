@@ -85,3 +85,8 @@ Lentelė rodo dokumentuose užrašytų formų palyginimą, o ne įrodytą fonolo
 - Herder-Institut, *Kurländische Güterurkunden*, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 - Herder-Institut, *Kurländische Güterurkunden*, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
 - Visuotinė lietuvių enciklopedija, „Mėguva“ (1252 m. paminėjimo kontekstui): https://www.vle.lt/straipsnis/meguva/
+
+
+## Ankstesni 1252 m. liudijimai
+
+Atskiras tyrimo failas [1252 m. Megowe paminėjimai](1252-megowe-attestations.md) nustato, kad ankstyviausias šiame projekte patikrintas liudijimas yra **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama **Megowe** (vėlyvesnio vokiško vertimo tradicija). 1252 m. balandžio 19 d. patikrintame akte šio vietovardžio nėra.
