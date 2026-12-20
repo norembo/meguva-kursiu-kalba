@@ -107,3 +107,8 @@ Pradinis žodynas sąmoningai tuščias: [dictionary/entries.json](dictionary/en
 - D. Kiseliūnaitė (2022) – vėlesnio Kuršininkų geolekto atskyrimas.
 
 Pagrindinė dokumentacijos kalba – lietuvių.
+
+
+## Netiesioginiai duomenys iš lyvių kalbos
+
+Pridėtas [Vaba 2014 tyrimo registras](docs/indirect-livonian-evidence.md). Jame atskirai dokumentuojami galimi kuršių fonetikos, vietovardžių darybos ir leksikos pėdsakai Kuršo lyvių kalboje. Šios formos nėra įtraukiamos į senosios kuršių kalbos žodyną, nes tai netiesioginiai kontaktų duomenys.
