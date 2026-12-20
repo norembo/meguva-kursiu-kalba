@@ -146,7 +146,8 @@ Todėl *incultae* negalima versti „negyvenamos“ ir negalima iš šio termino
 - Herder-Institut, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 - Herder-Institut, erg0205, 1253-04-04: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 - Herder-Institut, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- Herder-Institut, Bauer025, 1253-07-20: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- Herder-Institut, Bauer025, antraštė [1253-07-20], teksto formulė nurodo rugpjūčio mėnesį: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- EWA, „ougusto“ (mndd. *oystenmaent* = rugpjūtis): https://ewa.saw-leipzig.de/articles/109820/en
 - Salys, Antanas. *Die žemaitischen Mundarten* (1930), p. 150–151, 158; reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
 - Bezzenberger, August. (1894). „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
 
