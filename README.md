@@ -62,12 +62,12 @@ Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas 
 
 ## 1291 m. liudijimas ir vardo etimologija
 
-1291 m. sausio 6 d. Memelyje sudarytame dalybų akte Mėguva vėl minima forma **Megowe**. Dokumentas leidžia sekti vardo vartojimą po 1252–1253 m., nors jo tekstas išlikęs per XVI a. pradžios kopialinės knygos tradiciją. A. Salys (1930) aptaria Megowwe / Megouwe, Megowe ir Megowen formas, tačiau nepateikia paprastos **-uva** priesagos etimologijos. Išsamiau: `docs/1291-and-name-etymology.md`.
+1291 m. sausio 6 d. Memelyje sudarytame dalybų akte Mėguva vėl minima forma **Megowe**. Dokumentas leidžia sekti vardo vartojimą po 1252–1253 m., nors jo tekstas išlikęs per XVI a. pradžios kopialinės knygos tradiciją. A. Salys (1930, p. 158) aptaria Megouwe, Megowe, Megowen formas ir siūlo **-uva** priesagos analizę; tai etimologinė hipotezė, o ne įrodyta šaknies reikšmė. Išsamiau: `docs/1291-and-name-etymology.md`.
 
 
 ## Šaltinių tekstologinė patikra
 
-Atlikta ankstesnių įrašų kontrolė. Salys (1930, p. 245–246) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; *ww / uw* skirtumas dar tikrintinas pagal pergamento vaizdą. 1252 m. vyskupo atsakomojo akto data skiriasi: Herder-Institut nurodo rugpjūčio 1 d., Salys – rugpjūčio 12 d.
+Atlikta ankstesnių įrašų kontrolė. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; *ww / uw* skirtumas dar tikrintinas pagal pergamento vaizdą. 1252 m. vyskupo atsakomojo akto data skiriasi: Herder-Institut nurodo rugpjūčio 1 d., Salys – rugpjūčio 12 d.
 
 Atskirtas ir 1253-07-20 vyskupo atsakomasis aktas Bauer025 nuo Eberhardo von Sayn akto Bauer024. Bauer025 vokiškoje XIV a. vertimo tradicijoje paliudyta forma **Megowen**. Daugiau: `docs/1252-megowe-attestations.md` ir `docs/1252-1253-documentary-record.md`.
 
@@ -76,9 +76,9 @@ Pagrindinė dokumentacijos kalba – lietuvių.
 
 ## Svarbi Salio teksto korekcija
 
-A. Salys 1930 m. (p. 245–246) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Todėl projekto ankstesnė pastaba, kad Salys pats patvirtino Negouwe, buvo klaidinga. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
+Augustas Bezzenbergeris 1894 m. (p. 95–96) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Todėl projekto ankstesnė pastaba, kad Salys pats patikrino originalą, buvo klaidinga. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
 
-Salys taip pat **nepateikia -uva priesagos etimologijos**. Jis lygina Megowe galūnę su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua; aiškinimą „vandenys“ vadina neįrodytu. Ankstesnė projekto nuoroda į Salio siūlomą -uva analizę atšaukiama.
+Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
 
 
 ## Kritinė tekstologinė korekcija
