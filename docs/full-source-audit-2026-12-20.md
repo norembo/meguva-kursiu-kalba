@@ -83,8 +83,10 @@ Herder-Institut komentaras pažymi, kad 1253 m. pietų Kurše buvo sėslių gyve
 
 ### 4.2. Bauer025 – vyskupo Heinricho vokiškas atsakomasis aktas
 
-- Data pagal Herder-Institut: 1253 m. liepos 20 d.
+- Herder-Institut antraštėje data pateikta laužtiniuose skliaustuose: **[1253-07-20]**; Salys (1930, p. 151) taip pat nurodo 1253 m. liepos 20 d.
+- Išlikusio vokiško teksto pabaigoje parašyta *in deme oysten maende* – rugpjūčio mėnuo, bet ne diena. EWA istorinis žodynas formą *oystenmaent / oysten maent* aiškina kaip „Augustmonat“.
 - Teksto pagrindas: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje (B). Variacijų aparate taip pat pateikiamas pergamentinis liudijimas C (OF 72b), pažeistas vandens; jo data prieinamoje pastaboje nenurodyta.
+- **Datavimo būsena:** liepos 20 d. – Herder antraštės ir Salio / Bunge chronologijos data; rugpjūtis – išlikusio teksto vidinis mėnesio liudijimas. Kol nepatikrintas Bunge sp. 334 ir datavimo perdavimo grandinė, Bauer025 tiksli data lieka neišspręsta.
 - Teritorijos pavadinimas įžangoje: **Megowen**.
 - Sąrašuose: **Matwa, Govrene**; **Palanghen, Maytenite, Kaukis, Dwiristen, Dupie**; **Nebarge, Laxdine, Aggenine**.
 
@@ -93,6 +95,7 @@ Herder-Institut komentaras pažymi, kad 1253 m. pietų Kurše buvo sėslių gyve
 Šaltiniai:
 - https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
 - https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- EWA, „ougusto“ (mndd. *oustenmānt / oysten maent* = August): https://ewa.saw-leipzig.de/articles/109820/en
 
 ## 5. 1291-01-06 liudijimas
 
@@ -116,7 +119,7 @@ Tai Salio mokslinė etimologinė hipotezė, ne įrodyta šaknies reikšmė. To p
 2. **Negowwe / Negouwe** – Bunge spaudinio klaidinga forma / vėlesnė citavimo forma; jos negalima pateikti kaip patikimos originalo formos.
 3. **1252 m. vyskupo atsakomojo akto diena** lieka neišspręsta: Herder-Institut antraštė – rugpjūčio 1 d.; Salys, cituodamas Bunge – rugpjūčio 12 d.; išlikusi vokiška teksto formulė dienos aiškiai neišsaugo.
 4. **1253-04-04** yra patikimiausia data; Bunge sp. 328 nurodytas balandžio 5 d. Salys laiko spaudos klaida pagal Engelmann.
-5. **1253-07-20** egzistuoja du susiję aktai: Bauer024 lotyniškas ir Bauer025 vokiškas; perdavimo grandinės skiriasi.
+5. **1253 m. dalybų patvirtinimas** paliudytas dviem susijusiais aktais: Bauer024 lotyniškas aktas turi aiškią 1253-07-20 datą; Bauer025 vokiško akto antraštėje įrašyta [1253-07-20], bet jo paties teksto pabaiga nurodo rugpjūčio mėnesį. Bauer025 tiksli data neišspręsta.
 6. **Megowen** paliudyta Bauer025 XIV a. vokiškoje vertimo tradicijoje.
 7. **-uva** yra Salio pasiūlyta etimologinė analizė, bet tiksli šaknies reikšmė nėra įrodyta.
 8. Vietovardžių sąrašai neleidžia automatiškai atkurti kuršių fonologijos, morfologijos ar kiekvieno vietovardžio kilmės.
