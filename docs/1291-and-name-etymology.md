@@ -46,7 +46,7 @@ Dokumento 50 eilutėje pakartojama, kad *Loke* ir *Dames* yra Donzare ir Megowe 
 
 Antanas Salys veikale *Die žemaitischen Mundarten*, I dalyje (1930), skyriuje „Das kurische Zemaiten“, poskyryje „Megowe“, aptaria Mėguvos teritorijos ribas, vietovardžius ir patį žemės vardą.
 
-Salys nurodo istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kalbos kraštų vardams būdinga priesaga **-uva**. Jis taip pat aptaria šaknies balsio kokybę ir atmeta sutapatinimą su Mėgaliais prie Klaipėdos, remdamasis Bezzenbergerio argumentu.
+Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kalbos kraštų vardams būdinga priesaga **-uva**. Tačiau jo paties ankstesnėje dokumentų citatoje (1930 m., p. 150) 1252 m. liepos 29 d. akto forma pateikta kaip **Negouwe**, o Herder-Institut dabartinė transkripcija pateikia **Megouwe**. Salys taip pat datuoja vyskupo atsakomąjį aktą rugpjūčio 12 d., o Herder-Institut – rugpjūčio 1 d. Šie skirtumai užregistruoti kaip neišspręsti tekstologiniai klausimai. Jis taip pat aptaria šaknies balsio kokybę ir atmeta sutapatinimą su Mėgaliais prie Klaipėdos, remdamasis Bezzenbergerio argumentu.
 
 Tai svarbi mokslinė etimologinė hipotezė, bet ne galutinis įrodymas:
 - Salio analizė yra istorinės kalbotyros interpretacija, o ne tiesioginis dokumento teiginys.
@@ -69,6 +69,13 @@ Jo aptariamas 1285 m. dokumentas Palangen priskiria Memelio apylinkių kastelat�
 3. **Megowen** yra mokslinėje literatūroje minima forma, kurios pirminį dokumentinį liudijimą dar reikia surasti.
 4. A. Salio siūlymas sieti vardą su vietovardžių priesaga **-uva** yra svarbi hipotezė, kurią reikia sugretinti su ankstesniais Bezzenbergerio ir kitų autorių darbais.
 5. Iki tol žodžio reikšmė ir tiksli kalbinė kilmė lieka nepatvirtinta.
+
+
+### Pirminių tekstų kontrolė (2026-12)
+
+Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**, o Salys, cituodamas Bunge leidimą, 1930 m. p. 150 pateikia **Negouwe**. Herder-Institut vyskupo atsakomąjį aktą datuoja 1252-08-01, o Salys nurodo 1252-08-12. Kol nepalyginti Bunge leidimo puslapiai ir rankraštiniai duomenys, šių skirtumų nesprendžiame.
+
+Papildomai patikrintas 1253-07-20 vyskupo atsakomasis aktas Bauer025. Jame XIV a. vokiško vertimo tradicijoje randama forma **Megowen**. Tai patvirtina, kad forma nėra vien Salio moderni interpretacija, tačiau ji nėra lotyniško XIII a. originalo tiesioginė rašyba.
 
 ## Šaltiniai
 
