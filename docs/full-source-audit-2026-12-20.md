@@ -27,11 +27,11 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio formą **Nego
 
 - Herder-Institut antraštėje pateikia datą **1252-08-01**.
 - Salys (1930, p. 150) šį atsakomąjį aktą įvardija kaip **1252-08-12** ir cituoja Bunge *UB* I, p. 298.
-- Herder-Institut publikuotame vokiškame tekste pabaigoje yra formulė *in dem manede des oysten*; pateiktame tekste nėra aiškiai užrašytos dienos skaitmens.
+- Herder-Institut publikuotame vokiškame tekste pabaigoje yra formulė *in dem manede des oysten*; EWA patvirtina, kad *oystenmaent / oysten maent* reiškia rugpjūčio mėnesį. Pateiktame tekste nėra aiškiai užrašytos dienos skaitmens.
 
 **Išvada:** dokumento tapatybė kaip vyskupo atsakomojo akto aiški, bet tiksli diena turi būti palikta ginčytina, kol sutikrintas Bunge p. 298 ir datavimo formulės tekstologinis pagrindas. Herder antraštės 1 rugpjūčio negalima laikyti tiesiogine išlikusio vokiško teksto dienos transkripcija.
 
-Šaltinis: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
+Šaltiniai: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24; EWA, „ougusto“: https://ewa.saw-leipzig.de/articles/109820/en
 
 ## 3. 1253-04-04 dalybų dokumentų pora
 
