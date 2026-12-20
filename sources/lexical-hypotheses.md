@@ -60,7 +60,22 @@ Straipsnio pradžioje Mažiulis aptaria lietuvių tarmės formas *auka / *aukas 
 
 **MĖGUVA sprendimas:** šis etimologinis svarstymas nėra tiesioginis kuršių kalbos paliudijimas. Formos neįtraukiamos į xcu žodyną ir nelaikomos kuršių žodžiais.
 
-## 4. Ko dar negalima daryti
+## 4. Girgždūtė ir Sisditen / Sirditen — ginčijamas tapatinimas
+
+Mažiulis (2008) sieja Girgždūtės vardą su rekonstruota kuršių forma *Girzdutā ir 1314 m. kronikų formomis *Sisditen* / *Sirditen*. Tačiau vėlesnis Tomo Baranausko tyrimas (2021) siūlo skaityti *Siraiten* ir lokalizuoti pilį prie Šiuraičių piliakalnio, o ne Girgždūtės.
+
+Todėl:
+- *Sisditen* — ATTESTED kaip Petro Dusburgiečio kronikos rankraštinis skaitymas;
+- *Sirditen* — ATTESTED kaip Jerošiniečio kronikos skaitymas;
+- *Siraiten* — Baranausko siūlomas redakcinis pataisymas / lokalizacijos argumentas;
+- *Girzdutā* — Mažiulio RECONSTRUCTED hipotezė;
+- tapatinimas *Sisditen / Sirditen = Girgždūtė* — **DISPUTED**, negali būti naudojamas kaip patvirtintas *Girzdutā įrodymas.
+
+Šaltiniai:
+- Mažiulis, V. (2008), p. 91–99. https://doi.org/10.15388/Baltistica.43.1.1211
+- Baranauskas, T. (2021 [leidinio data 2020]), „Medvėgalio pilis ir Medininkų žemė XIV amžiuje“, p. 8–40. https://www.academia.edu/67802177/Medv%C4%97galio_pilis_ir_Medinink%C5%B3_%C5%BEem%C4%97_XIV_am%C5%BEiuje_Medv%C4%97galio_archeologinio_komplekso_naujausi%C5%B3_tyrim%C5%B3_duomenys_Klaip%C4%97da_Klaip%C4%97dos_universitetas_2020_i_e_2021_p_8_40
+
+## 5. Ko dar negalima daryti
 
 1. Neįtraukti šių formų į aktyvų xcu žodyną kaip ATTESTED.
 2. Nenaudoti jų kaip įrodymo, kad žinome visą kuršių fonologiją ar morfologiją.
@@ -68,7 +83,7 @@ Straipsnio pradžioje Mažiulis aptaria lietuvių tarmės formas *auka / *aukas 
 4. Neužpildyti trūkstamų garsų ar galūnių pagal latvių kalbą.
 5. Prieš priimant hipotezę, patikrinti visą Mažiulio straipsnį, jo cituojamas istorines formas, ankstesnes etimologijas ir alternatyvius aiškinimus.
 
-## 5. Kitas tyrimo darbas
+## 6. Kitas tyrimo darbas
 
 - Perskaityti visą straipsnį, ypač p. 91–99.
 - Išrašyti kiekvieną minimą XIV–XV a. vietovardžio formą su šaltinio nuoroda.
