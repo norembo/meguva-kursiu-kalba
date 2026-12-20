@@ -1,57 +1,67 @@
 # Šaltinių tekstologinė patikra
 
-## Kodėl šis failas sukurtas
+## Tikslas
 
-Projektas turi atskirti dokumento originalą, kritinio leidimo tekstą, vėlyvą nuorašą / vertimą ir vėlesnio tyrėjo citatą. Jei šios grandys suplakamos, viena rašybos forma gali būti klaidingai pateikta kaip tiesioginis XIII a. paliudijimas.
+Atskirti dokumento originalą, kritinio leidimo transkripciją, vėlyvą nuorašą ar vertimą ir vėlesnio tyrėjo citatą.
 
-## 1. 1252 m. liepos 29 d. forma
+## 1. 1252-07-29: Megowwe / Megouwe
 
-- Herder-Institut, erg0203, nurodo originalų pergamentą ir transkribuoja **Megouwe**: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
-- A. Bezzenbergeris (1894, p. 95–96), pastaboje apie Bunge *UB I*, Nr. 236, sp. 295, aiškiai rašo, kad Bunge spaudinyje yra klaida **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**.
-- Taigi M/N klausimas išspręstas pagal Bezzenbergerio nurodytą originalo patikrą: originalo pradžia **M-**, ne **N-**. Herder-Institut **Megouwe** ir Salio **Megowwe** skirtumas (uw / ww) dar tikrintinas pagal pergamento vaizdą.
+- Herder-Institut erg0203 nurodo išlikusį originalų pergamentą ir transkribuoja **Megouwe**: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1130
+- Bunge *UB* I, Nr. 236, sp. 295 spaudinyje buvo **Negowwe**.
+- Augustas Bezzenbergeris (1894, p. 95–96) nurodo, kad originaliame Karaliaučiaus archyvo pergamente yra **Megowwe**, ne *Negowwe*. Jis taiso ir kitas to paties Bunge spaudinio vietas.
+- Todėl **M-** pradžia paremta originalo patikra; *Megowwe / Megouwe* raidžių skirtumas dar turi būti sutikrintas pagal pergamento vaizdą.
 
-## 2. 1252 m. vyskupo atsakomojo akto data
+Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, bet p. 158 aptaria **Megouwe, Megowe, Megowen** ir nurodo Bezzenbergerio pataisą. Salys nėra originalo M/N skaitymo korekcijos autorius.
 
-- Herder-Institut Bauer013a įrašo antraštė datuoja dokumentą **1252-08-01** ir nurodo, kad tekstas perduotas per apie 1340 m. vokišką vertimą iš Goldingeno kopialinės knygos: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
-- Salys (1930), p. 150, tą atsakomąjį aktą datuoja **1252-08-12**.
-- Kol nepalygintas Bunge Urkundenbuch I, p. 298, ir datavimo formulė, skirtumas paliekamas atviras.
+## 2. 1252 m. vyskupo atsakomasis aktas
 
-## 3. 1253 m. liepos 20 d. du susiję aktai
+- Herder-Institut Bauer013a antraštė datuoja aktą **1252-08-01**; tekstas remiasi A. Bauerio nuorašu iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
+- Salys (1930, p. 150), cituodamas Bunge *UB* I, p. 298, nurodo **1252-08-12**.
+- Herder-Institut publikuoto vokiško teksto pabaigoje yra *in dem manede des oysten*, bet nėra aiškaus dienos skaitmens.
 
-- **Bauer024**: Eberhardo von Sayn lotyniškas aktas; apraše nurodoma notaro 1253-07-20 patvirtinta kopija, išlikusi apie 1400 m. nuoraše. Jame yra Megowe ir vietovardžiai Palangen, Maytenite, Kankes, Dwiristes, Dupie, Nebarge, Laxdine, Aggenie: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- **Bauer025**: Kuršo vyskupo atsakomasis aktas; tekstas remiasi XIV a. vokišku vertimu iš Goldingeno kopialinės knygos. Jame randama Megowen ir Palanghen: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1
-- Tai atskiri susiję aktai. Bauer025 vokiškos formos nėra tiesioginė lotyniško originalo transkripcija.
+**Būsena:** neišspręsta diena. Kol nesutikrintas Bunge p. 298 ir datavimo formulės perdavimas, negalima rinktis vienos datos kaip galutinės.
 
-## 4. Salio analizė: galūnė ir etimologijos ribos
+## 3. 1253-04-04: du susiję dokumentai
 
-Salys (1930, skyrius „Megowe“, p. 158) aiškiai rašo, kad dokumentuose vartojamos formos **Megouwe, Megowe, Megowen** ir kad vardas turi lietuvių kraštų pavadinimams dažnai būdingą priesagą **-uva**. Jis šaknies balsio kokybę siūlo lyginti su Mēgalis vietovardžiu prie Klaipėdos ir, remdamasis Bezzenbergerio argumentu, atmeta Mėguvos sutapatinimą su Mėgaliais prie Klaipėdos.
+- **Bauer020** – Kuršo vyskupo Heinricho aktas, kopija apie 1400 m., GStAPK, XX. HA, OBA 19; data *II nonas Aprilis* = balandžio 4 d. Megowe sąrašai: Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- **erg0205** – Eberhardo von Sayn ordino pusės aktas, leidimo tekstas pagal 1940 m. leidinį, paremtą XVI a. kopija. Ta pati data – balandžio 4 d.; sąrašuose yra Palange, Maitinite, Kaukis, Dwiristis, Dipie; Neberge/Niberge, Lactifoine, Aggenine; Matwa, Gorene. https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
+- Salys (1930, p. 150–151) pažymi, kad Bunge *UB* I, sp. 328 nurodyta balandžio 5 d., tačiau pagal Engelmann (*Mitteilungen* IX, p. 429, past. 227) tai spaudos klaida.
 
-Šią hipotezę būtina pateikti kaip **Salio etimologinį aiškinimą**, o ne kaip įrodytą faktą. Ji paaiškina galimą darybą, tačiau pati savaime neatskleidžia šaknies reikšmės. Bezzenbergerio 1894 m. pastaba apie Megowwe / Negowwe yra atskiras tekstologinis klausimas, ne Salio galūnės analizės paneigimas.
+**Būsena:** projekto data **1253-04-04**; Bunge balandžio 5 d. – spaudos klaida, ne lygiavertė data.
 
-## 5. Tyrimo būklė
+## 4. 1253-07-20: Bauer024 ir Bauer025
+
+- **Bauer024** – Eberhardo von Sayn lotyniškas aktas; notaro 1253 m. patvirtinta kopija, išlikusi apie 1400 m. nuoraše. Jame Megowe, Mattwa/Gowrene, Palangen/Maytenite/Kankes/Dwiristes/Dupie, Nebarge/Laxdine/Aggenie. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+- **Bauer025** – vyskupo Heinricho atsakomasis aktas; A. Bauerio nuorašas iš XIV a. vokiško vertimo, taip pat nurodytas XV a. pergamentinis nuorašas. Jame **Megowen**, Matwa/Govrene, Palanghen/Maytenite/Kaukis/Dwiristen/Dupie, Nebarge/Laxdine/Aggenine. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+
+Tai du atskiri susiję aktai. **Megowen** paliudyta vokiškoje vertimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje.
+
+## 5. Salio etimologija
+
+Salys (1930, poskyris „Megowe“, spausdinto darbo p. 158; *Raštai IV* PDF p. 172) nurodo formas **Megouwe, Megowe, Megowen** ir siūlo lietuvių kraštų vardams dažnai būdingą **-uva** priesagą. Šaknies balsio kokybę jis lygina su Mēgalis vietovardžiu prie Klaipėdos ir, remdamasis Bezzenbergeriu, atmeta Mėguvos sutapatinimą su Mėgaliais.
+
+Tai Salio etimologinė hipotezė, o ne įrodyta šaknies reikšmė. To paties skyriaus galūnių aptarime jis perspėja, kad galūnių aiškinimas kaip „vandenys“ yra aksioma, kuriai trūksta įrodymo. Ši pastaba riboja semantinį aiškinimą, bet nereiškia, kad Salys atsisakė -uva analizės.
+
+## 6. Tyrimo būklė
 
 | Klausimas | Būsena |
 |---|---|
-| 1252-07-29 Megowwe / Megouwe | Salys išsprendžia M/N klaidą; ww / uw skirtumas dar sutikrintinas |
-| 1252-08-01 / 08-12 | Neišspręstas datos neatitikimas |
-| 1253-07-20 Bauer024 ir Bauer025 | Dokumentai atskirti; tekstų perdavimo grandinės užfiksuotos |
+| 1252-07-29 M/N raidė | Išspręsta pagal Bezzenbergerio originalo patikrą: M- |
+| 1252-07-29 ww / uw | Reikia pergamento vaizdo kolacijos |
+| 1252 vyskupo atsakomojo akto diena | Neišspręsta: Herder antraštė 08-01; Salys/Bunge 08-12; vokiškame tekste tik mėnuo |
+| 1253-04-04 / 04-05 | 04-04; Bunge 04-05 – spaudos klaida pagal Salį ir Engelmann |
+| 1253-07-20 Bauer024 / Bauer025 | Dokumentai atskirti, perdavimo grandinės užfiksuotos |
 | -uva analizė | Salio pasiūlyta etimologinė hipotezė; šaknies reikšmė neįrodyta |
-| Mėguvos šaknies reikšmė | Nežinoma / neįrodyta |
 
-## Pagrindiniai šaltiniai
+## 7. Pagrindiniai šaltiniai
 
-- Bezzenberger, August. (1894). „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 79–136, ypač p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
-- Salys, Antanas. *Die žemaitischen Mundarten* (1930), skyrius „Megowe“, p. 158: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
-- Herder-Institut erg0203, 1252-07-29: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
-- Herder-Institut Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
-- Herder-Institut Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- Herder-Institut Bauer025, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1
+- Bezzenberger, August. (1894). „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
+- Salys, Antanas. *Die žemaitischen Mundarten* (1930), p. 150–151 ir poskyris „Megowe“, p. 158; reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- Herder-Institut erg0203: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1130
+- Herder-Institut Bauer013a: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
+- Herder-Institut Bauer020: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- Herder-Institut erg0205: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
+- Herder-Institut Bauer024: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+- Herder-Institut Bauer025: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
 
-
-## 6. Vėlesnės sintezės ir Būgos vaidmens ribos
-
-Jonas Kabelka, *Baltų filologijos įvadas* (1982), p. 68, pateikia formas **Mėguva, Mėgava** ir istorinius variantus **Megowe, Megowen, Negouwe**, vardą priskirdamas kuršiškam sluoksniui. Šiame puslapyje jis nepateikia Mėguvos šaknies etimologijos. Todėl Mėgava registruojama kaip vėlesnėje mokslinėje sintezėje paliudyta lietuviška forma, bet ne kaip atskirai patikrinta XIII a. dokumento forma.
-
-Salio nuorodos į **Būga, LKŽ II, CXXIII–CXXIV** pateikiamos prie vietovardžių lokalizavimo / kuršiškų vietovardžių aptarimo. Iš patikrinto Salio teksto negalima daryti išvados, kad Būga pasiūlė būtent Mėguvos vardo šaknies etimologiją. Šiuo metu tokio Būgos aiškinimo neradome; jo nepriskiriame.
-
-Šaltinis: Kabelka, *Baltų filologijos įvadas* (1982), p. 68: https://tautosmenta.lt/wp-content/uploads/lituanistika/Kabelka_1982_LT.pdf
+Išsamus auditas: docs/full-source-audit-2026-12-20.md.
