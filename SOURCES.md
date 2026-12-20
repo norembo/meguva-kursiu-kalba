@@ -31,6 +31,28 @@
    https://sfc.shmf.ku.lt/knkka/en/apie  
    Skaitmeninis istorinių dokumentų, garso ir etninės kultūros šaltinių archyvas. Jo medžiaga susijusi su kuršininkais, todėl naudojant būtina aiškiai nurodyti šį kontekstą.
 
+## Mėguva, Palanga ir vietovardžiai
+
+7. **Visuotinė lietuvių enciklopedija.** „Mėguva“.  
+   https://www.vle.lt/straipsnis/meguva/  
+   Nurodo Mėguvą kaip pietų kuršių istorinę žemę, jos apytiksles ribas, Palangos, Šventosios ir Kretingos priklausymą bei 1252 m. paminėjimą. Enciklopedinis antrinis šaltinis; pirminį dokumentą būtina tikrinti atskirai.
+
+8. **Žulkus, Vladas.** „Palangos priešistorė ir viduramžiai archeologo akimis“, I dalis – „Mėguvos gyvenvietės“.  
+   Internetinė publikacijos kopija: https://old.straipsniai.lt/archeologija/puslapis/9118  
+   Aptaria 1252–1253 m. dokumentuose minimus Mėguvos gyvenviečių vardus ir jų identifikavimo problemas. Kopija nėra pirminis dokumentas; naudoti kaip nuorodą į archeologinį tyrimą.
+
+9. **Rapa, Sanda. (2020).** “Baltiskie vietvārdu elementi.” *Scriptus Manet*, 12.  
+   DOI: https://doi.org/10.37384/SM.2020.12.053  
+   Aptaria kuršiškos ir lietuviškos kilmės bendrinius vietovardžių elementus Latvijoje bei alternatyvias etimologijas.
+
+10. **Mažiulis, Vytautas. (2008).** „Dėl kuršių kalbos palikimo“. *Baltistica*, 43(1), 91–99.  
+    DOI: https://doi.org/10.15388/Baltistica.43.1.1211  
+    Pateikia atskirų galimų kuršiškų etimologijų analizę; tai konkrečios autoriaus hipotezės, kurias reikia vertinti atskirai.
+
+11. **Kačiuškienė, Genovaitė.** „Baltic Languages“, tarptautinio kultūros kelio „Balts’ Road“ informacinė medžiaga.  
+    https://www.baltukelias.lt/en/editable-separated/id-413/  
+    Pateikia apžvalgą apie kuršių kalbos duomenų pobūdį ir kelis tradiciškai kuršių palikimui priskiriamus žodžius. Tai informacinis, ne specializuotas recenzuotas žodyno šaltinis; leksiniai teiginiai laikomi tik tyrimo pradžios nuorodomis.
+
 ## Naudojimo taisyklė
 
 Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį šaltinį, puslapį ar archyvinę signatūrą, originalią formą, kalbinį kontekstą, autoriaus teiginį atskirai nuo projekto interpretacijos ir patikimumo žymą.
