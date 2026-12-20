@@ -22,6 +22,7 @@ Tikslas – rinkti, aprašyti ir kritiškai vertinti duomenis apie senąją kur�
 | proposed_etymology | Mokslinėje literatūroje pasiūlyta kilmė; tai savaime neįrodo, kad forma kuršiška. |
 | substrate_candidate | Galimas kuršiškas substrato elementas, kurio kilmė diskutuojama. |
 | reconstruction | Aiškiai pažymėta mokslinė rekonstrukcija, paremta nurodytais duomenimis. |
+| indirect_comparative_evidence | Netiesioginiai kontaktų duomenys iš kitos kalbos; ne tiesioginis kuršių formos paliudijimas. |
 | uncertain | Duomenų nepakanka tvirtai išvadai. |
 | rejected | Hipotezė atmesta arba nepakankamai pagrįsta. |
 
