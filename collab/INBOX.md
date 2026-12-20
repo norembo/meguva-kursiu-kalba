@@ -38,6 +38,12 @@ Failas: sources/lexical-hypotheses.md
 Sudėtingumas: 5
 **Pateikta:** pirminė santrauka pagal leidėjo pateiktą straipsnio anotaciją. **Laukia viso straipsnio ir nepriklausomos patikros.**
 
+### task-meguva-011 — Šiaurės žemaičių kuršiško substrato hipotezių patikra
+Patikrinti Pakalniškienės ir Lubienės (2018) straipsnį apie šiaurės žemaičių somatonimus ir kuršišką pėdsaką. Iš viso straipsnio išrašyti konkrečias leksemas, jų reikšmes, paplitimą, ankstyviausius paliudijimus, argumentus ir alternatyvias etimologijas. Atskirti tarmėje paliudytą žodį nuo substrato hipotezės ir nuo tiesioginio xcu paliudijimo. 2025 m. somatonimų monografiją naudoti tarmės leksikai ir geografijai, ne automatiškai kuršiškai kilmei įrodyti. Kuršininkų duomenis laikyti atskirai.
+Failas: sources/substrate-research.md
+Sudėtingumas: 5
+**Pateikta:** šaltinių apžvalga ir metodika; konkrečios leksemos dar nepatvirtintos. **Laukia viso straipsnio analizės ir nepriklausomos patikros.**
+
 ### task-meguva-008 — Gramatinių paliudijimų paieška
 Ieškoti tikrų istorinių xcu gramatinių duomenų. Neužpildyti spragų kitų kalbų paradigmomis. Jei duomenų nerandama, dokumentuoti paieškos ribas ir palikti kategoriją nenustatytą.
 Failas: grammar/attestations.md  
