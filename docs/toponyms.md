@@ -41,7 +41,7 @@ Joks vietovardis nebus pažymėtas kaip kuršiškas, kol nebus pateiktas konkret
 
 ## 1253 m. dokumentuose paliudyti Mėguvos vietovardžiai
 
-Herder-Institut skaitmeniniame Kuršo dokumentų leidime pateikiami du 1253 m. dalybų aktai. Juose teritorija vadinama **Megowe**.
+Herder-Institut skaitmeniniame Kuršo dokumentų leidime pateikiami keturi susiję 1253 m. aktai iš dviejų dalybų etapų: du 1253-04-04 dokumentai ir du vėlesni dalybų patvirtinimo aktai. Juose teritorija vadinama **Megowe**, o Bauer025 vokiškoje tradicijoje – **Megowen**.
 
 - 1253-04-04 (Bauer020, vyskupo aktas): Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene.
 - 1253-04-04 (erg0205, ordino pusės aktas): Palange, Maitinite, Kaukis, Dwiristis, Dipie; Neberge/Niberge, Lactifoine, Aggenine; Matwa, Gorene.
