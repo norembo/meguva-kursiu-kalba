@@ -86,6 +86,7 @@ Pradinis žodynas sąmoningai tuščias: [dictionary/entries.json](dictionary/en
 - [Tekstologinė šaltinių patikra](docs/source-textual-audit.md)
 - [Išsamus šaltinių auditas (2026-12-20)](docs/full-source-audit-2026-12-20.md)
 - [Leksinių pėdsakų registras](docs/lexical-leads.md)
+- [Netiesioginiai duomenys iš lyvių kalbos](docs/indirect-livonian-evidence.md)
 - [Bibliografija](SOURCES.md)
 - [Prisidėjimo taisyklės](CONTRIBUTING.md)
 
