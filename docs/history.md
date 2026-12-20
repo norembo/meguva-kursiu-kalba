@@ -22,7 +22,7 @@ Kadangi tiesioginių tekstų trūksta, tyrimas gali remtis:
 Šiame projekte būtina atskirti:
 
 - **Senąją kuršių kalbą** – viduramžių kuršių bendruomenių kalbą, kurios duomenys fragmentiški.
-- **Kuršininkų kalbą** – Kuršių nerijoje vartotą baltų kalbos atmainą, susiformavusią vėlesniu laikotarpiu Kuršo dialektų pagrindu. Ji dokumentuota garso įrašais ir rašytiniais šaltiniais, o jos fonetikai skirta D. Kiseliūnaitės 2022 m. monografija.
+- **Kuršininkų kalbą** – Kuršių nerijoje vartotą baltų geolektą, susiformavusį maždaug XV–XVIII a. iš iš Kuršo atvykusių kolonistų dialektų, vėliau veikusį lietuvių ir vokiečių kalbų aplinkoje. Ji dokumentuota rašytiniais šaltiniais ir garso įrašais; jos fonetikai skirta D. Kiseliūnaitės 2022 m. monografija. Tai atskiras vėlesnis tyrimo objektas, o ne tiesioginis įrodymas, kad turime senosios viduramžių kuršių kalbos tęsinį.
 
 Kuršininkų kalbos duomenys gali būti lyginamasis šaltinis, bet jų negalima automatiškai perkelti į senąją kuršių kalbą.
 
@@ -45,3 +45,10 @@ Mėguvos istorinis ryšys su pietų kuršiais yra dokumentuojamas enciklopediniu
 ## 7. Pagrindinė išvada
 
 Galima tirti kuršiškąjį paveldą, bet negalima sukurti tariamai pilnos „senosios kuršių kalbos“ iš kelių neaiškios kilmės žodžių. Projekto vertė bus jo šaltinių kokybė, aiškus neapibrėžtumo žymėjimas ir galimybė patikrinti kiekvieną teiginį.
+
+
+## 8. Kuršininkų kalbos chronologinis atskyrimas
+
+D. Kiseliūnaitės 2022 m. monografijos aprašas Kuršininkų kalbą apibrėžia kaip Kuršių nerijos baltų geolektą, kurio ištakos siejamos su iš Kuršo atvykusiais kolonistais maždaug XV–XVIII a. Šį geolektą tyrinėjame atskirai nuo XIII a. senosios kuršių kalbos. Kuršininkų medžiaga gali padėti tirti vėlesnius kalbų kontaktus ir reliktus, bet jos formos negali būti automatiškai įrašomos į senosios kuršių kalbos žodyną.
+
+Šaltinis: Kiseliūnaitė, Dalia. *Kuršių nerijos kuršininkų kalba. I dalis: Fonetika ir fonologija* (2022), DOI: https://doi.org/10.35321/e-pub.41.kursininku-kalba-I-dalis.
