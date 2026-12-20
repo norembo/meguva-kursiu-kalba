@@ -34,7 +34,7 @@ Dokumento 50 eilutėje pakartojama, kad *Loke* ir *Dames* yra Donzare ir Megowe 
 
 | Data | Forma | Šaltinio / perdavimo pastaba |
 |---|---|---|
-| 1252-07-29 | **Megouwe** | Lotyniškas aktas; leidimo apraše nurodytas originalus pergamentas. |
+| 1252-07-29 | **Megowwe / Megouwe** | Bezzenbergerio originalo skaitymas / Herder-Institut transkripcija to paties pergamento. |
 | 1252-08-01 | **Megowe** | Vokiškas tekstas, perduotas per apie 1340 m. vertimą. |
 | 1253-04-04 | **Megowe** | Lotyniškas tekstas, išlikęs per apie 1400 m. kopiją. |
 | 1253-07-20 | **Megowe** | Lotyniškas tekstas; leidime nurodytas notaro patvirtintas 1253 m. kopijos liudijimas ir vėlesnė kopijų tradicija. |
