@@ -3,6 +3,7 @@
   "method": "STRICT",
   "language_scope": "Old Curonian (medieval Curonian); do not conflate with Kursenieku",
   "entries": [],
+  "research_leads": "See docs/lexical-leads.md; leads are not accepted dictionary entries.",
   "entry_schema": {
     "id": "unique-stable-id",
     "lemma": "exactly attested form or explicitly marked reconstruction",
