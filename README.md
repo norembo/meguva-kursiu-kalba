@@ -2,104 +2,108 @@
 
 **Mokslinis dokumentavimo ir atsargios rekonstrukcijos projektas.**
 
-Tikslas – rinkti, aprašyti ir kritiškai vertinti duomenis apie senąją kuršių kalbą ir kuršiškąjį paveldą šiaurės vakarų Lietuvoje, ypatingą dėmesį skiriant Palangos ir istorinės Mėguvos regionui.
+Tikslas – rinkti, aprašyti ir kritiškai vertinti duomenis apie senąją kuršių kalbą ir kuršiškąjį paveldą šiaurės vakarų Lietuvoje, ypatingą dėmesį skiriant Palangai ir istorinei Mėguvos žemei.
 
-> **Svarbu:** senoji kuršių kalba nėra išsamiai paliudyta rašytiniais tekstais. Projektas neteiks spėjamų formų kaip tikrų istorinių žodžių. Kiekvienas įrašas turės šaltinį, datą, geografinį kontekstą ir patikimumo žymą.
+> **Svarbu:** senoji kuršių kalba nėra išsamiai paliudyta rašytiniais tekstais. Projektas neteiks spėjamų formų kaip tikrų istorinių žodžių. Kiekvienas įrašas turi turėti šaltinį, datą, geografinį kontekstą ir patikimumo žymą.
 
 ## Tyrimo principai
 
 1. **STRICT metodas.** Skelbiame tik tai, ką leidžia pagrįsti patikimi šaltiniai.
-2. **Atskirkime kalbas.** Senoji kuršių kalba nėra tas pats, kas kuršininkų kalba – vėlesnis Kuršių nerijos baltų geolektas, susiformavęs Kuršo dialektų pagrindu.
+2. **Kalbų atskyrimas.** Senoji kuršių kalba nėra tas pats, kas vėlesnė Kuršininkų kalba – Kuršių nerijos baltų geolektas, susiformavęs iš Kuršo atvykusių kolonistų dialektų maždaug XV–XVIII a.
 3. **Jokių išgalvotų formų.** Rekonstrukcijos, hipotezės, skoliniai ir paliudyti duomenys žymimi atskirai.
-4. **Atsekamumas.** Kiekvienas žodyno įrašas privalo turėti šaltinio nuorodą ir paaiškinimą.
-5. **Atvirumas diskusijai.** Ginčytini klausimai žymimi kaip ginčytini.
-
-## Projekto sritys
-
-- docs/history.md – istorinis ir kalbinis kontekstas.
-- docs/methodology.md – duomenų ir rekonstrukcijų vertinimo taisyklės.
-- docs/toponyms.md – vietovardžių tyrimų registras.
-- dictionary/entries.json – struktūruotas žodyno registras.
-- SOURCES.md – bibliografija ir skaitmeniniai šaltiniai.
-- CONTRIBUTING.md – kaip prisidėti.
+4. **Atsekamumas.** Kiekvienas žodyno įrašas privalo turėti šaltinio nuorodą, puslapį ar archyvinį identifikatorių.
+5. **Neapibrėžtumo žymėjimas.** Ginčytini klausimai paliekami ginčytini, o ne išsprendžiami spėjimu.
 
 ## Patikimumo žymos
 
 | Žyma | Reikšmė |
 |---|---|
 | attested | Forma tiesiogiai paliudyta patikimame istoriniame šaltinyje. |
-| proposed_etymology | Mokslinėje literatūroje pasiūlyta kilmė; tai nėra savaime įrodymas, kad forma kuršiška. |
+| proposed_etymology | Mokslinėje literatūroje pasiūlyta kilmė; tai savaime neįrodo, kad forma kuršiška. |
 | substrate_candidate | Galimas kuršiškas substrato elementas, kurio kilmė diskutuojama. |
 | reconstruction | Aiškiai pažymėta mokslinė rekonstrukcija, paremta nurodytais duomenimis. |
 | uncertain | Duomenų nepakanka tvirtai išvadai. |
 | rejected | Hipotezė atmesta arba nepakankamai pagrįsta. |
 
-## Mokslinis atskaitos taškas
+## Pagrindiniai dokumentiniai rezultatai
 
-Kuršių kalba laikoma išnykusia baltų kalba, tačiau jos vieta baltų kalbų klasifikacijoje ir atskirų formų interpretacija išlieka diskusijų objektas. Tiesioginių kalbos tekstų išlikę labai mažai; tyrimai remiasi vietovardžiais, asmenvardžiais, istorinių šaltinių duomenimis ir galimais kalbiniais pėdsakais kaimyninėse kalbose.
+### 1252 m. liepos 29 d.
 
-## Pirmojo tyrimo etapo išvados
+Herder-Institut erg0203 skaitmeninė transkripcija pateikia **Megouwe**. Augustas Bezzenbergeris (1894, p. 95–96), patikrinęs Karaliaučiaus archyvo pergamentą, nurodo, kad originalo forma yra **Megowwe**, o Bunge spaudinyje klaidingai buvo **Negowwe**. Taigi M/N klausimas išspręstas; *ww / uw* skirtumas dar turi būti sutikrintas pagal pergamento vaizdą.
 
-- VLE nurodo Mėguvą kaip pietų kuršių istorinę žemę, kuriai priklausė Palanga, Šventoji ir Kretinga; pirmasis paminėjimas – 1252 m.
-- V. Kardelis (2017) pabrėžia, kad turimų kalbinių duomenų nepakanka aiškiai atskirti kuršių kalbą nuo kitų mažųjų baltų kalbų vien pagal tradiciškai nurodomus požymius.
-- L. Vaba (2014) pažymi, kad kuršių kalbos tekstų beveik neišliko; išimtimi laikoma Simono Grunau kronikoje pateikta malda, kurios kalbinė tapatybė pati yra neaiški.
-- Todėl pradinis žodynas lieka tuščias, o žinomi „kuršiški“ žodžiai pirmiausia registruojami kaip tikrintini tyrimo pėdsakai.
+### 1252 m. vyskupo atsakomasis aktas
 
-## Statusas
+Vokiškoje XIV a. vertimo tradicijoje randama forma **Megowe**. Herder-Institut antraštėje nurodo rugpjūčio 1 d., o Salys (1930, p. 150), cituodamas Bunge, – rugpjūčio 12 d. Išlikusiame vokiškame tekste dienos skaitmens nėra, todėl tiksli diena lieka neišspręsta.
 
-Projektas pradėtas. Pirmasis šaltinių patikros etapas atliktas; toliau plečiame bibliografiją, tiriame Mėguvos dokumentus ir registruojame leksinius bei vietovardžių kandidatus jų nepatvirtindami iš anksto.
+### 1253 m. dalybų dokumentai
 
+- 1253-04-04 yra du atskiri susiję aktai: Bauer020 (vyskupo Heinricho) ir erg0205 (Eberhardo von Sayn ordino pusės).
+- 1253-07-20 taip pat yra du atskiri susiję aktai: Bauer024 (Eberhardo von Sayn lotyniškas aktas) ir Bauer025 (vyskupo Heinricho vokiškas atsakomasis aktas).
+- Šiuose dokumentuose paliudytos formos **Megowe** ir vokiškoje Bauer025 vertimo tradicijoje **Megowen**.
+- 1253-04-04 aktų vietovardžių sąrašuose randama **Palange**, o liepos 20 d. aktuose – **Palangen / Palanghen**.
+- Bunge leidinio sp. 328 nurodyta 1253-04-05 data, pagal Salio nurodytą Engelmann pastabą, yra spaudos klaida; dokumentų data – 1253-04-04.
 
-## Naujas dokumentinis tyrimo etapas
+### 1291 m. sausio 6 d.
 
-Sukurtas `docs/1252-1253-documentary-record.md`: užfiksuoti 1253 m. balandžio 4 d. ir liepos 20 d. Kuršo dalybų aktai, jų Megowe vietovardžių sąrašai ir formų palyginimas. Dokumentuose paliudyta forma **Palange / Palangen**. Tai svarbus Palangos vardo istorijos liudijimas, bet dar ne galutinis etimologinis įrodymas. Šaltinių leidimo pastabos įspėja, kad daugelio vietų lokalizacija nėra nustatyta.
+Memelyje sudarytame dalybų akte Mėguvos žemė vėl minima forma **Megowe**. Leidimo pagrindas – XVI a. pradžios kopialinės knygos tradicija.
 
+## Mėguvos vietovardžiai
 
-## 1252 m. dokumentų patikra
+Salys (1930) siūlo kai kurių 1253 m. dokumentų vietovardžių lokalizacijas. **Palangen = Palanga** yra aiškiausia tapatybė; Virkštininkų ir Lazdininkų sąsajos yra mokslininko pasiūlytos lokalizacijos, o Aggemine ir Dupie tapatybės lieka hipotetinės. Kaukis, Maytenite, Matwa ir Neberge šiame etape neidentifikuoti.
 
-Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas – **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. Leidimo apraše nurodytas originalus pergamentas. 1252 m. vyskupo atsakomajame akte randama forma **Megowe**, tačiau tiksli diena ginčytina: Herder-Institut antraštėje pateikia rugpjūčio 1 d., Salys (cituodamas Bunge) – rugpjūčio 12 d.; išlikusiame vokiškame tekste dienos skaitmens nėra. 1252 m. balandžio 19 d. aktas Mėguvos nemini. Išsamiau: `docs/1252-megowe-attestations.md`.
+Dokumentų vietovardžiai savaime neįrodo kuršiškos etimologijos. Žr. [vietovardžių lokalizacijų registrą](docs/meguva-toponym-localizations.md).
 
+## Mėguvos istorija ir kuršių kalbos ribos
 
-## 1291 m. liudijimas ir vardo etimologija
+VLE Mėguvą apibūdina kaip pietų kuršių istorinę žemę, kuriai priklausė Palanga, Šventoji ir Kretinga. Salys Mėguvą taip pat priskiria pietų Kuršo teritorijai ir teigia, kad XIII a. viduryje šias žemes gyveno kuršiai.
 
-1291 m. sausio 6 d. Memelyje sudarytame dalybų akte Mėguva vėl minima forma **Megowe**. Dokumentas leidžia sekti vardo vartojimą po 1252–1253 m., nors jo tekstas išlikęs per XVI a. pradžios kopialinės knygos tradiciją. A. Salys (1930, p. 158) aptaria Megouwe, Megowe, Megowen formas ir siūlo **-uva** priesagos analizę; tai etimologinė hipotezė, o ne įrodyta šaknies reikšmė. Išsamiau: `docs/1291-and-name-etymology.md`.
-
-
-## Šaltinių tekstologinė patikra
-
-Atlikta ankstesnių įrašų kontrolė. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; *ww / uw* skirtumas dar tikrintinas pagal pergamento vaizdą. 1252 m. vyskupo atsakomojo akto diena lieka neišspręsta: Herder-Institut antraštėje – rugpjūčio 1 d., Salys/Bunge – rugpjūčio 12 d., o išlikęs vokiškas tekstas dienos skaitmens nepateikia.
-
-Atskirtas ir 1253-07-20 vyskupo atsakomasis aktas Bauer025 nuo Eberhardo von Sayn akto Bauer024. Bauer025 vokiškoje XIV a. vertimo tradicijoje paliudyta forma **Megowen**. Daugiau: `docs/1252-megowe-attestations.md` ir `docs/1252-1253-documentary-record.md`.
-
-Pagrindinė dokumentacijos kalba – lietuvių.
-
-
-## Svarbi Salio teksto korekcija
-
-Augustas Bezzenbergeris 1894 m. (p. 95–96) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Todėl projekto ankstesnė pastaba, kad Salys pats patikrino originalą, buvo klaidinga. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
-
-Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
-
-
-## Kritinė tekstologinė korekcija
-
-Augustas Bezzenbergeris 1894 m. (p. 95–96) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
-
-Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
-
-
-## Pilnas šaltinių auditas (2026-12-20)
-
-Pridėtas [dokumentų ir teiginių auditas](docs/full-source-audit-2026-12-20.md). Jame atskirti 1252-07-29 originalas, 1252 m. vyskupo atsakomojo akto datos neatitikimas, du 1253-04-04 dokumentai ir du 1253-07-20 dokumentai. Patikslinta, kad 1253 m. balandžio 5 d. Bunge leidinio data yra spaudos klaida pagal Salio nurodytą Engelmann pastabą; dokumentų data – balandžio 4 d.
-
-Pagrindiniai atviri klausimai: 1252 m. atsakomojo akto tiksli diena, 1252 m. originalo *Megowwe / Megouwe* raidžių kolacija ir atskirų 1253 m. vietovardžių lokalizacija.
-
-
-## Mėguvos vietovardžių lokalizacijos
-
-Pridėtas atskiras Salio siūlytų vietovardžių tapatybių registras: [docs/meguva-toponym-localizations.md](docs/meguva-toponym-localizations.md). Jame Palangen = Palanga atskirta nuo hipotetinių ar dar neišspręstų vardų. Taip pat atnaujintas senosios kuršių kalbos ir vėlesnio Kuršininkų geolekto chronologinis atskyrimas.
-
+Tačiau teritorijos pavadinimas ar gyventojų etnonimas savaime neatskleidžia tikslios jų kalbos struktūros. V. Kardelis (2017) pabrėžia, kad kalbinių duomenų ir aiškių kriterijų, leidžiančių atskirti kuršių kalbą nuo kitų mažųjų baltų kalbų, nepakanka; istorinės sritys ir vietovardžiai vieni patys nėra patikimas kalbos tapatybės kriterijus.
 
 ## Leksiniai substrato kandidatai
 
-Atnaujintas [leksinių pėdsakų registras](docs/lexical-leads.md), remiantis V. Vitkausko 1966 m. dialektologiniu darbu, VLE ir Mažosios Lietuvos enciklopedija. cyrulis, kūlis, pylė ir pūrai dar neįtraukti į žodyną: jų kuršiška kilmė turi skirtingo stiprumo argumentus, o tiesioginių XIII a. kuršių tekstų šie žodžiai nesudaro.
+V. Vitkausko (1966) dialektologinis darbas, VLE ir Mažosios Lietuvos enciklopedija aptaria šiuos galimus kuršiškus pėdsakus:
+
+- **cỹrulis / cyrulỹs** – vieversys; etimologai sieja su kuršių kalba, bet svarstoma ir onomatopėjinė kilmė.
+- **kūlis** – akmuo; kuršiška kilmė galima, bet neįrodyta.
+- **pỹlė** – antis; Būgos ir Vitkausko argumentai palaiko galimą kuršišką perėmimą, bet yra ir onomatopėjinės kilmės bei kitų kalbų atitikmenų.
+- **pūrai** – žieminiai kviečiai; Vitkauskas laiko tikėtinu kuronizmu, remdamasis arealu ir latvių *pūri* atitikmeniu.
+
+Nė vienas iš šių žodžių dar neįtrauktas į senosios kuršių kalbos žodyną: jie paliudyti vėlesnėse tarmėse, ne XIII a. kuršių tekstuose. Išsamiau – [leksinių pėdsakų registre](docs/lexical-leads.md).
+
+## Žodynas
+
+Pradinis žodynas sąmoningai tuščias: [dictionary/entries.json](dictionary/entries.json). Įrašai bus kuriami tik tada, kai bus aiškiai atskirtas tiesioginis paliudijimas, substrato hipotezė ir rekonstrukcija.
+
+## Dokumentacija
+
+- [Istorinis ir kalbinis kontekstas](docs/history.md)
+- [STRICT metodika](docs/methodology.md)
+- [Vietovardžių tyrimas](docs/toponyms.md)
+- [Salio vietovardžių lokalizacijos](docs/meguva-toponym-localizations.md)
+- [1252–1253 m. dokumentų registras](docs/1252-1253-documentary-record.md)
+- [1252 m. Megowe / Megouwe patikra](docs/1252-megowe-attestations.md)
+- [1291 m. liudijimas ir etimologija](docs/1291-and-name-etymology.md)
+- [Tekstologinė šaltinių patikra](docs/source-textual-audit.md)
+- [Išsamus šaltinių auditas (2026-12-20)](docs/full-source-audit-2026-12-20.md)
+- [Leksinių pėdsakų registras](docs/lexical-leads.md)
+- [Bibliografija](SOURCES.md)
+- [Prisidėjimo taisyklės](CONTRIBUTING.md)
+
+## Atviri klausimai
+
+1. Sutikrinti 1252-07-29 pergamento vaizdą ir *Megowwe / Megouwe* raidžių seką.
+2. Patikrinti 1252 m. vyskupo atsakomojo akto datavimo formulę ir Bunge *UB* I, p. 298.
+3. Patikrinti visų 1253 m. dokumentų variantų aparatus ir vietovardžių formas.
+4. Tikslinti Mėguvos vietovardžių lokalizacijas pagal vėlesnius dokumentus, archeologiją ir istorinę geografiją.
+5. Tikrinti kiekvieno leksinio kandidato arealą, ankstyviausius užrašymus ir konkuruojančias etimologijas.
+
+## Bibliografijos atramos
+
+- A. Bezzenberger (1894), p. 95–96 – 1252 m. originalo skaitymo korekcija.
+- A. Salys (1930), p. 150–151 ir poskyris „Megowe“, p. 158 – dokumentų chronologija ir -uva hipotezė.
+- V. Vitkauskas (1966), p. 155–169 – žemaičių leksinių pėdsakų dialektologija.
+- V. Kardelis (2017) – mažųjų baltų kalbų identifikavimo kriterijų kritika.
+- L. Vaba (2014) – kuršių kalbos duomenų ir galimų lyvių substrato elementų aptarimas.
+- D. Kiseliūnaitė (2022) – vėlesnio Kuršininkų geolekto atskyrimas.
+
+Pagrindinė dokumentacijos kalba – lietuvių.
