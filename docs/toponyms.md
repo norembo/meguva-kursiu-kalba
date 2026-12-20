@@ -76,3 +76,8 @@ Salys (1930, p. 158) aiškiai siūlo **-uva priesagos** analizę, remdamasis lie
 1253-04-04 yra du atskiri susiję aktai: Bauer020 (vyskupo Heinricho aktas, kopija apie 1400 m.) ir erg0205 (Eberhardo von Sayn ordino pusės aktas, leidimo tekstas pagal XVI a. kopiją). 1253-07-20 taip pat yra du atskiri aktai: Bauer024 (lotyniškas Eberhardo von Sayn aktas) ir Bauer025 (vokiškas vyskupo atsakomasis aktas, perduotas per XIV a. vertimą). Jų vietovardžių formas būtina registruoti atskirai.
 
 Išsamus tekstologinis auditas: [full-source-audit-2026-12-20.md](full-source-audit-2026-12-20.md).
+
+
+## Salio lokalizacijų registras
+
+A. Salio siūlytos Megowe vietovardžių tapatybės, jų patikimumo ribos ir teritorijos ribų rekonstrukcija atskirai aprašytos faile [Mėguvos vietovardžiai: Salio lokalizacijų registras](meguva-toponym-localizations.md). Jame aiškiai atskiriamos Palangos tapatybė, siūlomos lokalizacijos, hipotetinės tapatybės ir neišspręsti vardai.
