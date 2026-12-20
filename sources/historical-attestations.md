@@ -65,7 +65,7 @@ Archyvo apraše Mindaugo akto žemių sąraše pateikta forma *Crase*. Kražių 
 **Data:** 1252-08-01. **Perdavimas:** XIV a. vertimo kopija Goldingeno kopialbucho tradicijoje.  
 **Nuoroda:** https://dbs.herder-institut.de/en/document-text/?lang=en&nr=23
 
-Akto tekste teritorijų sąraše įrašyta **Megowe**. Tai ankstyvas teritorijos vardo onomastinis liudijimas, ne bendrinis kuršių kalbos žodis.
+Herder-Institut transkripcijoje pateikta forma **Cehtlisen [et Megowe]**. Laužtiniuose skliaustuose esantis *et Megowe* yra redakcinis papildymas, todėl jo negalima laikyti tiesiogiai išlikusiame tekste užrašyta 1252 m. forma. Šis dokumentas yra ankstyvas kontekstinis liudijimas apie pietų Kuršo teritorijų grupę, bet **ne nepriklausomas tiesioginis Megowe vardo paliudijimas**.
 
 ## 5. 1253 m. balandžio 4 d. kontraktas: erg0205
 
