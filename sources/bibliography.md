@@ -52,3 +52,10 @@ Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal pat�
 
 ## Bibliografijos naudojimo taisyklė
 Bibliografinis įrašas nėra automatinis įrodymas. Kiekvienam žodyno ar gramatikos teiginiui būtina nurodyti konkretų puslapį, originalią formą ir paaiškinti, kodėl duomuo priskiriamas xcu. Kuršininkų šaltiniai negali būti perkelti į xcu be aiškaus ir patikrinamo substrato argumento.
+
+
+## Papildomi šaltinių atskyrimo paaiškinimai
+
+- Schiller, Ch. (2014). „Kuronismen im Halleschen sog. Richter-Wörterbuch“. Res Humanitariae, 15, 105–114. DOI: https://doi.org/10.15181/rh.v0i15.837. Svarbu: Schillerio straipsnyje aptariami „kuronizmai“ yra vėlesnio kuršininkų geolekto (Kuršių nerijos ir į šiaurę nuo Klaipėdos vartotos kalbos) žodžiai, o ne automatiškai senosios kuršių kalbos (xcu) paliudijimai. Naudoti tik kuršininkų / kontaktų sluoksniui; xcu leksikai neperkelti be atskiro įrodymo.
+- Pakalniškienė, D.; Lubienė, J. (2018). „Šiaurės žemaičių kūno dalių pavadinimai. Kuršiškasis pėdsakas?“ Vakarykščio pasaulio atgarsiai, p. 40–49. https://www.lituanistika.lt/content/80188. Šiuo metu patikrintas bibliografinis įrašas ir santrauka, bet ne visas straipsnio tekstas. Santraukoje aprašoma substrato hipotezė ir nurodoma, kad autorės lygino ir latvių somatonimus. Kol visas tekstas nepatikrintas, konkrečių 2018 m. kandidatinių leksemų ar išvadų neperrašyti kaip patikrintų faktų.
+- Lubienė, J.; Pakalniškienė, D. (2025). „Šiaurės žemaičių patarmės rankų teminio pogrupio somatonimai: etnoanatominė kategorizacija ir kognityviųjų požymių raiška“. Baltistica, 60(1), 95–113. DOI: https://doi.org/10.15388/baltistica.59.1.2553. Visas PDF: https://www.journals.vu.lt/baltistica/en/article/download/44427/40956/128025. Pilnas tekstas patikrintas. Tai ŠŽ tarmės duomenų šaltinis: 120 leksemų, beveik 50 rašytinių šaltinių, 32 punktai, apie 200 pateikėjų. Jis nėra xcu žodyno ar kuršiškos kilmės įrodymas.
