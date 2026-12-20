@@ -24,7 +24,7 @@ Išvada: pradžios raidė **M-** paremta Bezzenbergerio originalo patikra; *Mego
 - Perdavimo grandinė: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; tai nėra išlikęs 1252 m. lotyniškas originalas.
 - Herder-Institut antraštė: **1252-08-01**.
 - Salys (1930, p. 150), cituodamas Bunge UB I, p. 298, nurodo **1252-08-12**.
-- Išlikusiame vokiškame tekste teritorija įvardyta **Megowe**; pabaigos datavimo formulė pateikta kaip *in dem manede des oysten*, be aiškaus dienos skaitmens.
+- Išlikusiame vokiškame tekste teritorija įvardyta **Megowe**; pabaigos datavimo formulė *in dem manede des oysten* reiškia rugpjūčio mėnesį (EWA, „ougusto“), bet nepateikia dienos skaitmens.
 
 Tiksli diena paliekama neišspręsta. Žr. docs/full-source-audit-2026-12-20.md.
 
