@@ -66,7 +66,7 @@ V. Vitkausko (1966) dialektologinis darbas, VLE ir Mažosios Lietuvos encikloped
 
 - **cỹrulis / cyrulỹs** – vieversys; etimologai sieja su kuršių kalba, bet svarstoma ir onomatopėjinė kilmė.
 - **kūlis** – akmuo; kuršiška kilmė galima, bet neįrodyta.
-- **pỹlė** – antis; Būgos ir Vitkausko argumentai palaiko galimą kuršišką perėmimą, bet yra ir onomatopėjinės kilmės bei kitų kalbų atitikmenų.
+- **pylė** – žemaičių šaltiniuose bendriau aiškinama kaip antis; vietiniame projekte užfiksuotas patikslinimas „anties patelė“. Šis semantinis niuansas dar laukia nepriklausomo šaltinio patvirtinimo. Būgos ir Vitkausko argumentai palaiko galimą kuršišką perėmimą, bet yra ir onomatopėjinės kilmės bei kitų kalbų atitikmenų.
 - **pūrai** – žieminiai kviečiai; Vitkauskas laiko tikėtinu kuronizmu, remdamasis arealu ir latvių *pūri* atitikmeniu.
 
 Nė vienas iš šių žodžių dar neįtrauktas į senosios kuršių kalbos žodyną: jie paliudyti vėlesnėse tarmėse, ne XIII a. kuršių tekstuose. Išsamiau – [leksinių pėdsakų registre](docs/lexical-leads.md).
