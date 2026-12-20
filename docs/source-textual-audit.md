@@ -24,11 +24,9 @@ Projektas turi atskirti dokumento originalą, kritinio leidimo tekstą, vėlyvą
 
 ## 4. Salio analizė: galūnė ir etimologijos ribos
 
-Svarbi ankstesnės projekto versijos korekcija: **Salys nesiūlo paprastos -uva priesagos analizės**. Jis Megowe galūnę lygina su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua (1930, p. 245–246). Jis aiškiai pažymi, kad šių galūnių aiškinimas kaip „vandenys“ yra aksioma, kuriai trūksta įrodymo.
+Salys (1930, skyrius „Megowe“, p. 158) aiškiai rašo, kad dokumentuose vartojamos formos **Megouwe, Megowe, Megowen** ir kad vardas turi lietuvių kraštų pavadinimams dažnai būdingą priesagą **-uva**. Jis šaknies balsio kokybę siūlo lyginti su Mēgalis vietovardžiu prie Klaipėdos ir, remdamasis Bezzenbergerio argumentu, atmeta Mėguvos sutapatinimą su Mėgaliais prie Klaipėdos.
 
-Salys atskiria Mėguvos vardą nuo Megallen / Mėgaliai prie Klaipėdos: jo manymu, dabartinio Megallen vardo istorinė forma ir garsų raida neleidžia jo sutapatinti su Megowe. Jis rašo, kad Megowe priskyrimas lietuvių, o ne latvių kalbai nėra būtinas, bet yra bent jau galimas.
-
-Tai nėra galutinė Mėguvos šaknies etimologija. Salys atmeta kai kuriuos ankstesnius aiškinimus, bet nepateikia patikimos šaknies reikšmės. Todėl projekte **-uva** nelaikoma Salio išvada, o Mėguvos vardo kilmė lieka atvira.
+Šią hipotezę būtina pateikti kaip **Salio etimologinį aiškinimą**, o ne kaip įrodytą faktą. Ji paaiškina galimą darybą, tačiau pati savaime neatskleidžia šaknies reikšmės. Bezzenbergerio 1894 m. pastaba apie Megowwe / Negowwe yra atskiras tekstologinis klausimas, ne Salio galūnės analizės paneigimas.
 
 ## 5. Tyrimo būklė
 
@@ -37,12 +35,13 @@ Tai nėra galutinė Mėguvos šaknies etimologija. Salys atmeta kai kuriuos anks
 | 1252-07-29 Megowwe / Megouwe | Salys išsprendžia M/N klaidą; ww / uw skirtumas dar sutikrintinas |
 | 1252-08-01 / 08-12 | Neišspręstas datos neatitikimas |
 | 1253-07-20 Bauer024 ir Bauer025 | Dokumentai atskirti; tekstų perdavimo grandinės užfiksuotos |
-| -uva analizė | Salys tokios išvados nepateikia; ankstesnis projekto teiginys atšauktas |
+| -uva analizė | Salio pasiūlyta etimologinė hipotezė; šaknies reikšmė neįrodyta |
 | Mėguvos šaknies reikšmė | Nežinoma / neįrodyta |
 
 ## Pagrindiniai šaltiniai
 
-- Salys, Antanas. *Die žemaitischen Mundarten*. Kaunas, 1930, p. 245–246 pagal originalią darbo puslapių numeraciją; skaitmeninis leidimas / perspaudas: *Raštai IV*, 1992: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- Bezzenberger, August. (1894). „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 79–136, ypač p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
+- Salys, Antanas. *Die žemaitischen Mundarten* (1930), skyrius „Megowe“, p. 158: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
 - Herder-Institut erg0203, 1252-07-29: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
 - Herder-Institut Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
 - Herder-Institut Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
