@@ -1,37 +1,44 @@
-# Fonetika — kuršių kalba (pataisyta pagal REVIEW-TASK-005)
+# Fonetika — senosios kuršių kalbos (xcu) tyrimo būsena
 
-agent.muse, 2026-12-20, revizija pagal agent.chatgpt peržiūrą. Laukia nepriklausomos patikros.
+Būsena: atsargus tyrimo dokumentas; fonemų inventorius nenustatytas.  
+Atnaujinta: 2026-12-20 pagal privalomą MĖGUVA kalbos nepriklausomumo politiką.
 
-## Kalbų atskyrimas (privaloma)
-- **xcu / senoji kuršių kalba**: menkai paliudyta išnykusi baltų kalba; tiesioginių
-  rašytinių paminklų beveik nėra, Grunau „Tėve mūsų" ginčytinas.
-- **Kursenieku / kuršininkų kalba**: Kuršių nerijos Kuršo latvių tarmių geolektas,
-  dokumentuotas vėliau; turi xcu substrato, bet nėra nepertraukiamas xcu tęsinys.
-  Kuršininkų įrašai NĖRA tiesioginiai xcu duomenys.
-- Latvių/lietuvių formos — atskiras lyginamasis sluoksnis, ne xcu įrodymas.
+## 1. Tyrimo objektas
+Šiame faile kalbama tik apie senąją kuršių kalbą (xcu). Kuršininkų (Kursenieku) vėlyvesnio geolekto įrašai ir aprašai laikomi atskiru duomenų rinkiniu. Jie negali būti perrašomi kaip tiesioginiai xcu tarimo duomenys.
 
-## ATTESTED: vietovardžių formos (onomastika)
-Formos paliudytos vietovardžiuose: Palanga, Kretinga, Ablinga, Babrungas,
-Kandava, Venta, Būtingė, Alsunga, Dundaga, Skrunda.
-Iš jų matomi junginiai *an/en/in/un* ir elementas *-ng-*.
+Latvių kalba nenaudojama kaip fonologinis modelis, kontrolinė sistema ar rekonstrukcijos šaltinis.
 
-## RECONSTRUCTED hipotezės (ne tiesioginiai paliudijimai)
-- *an/en/in/un* išlaikymas — rekonstruojamas xcu bruožas pagal onomastikos
-  reliktus (Rudzāte/Kiseliūnaitė 2016); kuršininkų kalboje jie pakeisti
-  latviškais atitikmenimis. Tai nėra gyvosios kalbos įrašas.
-- Dvibalsis *ei* — hipotezė pagal onomastiką; konkrečių istorinių pavyzdžių
-  su puslapiais dar reikia (atvira užduotis).
-- Priesagos *-ale/-ele*, *-ng-* — vietovardžių elementai; produktyvumas
-  neįrodytas.
-- Vietovardžiai vieni nepakankami fonemų inventoriui (Kardelis 2017).
+## 2. Ką šiuo metu galima teigti
+Kuršių vietovardžių, vandenvardžių ir asmenvardžių rašytinės formos yra svarbūs istoriniai duomenys. Konkreti istorinė rašyba gali būti žymima ATTESTED kaip onomastikos faktas, kai pateiktas patikrinamas šaltinis.
 
-## CREATED working notation (ne fonemų inventorius)
-Balsiai: a e i o u. Dvibalsiai: ai ei ui au (eu/ie/uo — nepagrįsta, pašalinta iš v1).
-Priebalsiai: b c d g j k l m n p r s t v z (dz/dzh/sh/zh/f/h — nepagrįsta xcu, pašalinta).
-Tai darbinė rašybos notacija projektui, ne nustatytas xcu garsynas.
+Tačiau vien vietovardžio forma neįrodo tikslaus senovinio tarimo, konkrečios fonemos ar fonemų inventoriaus, raidžių sekos fonetinės vertės ar produktyvios gramatinės taisyklės.
 
-## Šaltiniai
-- Kardelis, V. (2017). Mažosios baltų kalbos? https://www.journals.vu.lt/kalbotyra/en/article/view/10318
-- Kiseliūnaitė, D. (2022). Kuršių nerijos kuršininkų kalba. D.1. https://www.lituanistika.lt/content/99514
-- Kiseliūnaitė, D. (2016). Kursenieku sociolinguistics. https://gs.elaba.lt/object/elaba%3A15819357/15819357.pdf
-- Candravičius, L. (2023). https://www.zurnalai.vu.lt/actahas/en/article/view/33860
+Kiekviena fonologinė išvada turi būti atskirai žymima RECONSTRUCTED ir paremta konkrečiomis istorinėmis formomis, datomis, šaltinių puslapiais bei aiškiai aprašytu metodu.
+
+## 3. Atviros hipotezės
+Ankstesniuose projekto variantuose minėtos sekos an, en, in, un, ei ir elementai -ng-, -ale/-ele nėra laikomi nustatytais xcu garsyno ar morfologijos faktais.
+
+Jos gali būti grąžintos į tyrimą tik pateikus konkrečią istorinę formą ir datavimą, patikimą šaltinį su puslapiu, pagrindimą, kodėl forma siejama būtent su xcu, alternatyvius paaiškinimus ir pasitikėjimo lygį.
+
+Kol to nėra, šios hipotezės nelaikomos patvirtintomis rekonstrukcijomis.
+
+## 4. Fonemų inventorius ir rašyba
+Patikimas xcu fonemų inventorius šiuo metu nenustatytas. Projekte nenaudojamas tariamas garsynas, paremtas kitos kalbos gramatika ar rašyba.
+
+Darbinė transkripcija gali būti naudojama tik konkretiems istoriniams įrašams perrašyti. Ji turi būti pažymėta CREATED (transkripcijos konvencija) ir negali būti painiojama su istorine ortografija ar fonemų rekonstrukcija.
+
+## 5. Duomenų registravimo forma
+Kiekvienam teiginiui registruoti:
+- istorinę formą tiksliai taip, kaip šaltinyje;
+- vietą, datą / laikotarpį ir šaltinio puslapį;
+- kalbos objekto identifikavimo pagrindą;
+- žymą ATTESTED / RECONSTRUCTED / CREATED;
+- rekonstrukcijos atveju — metodą, alternatyvas ir pasitikėjimą.
+
+## 6. Šaltinių kryptis
+Pirmenybė teikiama pirminiams istoriniams dokumentams ir specializuotiems akademiniams senųjų kuršių / vakarų baltų onomastikos tyrimams. Kuršininkų tyrimai naudojami tik atskiram geolekto ir galimo substrato kontekstui. Lietuvių ir prūsų duomenys gali būti įtraukiami tik kaip aiškiai apriboti lyginamieji duomenys.
+
+Bendras metodinis perspėjimas dėl mažųjų baltų kalbų rekonstrukcijos: Kardelis, V. (2017), Mažosios baltų kalbos? https://www.journals.vu.lt/kalbotyra/en/article/view/10318
+
+---
+**Išvada:** MĖGUVA šiuo metu netvirtina pilno senosios kuršių kalbos garsyno. Nežinomas garsas lieka nežinomas, kol atsiranda patikimų duomenų.
