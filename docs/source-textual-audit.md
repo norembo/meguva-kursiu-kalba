@@ -37,7 +37,7 @@ Tai nėra galutinė Mėguvos šaknies etimologija. Salys atmeta kai kuriuos anks
 | 1252-07-29 Megowwe / Megouwe | Salys išsprendžia M/N klaidą; ww / uw skirtumas dar sutikrintinas |
 | 1252-08-01 / 08-12 | Neišspręstas datos neatitikimas |
 | 1253-07-20 Bauer024 ir Bauer025 | Dokumentai atskirti; tekstų perdavimo grandinės užfiksuotos |
-| -uva analizė | Salio hipotezė; reikia patikrinti Bezzenbergerį ir ankstesnius darbus |
+| -uva analizė | Salys tokios išvados nepateikia; ankstesnis projekto teiginys atšauktas |
 | Mėguvos šaknies reikšmė | Nežinoma / neįrodyta |
 
 ## Pagrindiniai šaltiniai
