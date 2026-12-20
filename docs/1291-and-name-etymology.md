@@ -35,12 +35,12 @@ Dokumento 50 eilutėje pakartojama, kad *Loke* ir *Dames* yra Donzare ir Megowe 
 | Data | Forma | Šaltinio / perdavimo pastaba |
 |---|---|---|
 | 1252-07-29 | **Megowwe / Megouwe** | Bezzenbergerio originalo skaitymas / Herder-Institut transkripcija to paties pergamento. |
-| 1252-08-01 | **Megowe** | Vokiškas tekstas, perduotas per apie 1340 m. vertimą. |
+| 1252-08 (Herder: 08-01; Salys/Bunge: 08-12) | **Megowe** | Vokiškas tekstas, perduotas per apie 1340 m. vertimą; išlikusio teksto pabaigoje dienos skaitmens nėra. |
 | 1253-04-04 | **Megowe** | Lotyniškas tekstas, išlikęs per apie 1400 m. kopiją. |
 | 1253-07-20 | **Megowe** | Lotyniškas tekstas; leidime nurodytas notaro patvirtintas 1253 m. kopijos liudijimas ir vėlesnė kopijų tradicija. |
 | 1291-01-06 | **Megowe** | Lotyniškas tekstas, kurio leidimo pagrindas – XVI a. pradžios kopialinė knyga. |
 
-**Megowen** taip pat pateikiama A. Salio aptariamų istorinių formų sąraše, tačiau šiame etape dar neturime atskiro pirminio dokumento, datos ir rankraštinės signatūros šiai formai. Todėl ji registruojama kaip mokslinėje literatūroje minima forma, ne kaip savarankiškai patikrintas dokumentinis įrašas.
+**Megowen** paliudyta ir 1253-07-20 Bauer025 vokiškoje XIV a. vertimo tradicijoje. Tai dokumentinis liudijimas per vėlyvesnį vertimą, ne XIII a. lotyniško originalo tiesioginė rašyba.
 
 ## 3. A. Salio etimologinė pastaba
 
@@ -68,14 +68,14 @@ Jo aptariamas 1285 m. dokumentas Palangen priskiria Memelio apylinkių kastelat�
 
 1. Mėguvos vardas **Megowe** dokumentuose paliudytas ir 1291 m., ne tik XIII a. viduryje.
 2. Rašybos formų grandinėje tvirčiausi tiesiogiai patikrinti variantai šiuo metu yra **Megouwe** (1252) ir **Megowe** (1252, 1253, 1291).
-3. **Megowen** yra mokslinėje literatūroje minima forma, kurios pirminį dokumentinį liudijimą dar reikia surasti.
+3. **Megowen** paliudyta Bauer025 XIV a. vokiško vertimo tradicijoje; šios formos šaltinio perdavimo pobūdis aiškiai skiriasi nuo lotyniškų aktų.
 4. A. Salys siūlo **-uva** priesagos analizę, tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
 5. Iki tol žodžio reikšmė ir tiksli kalbinė kilmė lieka nepatvirtinta.
 
 
 ### Pirminių tekstų kontrolė (2026-12)
 
-Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**. Bezzenbergeris (1894, p. 95–96) nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut vyskupo atsakomąjį aktą datuoja 1252-08-01, o Salys nurodo 1252-08-12. Kol nepalyginti Bunge leidimo puslapiai ir rankraštiniai duomenys, šių skirtumų nesprendžiame.
+Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**. Bezzenbergeris (1894, p. 95–96) nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut vyskupo atsakomojo akto antraštėje nurodo 1252-08-01, o Salys (1930, p. 150), cituodamas Bunge, – 1252-08-12. Išlikusio vokiško teksto pabaigoje dienos skaitmens nėra; skirtumas lieka neišspręstas.
 
 Papildomai patikrintas 1253-07-20 vyskupo atsakomasis aktas Bauer025. Jame XIV a. vokiško vertimo tradicijoje randama forma **Megowen**. Tai patvirtina, kad forma nėra vien Salio moderni interpretacija, tačiau ji nėra lotyniško XIII a. originalo tiesioginė rašyba.
 
