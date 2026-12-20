@@ -69,3 +69,14 @@ Pakalniškienės ir Lubienės 2018 m. straipsnis „Šiaurės žemaičių kūno 
 ## 6. Dabartinė išvada
 
 Šis failas papildo tyrimą patikimu šiaurės žemaičių dialektinių formų sluoksniu. Jis **nepatvirtina nė vieno naujo bendrinio xcu žodžio**. Visi pavyzdžiai lieka DIALECT-ATTESTED; kuršiškos kilmės statusas nenustatytas.
+
+
+## 7. Papildomi 2025 m. straipsnio duomenys ir interpretacijos ribos
+
+Pilno PDF patikra patvirtina metodikos skaičius: 120 leksemų, beveik 50 rašytinių šaltinių, 32 Šiaurės Žemaitijos punktai ir apie 200 trijų kartų vietinių pateikėjų. Apklausos parodė, kad gyvojoje patarmėje nepaliudyta tik maždaug dešimtadalis rašytiniuose šaltiniuose rastų leksemų. Tarp gyvojoje kalboje nepaliudytų pavyzdžių nurodoma penknagė „plaštaka“, stibuklis / stibuklas „dilbis“, žastas „plaštaka“, bukstis „plaštaka be pirštų“, stuomys „t. p.“ ir striubpirštis „trumpas bukas pirštas“. Gyvojoje patarmėje, bet ne ankstesniuose rašytiniuose šaltiniuose, užrašyti, be kitų, bukpirštis, rievės, rievelės, grioviai, grioveliai, mėnulelis ir saulelė.
+
+Straipsnyje pateikiamas ir detalus etnoanatominis suskirstymas: penki partonomijos lygmenys, 20 rankos išorėje esančių dalių skaidumo lygmenų, iš jų 14 prototipinių ir 6 kvazidalys. Šios išvados apibūdina šiaurės žemaičių konceptualizaciją, ne senosios kuršių kalbos gramatiką ar leksiką.
+
+Citavimo nuorodos PDF: p. 96–97 – metodika ir apklausos; p. 98–100 – rankos dalių terminų sistema; p. 107–108 – apibendrinimas. PDF: https://www.journals.vu.lt/baltistica/en/article/download/44427/40956/128025
+
+Svarbi redakcinė taisyklė: šio failo pavyzdžių lentelė yra atrinkta, ne visas 120 leksemų sąrašas. Kol neatlikta pilna lentelės ir rodyklės transkripcija, jos negalima vadinti išsamiu korpusu.
