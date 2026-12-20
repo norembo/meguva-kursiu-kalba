@@ -56,3 +56,16 @@
 ## Naudojimo taisyklė
 
 Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį šaltinį, puslapį ar archyvinę signatūrą, originalią formą, kalbinį kontekstą, autoriaus teiginį atskirai nuo projekto interpretacijos ir patikimumo žymą.
+
+
+## Pirminiai 1253 m. Mėguvos dokumentai
+
+12. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer020, Kuršo vyskupo Heinricho dalybų aktas, Goldingen, 1253-04-04.  
+    https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51  
+    Skaitmeninis lotyniško teksto pateikimas; apraše nurodoma apie 1400 m. kopija, GStAPK, XX. HA, OBA 19. Dokumente Megowe žemėje pateikiami vietovardžiai, tarp jų Palange.
+
+13. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer024, Eberhardo von Sayn dalybų aktas, Goldingen, 1253-07-20.  
+    https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=  
+    Skaitmeninis lotyniško teksto pateikimas; apraše nurodoma apie 1400 m. patvirtinta kopija, GStAPK, XX. HA, OBA 20. Dokumente Megowe žemėje pateikiamos formos Palangen, Maytenite, Kankes, Dwiristes, Dupie, Nebarge, Laxdine, Aggenie, Mattwa ir Gowrene.
+
+**Pastaba:** šie dokumentai yra pirminiai istoriniai šaltiniai, tačiau šiuolaikinis jų skaitmeninis pateikimas ir redakciniai komentarai yra leidinio / archyvo darbas. Vietovardžių lokalizacija ir etimologija turi būti tikrinama atskirai.
