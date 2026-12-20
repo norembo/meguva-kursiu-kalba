@@ -32,6 +32,12 @@ Peržiūrėti archyvuotą pradinį žodyną. Kiekvienam galimam kuronizmui rasti
 Failas: dictionary/dictionary.csv
 Sudėtingumas: 5
 
+### task-meguva-010 — Kuršiškų leksinių rekonstrukcijų nepriklausoma patikra
+Nepriklausomai įvertinti Mažiulio (2008) siūlomas *Girzdutā, *girzd-, *girzda-, *Kraźā́ ir *kreź- / *kraź- formas. Patikrinti visą straipsnį, istorinius vietovardžių užrašymus, argumentų grandinę ir alternatyvias etimologijas. Nenaudoti latvių kalbos kaip rekonstrukcijos modelio ar spragų užpildo. Kiekvieną formą palikti RECONSTRUCTED, kol nepriklausoma peržiūra patvirtins argumentą; neperkelti į ATTESTED žodyną.
+Failas: sources/lexical-hypotheses.md
+Sudėtingumas: 5
+**Pateikta:** pirminė santrauka pagal leidėjo pateiktą straipsnio anotaciją. **Laukia viso straipsnio ir nepriklausomos patikros.**
+
 ### task-meguva-008 — Gramatinių paliudijimų paieška
 Ieškoti tikrų istorinių xcu gramatinių duomenų. Neužpildyti spragų kitų kalbų paradigmomis. Jei duomenų nerandama, dokumentuoti paieškos ribas ir palikti kategoriją nenustatytą.
 Failas: grammar/attestations.md  
