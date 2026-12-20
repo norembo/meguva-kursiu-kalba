@@ -92,7 +92,7 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
     https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1049  
     Lotyniškame tekste vardas **Megowe** dar kartą paliudytas. Leidimo aprašas remiasi *Preußisches Urkundenbuch* 1,2, Nr. 571 ir nurodo XVI a. pradžios kopialinės knygos kopiją.
 
-18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, PDF p. 172.  
+18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992; skyriaus vidinė puslapių numeracija, p. 158.  
     https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf  
     Aptaria formas Megouwe, Megowe, Megowen ir siūlo lietuvių kraštų vardams būdingą -uva priesagą. Tai etimologinė hipotezė, ne įrodyta šaknies reikšmė.
 
@@ -114,9 +114,9 @@ Augustas Bezzenbergeris (1894, p. 95–96) aiškiai nurodo, kad Bunge 1252-07-29
 Salys iš tiesų siūlo -uva priesagos analizę, tačiau tai etimologinė hipotezė, o ne įrodyta šaknies reikšmė.
 
 
-## Salio teksto ir originalo patikra
+## Bezzenbergerio ir Salio tekstų patikra
 
-19. **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, in *Tauta ir žodis*, VI, p. 173–314; ypač p. 245–246 ir p. 101–102 (vidinė puslapių numeracija).  
+19. **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, in *Tauta ir žodis*, VI, p. 173–314; skyrius „Megowe“, atskiro atspaudo vidinė puslapių numeracija, p. 158.  
     Skaitmeninė prieiga: https://uni100.vdu.lt/61f974a831595 arba https://dom.lndb.lv/data/obj/file/16678932.pdf  
     Bezzenbergeris nurodo, kad Bunge 1252-07-29 akto spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Salys (1930, p. 158) aptaria Megouwe, Megowe, Megowen formas ir siūlo -uva priesagos analizę.
 
