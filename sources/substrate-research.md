@@ -76,3 +76,24 @@ Straipsnis: https://doi.org/10.15388/Baltistica.43.1.1211
 ## 7. Tyrimo principas
 
 Pirmiausia nustatome, ką šiaurės žemaičių tarmėje iš tikrųjų sako ir užrašo šaltiniai. Tik tada tiriame, ar kuri nors leksema galėtų būti senosios kuršių kalbos substratas. Niekada neatliekame atvirkštinio veiksmo – nepasirenkame norimos kuršiškos formos ir neieškome jai panašaus žemaitiško žodžio.
+
+
+## 8. 2025 m. straipsnio pilno teksto patikra
+
+Jūratė Lubienė ir Dalia Pakalniškienė, „Šiaurės žemaičių patarmės rankų teminio pogrupio somatonimai: etnoanatominė kategorizacija ir kognityviųjų požymių raiška“, Baltistica 60(1), 2025, p. 95–113. DOI: https://doi.org/10.15388/baltistica.59.1.2553. Visas PDF: https://www.journals.vu.lt/baltistica/en/article/download/44427/40956/128025.
+
+Patikrintas visas straipsnio PDF. Metodikos duomenys: 120 leksemų; beveik 50 rašytinių šaltinių; 32 Šiaurės Žemaitijos punktai; apie 200 trijų kartų vietinių pateikėjų (p. 96–97). Autorės aiškiai tiria šiaurės žemaičių rankos ir jos dalių pavadinimus, jų semantiką, paradigminius santykius ir kognityvines schemas. Tai tarmės leksikos tyrimas, o ne senosios kuršių kalbos rekonstrukcija.
+
+Pavyzdžiai iš p. 98–100: strùbis (alkūnė), stáibis (dilbis), staibõlas, stibýnas, stibùklis (dilbis), čiùrnis / čiùrna (riešas), staibùklis (riešas), brančnãgė ir gribšnãgė (plaštaka), linkmuõ / linkminỹs (lenkmuo), riẽvės ir griovia (delno linijos), mėnulẽlis ir saulẽlė (nago pusmėnulis). Tai tik atrinkti pavyzdžiai, ne visas 120 leksemų sąrašas.
+
+Autorės nurodo, kad gyvojoje patarmėje nepaliudyta maždaug dešimtadalis rašytiniuose šaltiniuose rastų leksemų, o gyvojoje kalboje rasta ir anksčiau raštuose neužfiksuotų formų (p. 97). Šis skirtumas svarbus: rašytinis paliudijimas ir šiuolaikinės gyvosios vartosenos paliudijimas turi būti registruojami atskirai.
+
+### MĖGUVA sprendimas
+
+1. Įtraukti šį straipsnį kaip pagrindinį šiuolaikinės ŠŽ somatonimų dokumentacijos šaltinį.
+2. Visas straipsnio formas žymėti tik DIALECT-ATTESTED, su atskira nuoroda į puslapį ir, kai nurodyta, į apklausos punktą.
+3. Nenaudoti jų kaip xcu formų ar xcu fonologijos įrodymo.
+4. Substrato hipotezę svarstyti tik tada, kai atskirai turimi chronologiniai, arealiniai, onomastiniai ir lyginamieji argumentai.
+5. 2018 m. straipsnio santraukoje nurodyti latviški palyginimai nėra MĖGUVA xcu duomenų šaltinis. Latvių kalbos formas, taisykles ir paradigmas atmetame iš rekonstrukcijos įrodymų.
+
+Šaltinio bibliografinis įrašas ir visa publikacija įtraukti į sources/bibliography.md; atrinkti tarmės pavyzdžiai registruojami sources/dialect-corpus-north-samogitian.md.
