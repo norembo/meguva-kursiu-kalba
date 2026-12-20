@@ -29,7 +29,7 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, 
 
 **Būsena:** projekto data **1253-04-04**; Bunge balandžio 5 d. – spaudos klaida, ne lygiavertė data.
 
-## 4. 1253-07-20: Bauer024 ir Bauer025
+## 4. 1253 m. dalybų patvirtinimas: Bauer024 ir Bauer025
 
 - **Bauer024** – Eberhardo von Sayn lotyniškas aktas; notaro 1253 m. patvirtinta kopija, išlikusi apie 1400 m. nuoraše. Jame Megowe, Mattwa/Gowrene, Palangen/Maytenite/Kankes/Dwiristes/Dupie, Nebarge/Laxdine/Aggenie. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
 - **Bauer025** – vyskupo Heinricho atsakomasis aktas; pagrindinis tekstas pagal A. Bauerio nuorašą iš XIV a. vokiško vertimo (B). Variacijų aparate pateikiamas ir pergamentinis liudijimas C (OF 72b), pažeistas vandens. Herder antraštėje nurodyta [1253-07-20], Salys (1930, p. 151) taip pat nurodo liepos 20 d., tačiau išlikusio teksto pabaiga *in deme oysten maende* reiškia rugpjūčio mėnesį, be dienos. EWA patvirtina *oystenmaent* = August. Todėl Bauer025 tiksli data neišspręsta. Tekste **Megowen**, Matwa/Govrene, Palanghen/Maytenite/Kaukis/Dwiristen/Dupie, Nebarge/Laxdine/Aggenine. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
