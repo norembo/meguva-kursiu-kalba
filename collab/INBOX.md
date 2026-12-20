@@ -18,12 +18,14 @@ Visos užduotys privalo laikytis [Kalbos nepriklausomumo politikos](../docs/LANG
 ### task-meguva-006 — Istorinių xcu duomenų registras
 Surinkti tiksliai paliudytas senosios kuršių kalbos formas iš pirminių istorinių dokumentų ir patikimų akademinių leidinių. Kiekvienam įrašui pateikti originalią rašybą, datą, vietą, šaltinio puslapį ir pagrindimą, kodėl duomuo priskiriamas xcu.
 Failas: sources/historical-attestations.md  
-Sudėtingumas: 5
+Sudėtingumas: 5  
+**Pateikta:** pradinis registras sukurtas; 1253 m. dokumento formos atskirtos nuo rekonstrukcijų. **Laukia nepriklausomos patikros.**
 
 ### task-meguva-007 — Mėguvos onomastikos šaltinių auditas
 Patikrinti vietovardžių ir vandenvardžių formas pagal istorinius šaltinius. Atskirti paliudytą rašytinę formą nuo bet kokių kalbinių išvadų.
 Failas: toponyms/meguva.md  
-Sudėtingumas: 4
+Sudėtingumas: 4  
+**Pateikta:** sąrašas perrašytas pagal 1253 m. dokumentą; pašalintos nepagrįstos fonologinės išvados. **Laukia nepriklausomos patikros.**
 
 ### task-meguva-009 — Žodyno ir kuronizmų šaltinių auditas
 Peržiūrėti archyvuotą pradinį žodyną. Kiekvienam galimam kuronizmui rasti konkretų akademinį šaltinį, puslapį, pirminę formą ir įrodymą, kad tai kuronizmas. Atskirti žemaičių tarmėje paliudytą žodį nuo tiesioginio xcu paliudijimo. Be šaltinio įrašas į aktyvų žodyną negrąžinamas.
