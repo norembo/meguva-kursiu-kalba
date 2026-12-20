@@ -59,4 +59,9 @@ Sukurtas `docs/1252-1253-documentary-record.md`: užfiksuoti 1253 m. balandžio 
 
 Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas – **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. Leidimo apraše nurodytas originalus pergamentas. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama forma **Megowe**, tačiau tekstas perduotas per apie 1340 m. vokišką vertimą. 1252 m. balandžio 19 d. aktas Mėguvos nemini. Išsamiau: `docs/1252-megowe-attestations.md`.
 
+
+## 1291 m. liudijimas ir vardo etimologija
+
+1291 m. sausio 6 d. Memelyje sudarytame dalybų akte Mėguva vėl minima forma **Megowe**. Dokumentas leidžia sekti vardo vartojimą po 1252–1253 m., nors jo tekstas išlikęs per XVI a. pradžios kopialinės knygos tradiciją. A. Salys (1930) aptaria variantus Megouwe, Megowe, Megowen ir siūlo vietovardžių priesagos **-uva** analizę; tai laikome moksline hipoteze. Išsamiau: `docs/1291-and-name-etymology.md`.
+
 Pagrindinė dokumentacijos kalba – lietuvių.
