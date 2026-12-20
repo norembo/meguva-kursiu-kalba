@@ -40,7 +40,7 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio formą **Nego
 ### 3.1. Bauer020 – Kuršo vyskupo Heinricho aktas
 
 - Herder-Institut nurodo Goldingeną, **1253-04-04**.
-- Perdavimo forma: kopija apie 1400 m.; GStAPK, XX. HA, OBA 19.
+- Teksto pagrindas: kopija apie 1400 m.; GStAPK, XX. HA, OBA 19. Herder-Institut komentare nurodoma, kad vyskupo originalus egzempliorius buvo tarp 1621 m. iš Mintaujos į Švediją išgabentų dokumentų. Tai originalo perdavimo istorija; skaitmeninis tekstas paremtas apie 1400 m. kopija.
 - Lotyniška data: *II nonas Aprilis* – balandžio 4 d.
 - Mėguva rašoma **Megowe**.
 - Sąrašai prie Megowe:
@@ -62,6 +62,8 @@ Tai nėra vienas ir tas pats tekstas. Abu dokumentai datuoti balandžio 4 d., ta
 ### 3.3. Kodėl kai kur nurodoma balandžio 5 d.?
 
 Salys (1930, p. 150–151) pažymi, kad Bunge *UB* I, sp. 328 nurodyta **balandžio 5 d.**, tačiau, remdamasis Engelmann (*Mitteilungen* IX, p. 429, past. 227), tai laiko spaudos klaida. Herder-Institut abiejų 1253-04-04 aktų datą pateikia balandžio 4 d., o Bauer020 teksto datavimo formulė *II nonas Aprilis* taip pat reiškia balandžio 4 d.
+
+Herder-Institut komentaras pažymi, kad 1253 m. pietų Kurše buvo sėslių gyventojų, tačiau didelė teritorijos dalis buvo menkai įsisavinta. Dokumento *terrae incultae* nereiškia „be gyventojų“; redaktorius aiškiai skiria *inhabitatae* ir *incultae*.
 
 **Išvada:** projekto datą standartizuoti kaip 1253-04-04; Bunge sp. 328 balandžio 5 d. registruoti kaip seną spaudos klaidą, ne kaip lygiavertę alternatyvią datą.
 
