@@ -44,6 +44,12 @@ Failas: sources/substrate-research.md
 Sudėtingumas: 5
 **Pateikta:** šaltinių apžvalga ir metodika; konkrečios leksemos dar nepatvirtintos. **Laukia viso straipsnio analizės ir nepriklausomos patikros.**
 
+### task-meguva-012 — 1252–1253 m. dokumentų tekstinės tradicijos auditas
+Nepriklausomai patikrinti Bauer013a, Bauer020, erg0205, Bauer024 ir Bauer025 tekstinius liudytojus. Kiekvienai Megowe formai nurodyti dokumento datą, archyvinį perdavimą, pagrindinį skaitymą, kritinio aparato variantus ir galimą priklausomybę nuo ankstesnio teksto. Atskirti nepriklausomą dokumentą nuo to paties akto nuorašo ar vertimo. Neinterpretuoti rašybos skirtumų kaip fonologinių pokyčių be paleografinio ir lingvistinio argumento.
+Failas: sources/historical-attestations.md
+Sudėtingumas: 5
+**Pateikta:** pirminis sugretinimas įtrauktas; būtina nepriklausoma rankraščių perdavimo ir variantų patikra.
+
 ### task-meguva-008 — Gramatinių paliudijimų paieška
 Ieškoti tikrų istorinių xcu gramatinių duomenų. Neužpildyti spragų kitų kalbų paradigmomis. Jei duomenų nerandama, dokumentuoti paieškos ribas ir palikti kategoriją nenustatytą.
 Failas: grammar/attestations.md  
