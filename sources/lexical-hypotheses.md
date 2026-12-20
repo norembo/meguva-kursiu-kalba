@@ -38,7 +38,29 @@ Straipsnio leidėjo pateiktoje santraukoje nurodomos šios hipotezės:
 
 **Neišvada:** *Crase* nėra automatiškai tapati Mažiulio rekonstruotai *Kraźā́. Rašytinė forma paliudyta, bet jos tarimas, kalbinė kilmė ir ryšys su rekonstrukcija reikalauja atskiro etimologinio argumento. Todėl *Crase* neįtraukiama į bendrinių xcu žodžių žodyną.
 
-## 3. Ko dar negalima daryti
+## 3. Kitos Mažiulio (2008) santraukoje minimos hipotezės
+
+### 3.1. *Kraźantē
+
+Santraukoje nurodoma, kad vėliau atsiradus upės vardui *Kraźantē, ankstesnis rekonstruotas *Kraźā́ iš upės / gyvenvietės vardo tapo gyvenvietės vardu. Tai autoriaus pateiktas istorinio vardų santykio aiškinimas.
+
+**Statusas:** RECONSTRUCTED / etimologinė hipotezė.  
+**Ribos:** kol neišrašytos visos istorinių šaltinių formos ir datos, šio vardo negalima laikyti tiesiogiai paliudyta xcu forma.
+
+### 3.2. Šatrija ir Varniai
+
+Mažiulio santraukoje taip pat aptariama kuršiška Šatrijos ir Varnių vietovardžių kilmė. Varnių vardui siūloma alternatyva tradiciniam aiškinimui iš žodžio „varna“: autorius jį sieja su reikšme „tai, kas juosva / tamsoka“.
+
+**Statusas:** RECONSTRUCTED / onomastinė etimologijos hipotezė.  
+**Ribos:** santrauka nepateikia visos argumentų grandinės ar istorinių formų sekos. Kol visas straipsnis ir jo šaltiniai nepatikrinti, šie vardai nelaikomi ATTESTED xcu leksikos įrašais.
+
+### 3.3. *alkā / *alkas ir lietuvių tarmės *auka / *aukas
+
+Straipsnio pradžioje Mažiulis aptaria lietuvių tarmės formas *auka / *aukas ir jų ryšį su lietuvių *alka / *alkas, baltų prokalbės rekonstrukcijomis bei indoeuropiečių šaknų aiškinimu.
+
+**MĖGUVA sprendimas:** šis etimologinis svarstymas nėra tiesioginis kuršių kalbos paliudijimas. Formos neįtraukiamos į xcu žodyną ir nelaikomos kuršių žodžiais.
+
+## 4. Ko dar negalima daryti
 
 1. Neįtraukti šių formų į aktyvų xcu žodyną kaip ATTESTED.
 2. Nenaudoti jų kaip įrodymo, kad žinome visą kuršių fonologiją ar morfologiją.
@@ -46,7 +68,7 @@ Straipsnio leidėjo pateiktoje santraukoje nurodomos šios hipotezės:
 4. Neužpildyti trūkstamų garsų ar galūnių pagal latvių kalbą.
 5. Prieš priimant hipotezę, patikrinti visą Mažiulio straipsnį, jo cituojamas istorines formas, ankstesnes etimologijas ir alternatyvius aiškinimus.
 
-## 4. Kitas tyrimo darbas
+## 5. Kitas tyrimo darbas
 
 - Perskaityti visą straipsnį, ypač p. 91–99.
 - Išrašyti kiekvieną minimą XIV–XV a. vietovardžio formą su šaltinio nuoroda.
