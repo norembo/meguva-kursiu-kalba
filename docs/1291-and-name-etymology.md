@@ -50,7 +50,7 @@ Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavad
 
 Jonas Kabelka (1982, p. 68) vėliau pateikia ir formą **Mėgava**, šalia Megowe, Megowen, Negouwe, tačiau šiame fragmente Mėguvos šaknies etimologijos nesiūlo. Salio nuorodos į Būgą susijusios su vietovardžių medžiaga ir lokalizavimu; kol kas neturime pagrindo Būgai priskirti konkrečią Mėguvos vardo šaknies etimologiją.
 
-Tai svarbi mokslinė etimologinė hipotezė, bet ne galutinis įrodymas:
+Tai svarbi mokslinė analizė, bet ne galutinė šaknies etimologija:
 - Salio analizė yra istorinės kalbotyros interpretacija, o ne tiesioginis dokumento teiginys.
 - Reikia patikrinti, kokiais ankstesniais tyrimais ir šaltinių formomis Salys rėmėsi.
 - Priesagos -uva buvimas savaime neatsako, kokia buvo šaknies reikšmė ar kokia kalba vardas pirmiausia sudarytas.
