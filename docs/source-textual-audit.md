@@ -32,7 +32,7 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, 
 ## 4. 1253-07-20: Bauer024 ir Bauer025
 
 - **Bauer024** – Eberhardo von Sayn lotyniškas aktas; notaro 1253 m. patvirtinta kopija, išlikusi apie 1400 m. nuoraše. Jame Megowe, Mattwa/Gowrene, Palangen/Maytenite/Kankes/Dwiristes/Dupie, Nebarge/Laxdine/Aggenie. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- **Bauer025** – vyskupo Heinricho atsakomasis aktas; pagrindinis tekstas pagal A. Bauerio nuorašą iš XIV a. vokiško vertimo (B). Variacijų aparate pateikiamas ir pergamentinis liudijimas C (OF 72b), pažeistas vandens; prieinamoje pastaboje jo data nenurodyta. Jame **Megowen**, Matwa/Govrene, Palanghen/Maytenite/Kaukis/Dwiristen/Dupie, Nebarge/Laxdine/Aggenine. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- **Bauer025** – vyskupo Heinricho atsakomasis aktas; pagrindinis tekstas pagal A. Bauerio nuorašą iš XIV a. vokiško vertimo (B). Variacijų aparate pateikiamas ir pergamentinis liudijimas C (OF 72b), pažeistas vandens. Herder antraštėje nurodyta [1253-07-20], Salys (1930, p. 151) taip pat nurodo liepos 20 d., tačiau išlikusio teksto pabaiga *in deme oysten maende* reiškia rugpjūčio mėnesį, be dienos. EWA patvirtina *oystenmaent* = August. Todėl Bauer025 tiksli data neišspręsta. Tekste **Megowen**, Matwa/Govrene, Palanghen/Maytenite/Kaukis/Dwiristen/Dupie, Nebarge/Laxdine/Aggenine. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
 
 Tai du atskiri susiję aktai. **Megowen** paliudyta vokiškoje vertimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje.
 
@@ -50,7 +50,7 @@ Tai Salio etimologinė hipotezė, o ne įrodyta šaknies reikšmė. To paties sk
 | 1252-07-29 ww / uw | Reikia pergamento vaizdo kolacijos |
 | 1252 vyskupo atsakomojo akto diena | Neišspręsta: Herder antraštė 08-01; Salys/Bunge 08-12; vokiškame tekste tik mėnuo |
 | 1253-04-04 / 04-05 | 04-04; Bunge 04-05 – spaudos klaida pagal Salį ir Engelmann |
-| 1253-07-20 Bauer024 / Bauer025 | Dokumentai atskirti, perdavimo grandinės užfiksuotos |
+| 1253 Bauer024 / Bauer025 | Bauer024: 07-20; Bauer025: antraštė [07-20], vidinis tekstas August; tiksli data neišspręsta |
 | -uva analizė | Salio pasiūlyta etimologinė hipotezė; šaknies reikšmė neįrodyta |
 
 ## 7. Pagrindiniai šaltiniai
@@ -63,5 +63,6 @@ Tai Salio etimologinė hipotezė, o ne įrodyta šaknies reikšmė. To paties sk
 - Herder-Institut erg0205: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 - Herder-Institut Bauer024: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
 - Herder-Institut Bauer025: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- EWA, „ougusto“ (mndd. *oystenmaent* = August): https://ewa.saw-leipzig.de/articles/109820/en
 
 Išsamus auditas: docs/full-source-audit-2026-12-20.md.
