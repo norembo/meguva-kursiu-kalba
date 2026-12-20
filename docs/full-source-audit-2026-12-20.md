@@ -82,7 +82,7 @@ Salys (1930, p. 150–151) pažymi, kad Bunge *UB* I, sp. 328 nurodyta **baland�
 ### 4.2. Bauer025 – vyskupo Heinricho vokiškas atsakomasis aktas
 
 - Data pagal Herder-Institut: 1253 m. liepos 20 d.
-- Teksto pagrindas: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; egzistuoja ir vėlesnis XV a. pergamentinis nuorašas.
+- Teksto pagrindas: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje (B). Variacijų aparate taip pat pateikiamas pergamentinis liudijimas C (OF 72b), pažeistas vandens; jo data prieinamoje pastaboje nenurodyta.
 - Teritorijos pavadinimas įžangoje: **Megowen**.
 - Sąrašuose: **Matwa, Govrene**; **Palanghen, Maytenite, Kaukis, Dwiristen, Dupie**; **Nebarge, Laxdine, Aggenine**.
 
