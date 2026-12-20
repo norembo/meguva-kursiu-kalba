@@ -59,7 +59,79 @@ Archyvo apraše Mindaugo akto žemių sąraše pateikta forma *Crase*. Kražių 
 **Statusas:** ATTESTED (onomastika).  
 **Ribos:** *Crase* yra dokumento rašytinė forma, o ne tiesiogiai paliudytas kuršių bendrinis žodis. Jos negalima automatiškai laikyti Mažiulio rekonstruotos formos *Kraźā́ įrodymu. Tai atskiras istorinis įrašas, kurio ryšį su rekonstrukcija reikia vertinti etimologiškai.
 
-## 4. Antrinis istorinių formų ir lokalizacijos šaltinis
+## 4. Ankstesnis teritorijos paminėjimas: 1252 m. rugpjūčio 1 d.
+
+**Dokumentas:** Bauer013a, Kuršo vyskupo Heinricho aktas dėl pagalbos statant Memelio pilį.  
+**Data:** 1252-08-01. **Perdavimas:** XIV a. vertimo kopija Goldingeno kopialbucho tradicijoje.  
+**Nuoroda:** https://dbs.herder-institut.de/en/document-text/?lang=en&nr=23
+
+Akto tekste teritorijų sąraše įrašyta **Megowe**. Tai ankstyvas teritorijos vardo onomastinis liudijimas, ne bendrinis kuršių kalbos žodis.
+
+## 5. 1253 m. balandžio 4 d. kontraktas: erg0205
+
+Herder-Institut registruoja ir Eberhardo von Sayn Ordino pusės kontraktą / dokumentą, katalogo numeris **erg0205**. Jo redakcija paremta 1940 m. leidimu *Senās Latvijas vēstures avoti*, Nr. 359, kuris remiasi XVI a. kopija.  
+Nuoroda: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=1133&typ=zusatz&varianten=1
+
+Megowe sąraše šiame tekstiniame liudytojuje randamos formos:
+- *Palange*
+- *Maitinite*
+- *Kaukis*
+- *Dwiristis* (variantas *Dwiristris*)
+- *Dipie*
+- *Neberge* (kituose liudytojuose *Nebarge*)
+- *Lactifoine*
+- *Aggenine*
+- *Matwa*
+- *Gorene* (variantas *Gerene*)
+
+**Perdavimo grandinė svarbi:** erg0205 tekstas remiasi XVI a. kopija, o Bauer020 – apie 1400 m. nuorašu. Šios formos registruojamos kaip atskiro tekstinio liudytojo rašyba, ne kaip automatiškai tikslesnės ar fonetiškai artimesnės kuršių kalbai.
+
+## 6. Antras pirminis dokumentas: 1253 m. liepos 20 d. dalybų aktas
+
+**Dokumento identifikacija:** Eberhard von Sayn, Vokiečių ordino atstovas Livonijoje, patvirtina Kuršo vyskupo Heinricho ir Ordino įvykdytą kuršių žemių dalybą. Goldingenas, 1253-07-20.  
+**Herder-Institut identifikatorius:** Bauer024.  
+**Perdavimas:** apie 1400 m. patvirtintas nuorašas; popierius; GStAPK, XX. HA, OBA 20.  
+**Pirminio teksto transkripcija:** https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=61&typ=
+
+Pagrindiniame Bauer024 tekste Megowe vardai išvardyti trijose dalybų dalyse:
+- *Mattwa*
+- *Gowrene*
+- *Palangen*
+- *Maytenite*
+- *Kankes*
+- *Dwiristes*
+- *Dupie*
+- *Nebarge*
+- *Laxdine*
+- *Aggenie*
+
+Bauer024 kritiniame aparate pateikiami ir kontrakto / kito tekstinio liudytojo (C) variantai: *Matwa*, *Gourene*, *Palange*, *Maitinite*, *Kankis*, *Dwiristris*, *Lachsdine*, *Aggenine*. Tai tekstinės tradicijos duomenys, ne tiesiogiai stebėti tarimo pokyčiai.
+
+## 7. Vėlesnis vertimo liudytojas: Bauer025
+
+Herder-Institut taip pat pateikia Bauer025 — 1253 m. dalybų akto vėlesnį žemutinės vokiečių kalbos vertimo tekstą, paremtą apie 1340 m. Goldingeno kopialbucho vertimu; išlikęs ir XV a. nuorašas.  
+Nuoroda: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=65&typ=zusatz
+
+Šiame vertime Megowe vietovardžiai pateikiami, pavyzdžiui, kaip *Matwa*, *Govrene*, *Megowen*. Tai naudinga dokumentų perdavimo istorijai ir rašybos variantams tirti, tačiau nėra nepriklausomas XIII a. kuršių kalbos užrašymas.
+
+## 8. Dokumentų variantų sugretinimas
+
+| Vardo pozicija | Bauer020 (1253-04-04) | erg0205 (1253-04-04; XVI a. kopijos tradicija) | Bauer024 (1253-07-20) | Bauer025 (vėlesnis vertimas) |
+|---|---|---|---|---|
+| 1 | Palange | Palange | Palangen | — |
+| 2 | Maytinite | Maitinite | Maytenite | — |
+| 3 | Kaukis | Kaukis | Kankes | — |
+| 4 | Dwyristis | Dwiristis / Dwiristris | Dwiristes | — |
+| 5 | Dupie | Dipie | Dupie | — |
+| 6 | Nebarge | Neberge | Nebarge | — |
+| 7 | Lachsdine | Lactifoine | Laxdine | — |
+| 8 | Aggenyne | Aggenine | Aggenie | — |
+| 9 | Matwa | Matwa | Mattwa | Matwa |
+| 10 | Gourene | Gorene / Gerene | Gowrene | Govrene |
+
+**Atsargumo taisyklė:** lentelės eilutės yra preliminarus redakcinis formų sugretinimas. Kai kurių eilučių atitikmenys tikėtini pagal sąrašo vietą ir tekstų struktūrą, bet dar turi būti patikrinti pagal visą kritinį aparatą ir rankraščių perdavimo grandinę. Tai nėra dešimt patvirtintų etimologinių tapatybių.
+
+## 9. Antrinis istorinių formų ir lokalizacijos šaltinis
 
 Antanas Salys, *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, skyrius apie pietų Kuršo žemes, ypač p. 157–160 (skaitmeninio PDF puslapių numeracija skiriasi).
 
@@ -76,7 +148,7 @@ Salys aptaria 1252–1253 m. dokumentuose minimą Megowe / Megouwe / Megowen ter
 
 Salys pažymi, kad Megowe teritorijos tikslų plotą sunku nustatyti, nes tik dalis dokumentuose užrašytų vardų patikimai identifikuojami. Todėl šiuolaikinės vietovės priskyrimas senajai teritorijai turi būti laikomas atskiru lokalizacijos argumentu, ne pačios dokumento formos dalimi.
 
-## 5. Akademinės rekonstrukcijos — ne paliudyti žodžiai
+## 10. Akademinės rekonstrukcijos — ne paliudyti žodžiai
 
 ### 5.1. Mažiulis (2008), „Dėl kuršių kalbos palikimo“
 
@@ -90,14 +162,14 @@ Straipsnio santraukoje siūlomos šios rekonstrukcijos:
 
 **Svarbus atskyrimas:** Mažiulio aptariamos lietuvių tarmės formos *auka / aukas* ir *alka / alkas* nėra automatiškai kuršių kalbos paliudijimai. Jos šiame registre nelaikomos xcu žodžiais.
 
-## 6. Kol kas neįtraukiama į xcu žodyną
+## 11. Kol kas neįtraukiama į xcu žodyną
 
 - Kuršininkų geolekto žodžiai — atskiras vėlyvesnis duomenų sluoksnis.
 - Žemaičių tarmės žodžiai, kurių kuršiška kilmė tik hipotezė — atskiras substrato tyrimas, ne tiesioginis xcu paliudijimas.
 - Bet kokios formos, kurioms nėra tikslaus šaltinio, datos ir puslapio.
 - Grunau „Tėve mūsų“ atskiros formos — kol neatlikta kritinė teksto ir jo kalbinio sluoksnio analizė.
 
-## 7. Šaltiniai
+## 12. Šaltiniai
 
 1. Herder-Institut, *Kurländische Güterurkunden*, Bauer020, 1253-04-04. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 2. GStA PK, XX. HA, Perg.-Urkk., L. S. 11, Nr. 11, archyvinis 1393-05-18 transumpto aprašas, kuriame įtrauktas Mindaugo 1253 m. liepos aktas. https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/xx_ha_perg_urkk/xml/inhalt/GStA_xx_ha_perg_urkk_4_8.htm
