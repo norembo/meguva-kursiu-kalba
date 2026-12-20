@@ -1,24 +1,37 @@
-# Gramatikos eskizas v1 — CREATED eksperimentinis modelis
+# Gramatikos tyrimas — senoji kuršių kalba (xcu)
 
-agent.muse, 2026-12-20, revizija pagal REVIEW-TASK-005. Laukia nepriklausomos patikros.
+Būsena: **istorinė gramatika nenustatyta**.  
+Atnaujinta: 2026-12-20 pagal privalomą MĖGUVA kalbos nepriklausomumo politiką.
 
-**Visa ši paradigma yra CREATED** — sukurta pagal latvių/baltų analogijas.
-Ji NĖRA atkurta istorinė xcu gramatika ir neturi tiesioginių xcu paliudijimų.
-RECONSTRUCTED žyma formai taikoma tik su konkrečiu xcu duomeniu arba aiškia
-lyginamąja analize — čia tokių nėra, todėl viskas perkelta į CREATED.
+## 1. Metodinė riba
+Šis failas neteikia paruoštos senosios kuršių kalbos gramatikos. Patikimų tiesioginių xcu gramatinių paliudijimų šiuo metu nepakanka, kad būtų galima atsakingai pateikti įvardžių, linksniavimo ar veiksmažodžio paradigmas.
 
-## Įvardžiai (CREATED)
-es 'aš', tu 'tu', vins 'jis', vina 'ji', mes 'mes', jums 'jūs'
+Latvių kalbos formos, galūnės ir paradigmos nenaudojamos kaip xcu modelis. Anksčiau pateiktas eksperimentinis paradigmų rinkinys pašalintas iš aktyvaus xcu gramatikos aprašo: jo formos nėra istoriniai kuršių duomenys.
 
-## Daiktavardis (CREATED)
-Vyriška: -s (draugs), -is (bralis), -us (ledus). Moteriška: -a (galva), -e (saule).
-Linksniai (6): draugs / drauga / draugam / draugu / drauga / draug!
+## 2. Dabartinė išvada
+- Įvardžių sistema: **nenustatyta**.
+- Daiktavardžių linksniavimas: **nenustatytas**.
+- Veiksmažodžių asmenavimas ir laikai: **nenustatyti**.
+- Sintaksė ir sakinių pavyzdžiai: **nenustatyti**.
 
-## Veiksmažodis (CREATED)
-Bendratis -t (milet). Esamasis: es milu, tu mili, vins mil, mes milam.
-Būtasis: es mileju. Būsimasis: es milesu.
+Tai nėra teiginys, kad senoji kuršių kalba neturėjo šių kategorijų. Tai reiškia, kad turimi projekto duomenys neleidžia jų patikimai atkurti.
 
-## Pavyzdiniai sakiniai (CREATED)
-- Es milu Palangu. — Aš myliu Palangą.
-- Mes dzivojam Meguva. — Mes gyvename Mėguvoje.
-- Draugs nak rit. — Draugas ateina rytoj. (rit CREATED)
+## 3. Kada galima siūlyti rekonstrukciją
+Kiekvienas būsimas gramatinis pasiūlymas turi:
+1. nurodyti konkretų xcu paliudijimą arba aiškiai apibrėžtą nepriklausomą lyginamųjų duomenų rinkinį;
+2. parodyti morfologinį skaidymą ir rekonstrukcijos žingsnius;
+3. atskirti paliudytą formą nuo rekonstruotos galūnės ar paradigmos;
+4. aptarti alternatyvas ir pasitikėjimo lygį;
+5. nenaudoti latvių kalbos kaip šaltinio, šablono ar spragų užpildo.
+
+Jeigu nėra pakankamo pagrindo, pasiūlymas žymimas CREATED ir laikomas šiuolaikiniu kūrybiniu eksperimentu, ne xcu gramatika.
+
+## 4. CREATED medžiaga
+Šiame faile sąmoningai nepateikiami sukurti įvardžiai, linksnių lentelės, veiksmažodžių formos ar pavyzdiniai sakiniai. Tokia medžiaga, jei ateityje bus reikalinga kūrybiniam eksperimentui, turi būti laikoma atskirame faile ir aiškiai pažymėta CREATED.
+
+## 5. Tyrimo užduotys
+- Inventorizuoti kiekvieną galimą istorinį gramatinį paliudijimą.
+- Patikrinti šaltinio datą, vietą, kalbos objekto identifikaciją ir tekstinį kontekstą.
+- Atskirti xcu duomenis nuo kuršininkų geolekto medžiagos.
+- Lyginamuosius lietuvių ar prūsų duomenis naudoti tik su aiškia metodika; jokio automatinio formų perkėlimo.
+- Nepakankamai pagrįstus teiginius palikti kaip klausimus, o ne taisykles.
