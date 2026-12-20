@@ -29,7 +29,7 @@ Vitkauskas nurodo vartojimo arealą vakarų Žemaitijoje ir Klaipėdos krašte, 
 
 ### 3.2. Kūlis
 
-Vitkauskas fiksuoja *kūlis* kaip vakarų žemaičių žodį „akmuo“, pateikia platų vartojimo arealą ir senesnius rašytinius užrašymus. Tačiau jis aiškiai formuluoja atsargiai: žodį „galima spėti“ turėjus ir kuršius. Jo aptariama Būgos sąsaja su *kūlynas* ir latvių Kuršo tarmių *kūliens* nėra galutinis įrodymas.
+Vitkauskas fiksuoja *kūlis* kaip vakarų žemaičių žodį „akmuo“, pateikia platų vartojimo arealą ir senesnius rašytinius užrašymus. Jis nurodo ir Palangos apylinkėse užrašytus vedinius: *kūlija* „akmeninga vieta“, *kūlgraužis* „girnakalys“, *kūlkerpės* „ant akmenų augančios kerpės“ ir *kūlmušis* „akmenskaldis“. Tačiau jis aiškiai formuluoja atsargiai: žodį „galima spėti“ turėjus ir kuršius. Jo aptariama Būgos sąsaja su *kūlynas* ir latvių Kuršo tarmių *kūliens* nėra galutinis įrodymas.
 
 **Ribojimas:** šio žodžio negalima pateikti kaip tikrai atkurto kuršiško leksemo. Projekto statusas lieka *uncertain*.
 
