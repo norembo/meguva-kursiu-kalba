@@ -23,7 +23,7 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, 
 
 ## 3. 1253-04-04: du susiję dokumentai
 
-- **Bauer020** – Kuršo vyskupo Heinricho aktas, kopija apie 1400 m., GStAPK, XX. HA, OBA 19; data *II nonas Aprilis* = balandžio 4 d. Megowe sąrašai: Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- **Bauer020** – Kuršo vyskupo Heinricho aktas, teksto pagrindas – kopija apie 1400 m., GStAPK, XX. HA, OBA 19; Herder-Institut komentare nurodoma, kad originalus egzempliorius 1621 m. išgabentas iš Mintaujos į Švediją; data *II nonas Aprilis* = balandžio 4 d. Megowe sąrašai: Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 - **erg0205** – Eberhardo von Sayn ordino pusės aktas, leidimo tekstas pagal 1940 m. leidinį, paremtą XVI a. kopija. Ta pati data – balandžio 4 d.; sąrašuose yra Palange, Maitinite, Kaukis, Dwiristis, Dipie; Neberge/Niberge, Lactifoine, Aggenine; Matwa, Gorene. https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 - Salys (1930, p. 150–151) pažymi, kad Bunge *UB* I, sp. 328 nurodyta balandžio 5 d., tačiau pagal Engelmann (*Mitteilungen* IX, p. 429, past. 227) tai spaudos klaida.
 
