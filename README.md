@@ -98,3 +98,8 @@ Pagrindiniai atviri klausimai: 1252 m. atsakomojo akto tiksli diena, 1252 m. ori
 ## Mėguvos vietovardžių lokalizacijos
 
 Pridėtas atskiras Salio siūlytų vietovardžių tapatybių registras: [docs/meguva-toponym-localizations.md](docs/meguva-toponym-localizations.md). Jame Palangen = Palanga atskirta nuo hipotetinių ar dar neišspręstų vardų. Taip pat atnaujintas senosios kuršių kalbos ir vėlesnio Kuršininkų geolekto chronologinis atskyrimas.
+
+
+## Leksiniai substrato kandidatai
+
+Atnaujintas [leksinių pėdsakų registras](docs/lexical-leads.md), remiantis V. Vitkausko 1966 m. dialektologiniu darbu, VLE ir Mažosios Lietuvos enciklopedija. cyrulis, kūlis, pylė ir pūrai dar neįtraukti į žodyną: jų kuršiška kilmė turi skirtingo stiprumo argumentus, o tiesioginių XIII a. kuršių tekstų šie žodžiai nesudaro.
