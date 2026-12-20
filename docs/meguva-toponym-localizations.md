@@ -40,7 +40,7 @@ Tai XX a. mokslininko istorinės geografijos rekonstrukcija, paremta dokumentų 
 - 1253-04-04 Bauer020: **Palange**;
 - 1253-04-04 erg0205: **Palange**;
 - 1253-07-20 Bauer024: **Palangen**;
-- 1253-07-20 Bauer025: **Palanghen**.
+- Bauer025 (Herder antraštė [1253-07-20], vidinis tekstas – rugpjūčio mėnuo): **Palanghen**.
 
 Salys taip pat aptaria 1285 m. dokumentą, kuriame Palangen įtraukiama į Memelio bažnytinių kastelatūrų sąrašą. Tai rodo, kad administracinė priklausomybė gali skirtis priklausomai nuo dokumento datos, teritorijos rūšies ir administracinio konteksto. Negalima manyti, kad vėlesnis sąrašas paneigia ankstesnį Megowe priskyrimą arba atvirkščiai.
 
@@ -59,7 +59,7 @@ Herder-Institut Bauer020 komentare aiškiai skiriamos *terrae inhabitate* ir *te
 - Herder-Institut, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 - Herder-Institut, erg0205, 1253-04-04: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 - Herder-Institut, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- Herder-Institut, Bauer025, 1253-07-20: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- Herder-Institut, Bauer025, antraštė [1253-07-20], teksto formulė nurodo rugpjūčio mėnesį: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
 - Herder-Institut, erg0141, 1291-01-06: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1049
 
 ## Išvada
