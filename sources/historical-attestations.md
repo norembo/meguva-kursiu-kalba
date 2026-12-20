@@ -150,7 +150,7 @@ Salys pažymi, kad Megowe teritorijos tikslų plotą sunku nustatyti, nes tik da
 
 ## 10. Akademinės rekonstrukcijos — ne paliudyti žodžiai
 
-### 5.1. Mažiulis (2008), „Dėl kuršių kalbos palikimo“
+### 10.1. Mažiulis (2008), „Dėl kuršių kalbos palikimo“
 
 Vytautas Mažiulis, *Baltistica* 43(1), 2008, p. 91–99. DOI: https://doi.org/10.15388/Baltistica.43.1.1211
 
