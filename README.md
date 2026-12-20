@@ -57,7 +57,7 @@ Sukurtas `docs/1252-1253-documentary-record.md`: užfiksuoti 1253 m. balandžio 
 
 ## 1252 m. dokumentų patikra
 
-Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas – **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. Leidimo apraše nurodytas originalus pergamentas. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama forma **Megowe**, tačiau tekstas perduotas per apie 1340 m. vokišką vertimą. 1252 m. balandžio 19 d. aktas Mėguvos nemini. Išsamiau: `docs/1252-megowe-attestations.md`.
+Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas – **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. Leidimo apraše nurodytas originalus pergamentas. 1252 m. vyskupo atsakomajame akte randama forma **Megowe**, tačiau tiksli diena ginčytina: Herder-Institut antraštėje pateikia rugpjūčio 1 d., Salys (cituodamas Bunge) – rugpjūčio 12 d.; išlikusiame vokiškame tekste dienos skaitmens nėra. 1252 m. balandžio 19 d. aktas Mėguvos nemini. Išsamiau: `docs/1252-megowe-attestations.md`.
 
 
 ## 1291 m. liudijimas ir vardo etimologija
@@ -67,7 +67,7 @@ Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas 
 
 ## Šaltinių tekstologinė patikra
 
-Atlikta ankstesnių įrašų kontrolė. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; *ww / uw* skirtumas dar tikrintinas pagal pergamento vaizdą. 1252 m. vyskupo atsakomojo akto data skiriasi: Herder-Institut nurodo rugpjūčio 1 d., Salys – rugpjūčio 12 d.
+Atlikta ankstesnių įrašų kontrolė. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; *ww / uw* skirtumas dar tikrintinas pagal pergamento vaizdą. 1252 m. vyskupo atsakomojo akto diena lieka neišspręsta: Herder-Institut antraštėje – rugpjūčio 1 d., Salys/Bunge – rugpjūčio 12 d., o išlikęs vokiškas tekstas dienos skaitmens nepateikia.
 
 Atskirtas ir 1253-07-20 vyskupo atsakomasis aktas Bauer025 nuo Eberhardo von Sayn akto Bauer024. Bauer025 vokiškoje XIV a. vertimo tradicijoje paliudyta forma **Megowen**. Daugiau: `docs/1252-megowe-attestations.md` ir `docs/1252-1253-documentary-record.md`.
 
