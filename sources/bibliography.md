@@ -33,6 +33,14 @@ Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal pat�
 - Herder-Institut, *Kurländische Güterurkunden*, Bauer024, 1253-07-20, Ordino pusės žemių dalybų aktas. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=61&typ=.
 - Herder-Institut, *Kurländische Güterurkunden*, Bauer025, 1253 m. dalybų akto vėlesnė žemutinės vokiečių kalbos vertimo tradicija. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=65&typ=zusatz.
 
+## Ginčijamų vietovardžių ir pilių lokalizacijos tyrimai
+- Baranauskas, T. (2003). „Lietuvos medinės pilys rašytinių šaltinių duomenimis“. *Lietuvos archeologija*, 24, 57–106. https://www.istorija.lt/data/public/uploads/2020/10/la_24_57-106.pdf. Aptariama 1314 m. Sisditen / Sirdīten pilies lokalizacija; siūloma Siraiten / Šiuraičių interpretacija.
+- Baranauskas, T. (2021 [leidinio data 2020]). „Medvėgalio pilis ir Medininkų žemė XIV amžiuje“. In: *Medvėgalio archeologinio komplekso naujausių tyrimų duomenys*, p. 8–40. Klaipėda: Klaipėdos universiteto leidykla. https://www.academia.edu/67802177/Medv%C4%97galio_pilis_ir_Medinink%C5%B3_%C5%BEem%C4%97_XIV_am%C5%BEiuje_Medv%C4%97galio_archeologinio_komplekso_naujausi%C5%B3_tyrim%C5%B3_duomenys_Klaip%C4%97da_Klaip%C4%97dos_universitetas_2020_i_e_2021_p_8_40. Naujausia aptikta išsami Sisditen / Sirditen lokalizacijos analizė.
+- Sobeck, Ch. (2016). „Heinrich Reuß von Plauen“. *Sächsische Biografie*. https://saebi.isgv.de/biografie/25144. Biografinis šaltinis, patvirtinantis 1314 m. Sisditen pilies paminėjimo kontekstą; neįrodo jos tapatinimo su Girgždūte.
+- Visuotinė lietuvių enciklopedija. „Girgždūtė“. https://www.vle.lt/straipsnis/girgzdute/. Vietovės ir archeologinio objekto aprašas; ne xcu etimologijos įrodymas.
+- Visuotinė lietuvių enciklopedija. „Varniai“. https://www.vle.lt/straipsnis/varniai/. Vietovardžio istorijos apžvalga; atskirti teritorijos pavadinimą ir gyvenvietės istoriją.
+- Genienė, Z.; Genys, J. (1993). „Dėl Varnių-Medininkų istorijos“. *Žemaičių praeitis*, 2, 63–71. https://www.lituanistika.lt/content/71392.
+
 ## Kuršiško substrato tyrimai šiaurės žemaičių tarmėje
 - Pakalniškienė, D.; Lubienė, J. (2018). „Šiaurės žemaičių kūno dalių pavadinimai. Kuršiškasis pėdsakas?“ In: *Vakarykščio pasaulio atgarsiai*, p. 40–49. https://www.lituanistika.lt/content/80188. Substrato hipotezių tyrimas; atskiros tarmės leksemos nėra automatiniai xcu paliudijimai.
 - Lubienė, J.; Pakalniškienė, D. (2025). *Šiaurės žemaičių patarmės somatonimai*. D. 1: *Galūnių pavadinimai: paplitimas, semantika, konceptualieji požymiai*. Klaipėda: Klaipėdos universiteto leidykla. https://biblioteka.lt/klaipedos-knyga/nominantes/siaures-zemaiciu-patarmes-somatonimai/. Tarmės duomenų ir geografijos šaltinis, ne savaiminis kuršiškos kilmės įrodymas.
