@@ -43,10 +43,12 @@ Joks vietovardis nebus pažymėtas kaip kuršiškas, kol nebus pateiktas konkret
 
 Herder-Institut skaitmeniniame Kuršo dokumentų leidime pateikiami du 1253 m. dalybų aktai. Juose teritorija vadinama **Megowe**.
 
-- 1253-04-04 (Bauer020): Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene.
-- 1253-07-20 (Bauer024): Mattwa, Gowrene; Palangen, Maytenite, Kankes, Dwiristes, Dupie; Nebarge, Laxdine, Aggenie.
+- 1253-04-04 (Bauer020, vyskupo aktas): Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene.
+- 1253-04-04 (erg0205, ordino pusės aktas): Palange, Maitinite, Kaukis, Dwiristis, Dipie; Neberge/Niberge, Lactifoine, Aggenine; Matwa, Gorene.
+- 1253-07-20 (Bauer024, lotyniškas Eberhardo von Sayn aktas): Mattwa, Gowrene; Palangen, Maytenite, Kankes, Dwiristes, Dupie; Nebarge, Laxdine, Aggenie.
+- 1253-07-20 (Bauer025, vokiškas vyskupo atsakomasis aktas): Megowen; Matwa, Govrene; Palanghen, Maytenite, Kaukis, Dwiristen, Dupie; Nebarge, Laxdine, Aggenine.
 
-Ypač svarbios formos **Palange** ir **Palangen**. Jos yra ankstyvi dokumentiniai Palangos vardo formos liudijimai. Tačiau vien forma neatskleidžia vardo etimologijos ir neleidžia automatiškai priskirti jo konkrečiai kalbai.
+Ypač svarbios formos **Palange**, **Palangen** ir **Palanghen**. Jos yra ankstyvi dokumentiniai Palangos vardo formos liudijimai. 1253-04-04 Bunge leidinio sp. 328 data „5 April“ laikoma spaudos klaida: Salys, remdamasis Engelmann, nurodo 4 April; Herder-Institut taip pat pateikia 1253-04-04. Tačiau vien forma neatskleidžia vardo etimologijos ir neleidžia automatiškai priskirti jo konkrečiai kalbai.
 
 **Lokalizacijos apribojimas:** Herder-Institut leidimo komentare nurodoma, kad daugelio 1253 m. dokumentuose minimų vietų tapatybės nėra patikimai nustatytos; dalies dabartinėje Lietuvoje esančių vietų lokalizacija šio leidimo rėmuose negalima. Todėl sąrašo vardų nesiejame su šiuolaikiniais kaimais be atskiro įrodymo.
 
@@ -67,3 +69,10 @@ Išsamiau: [1291 m. liudijimas ir vardo etimologija](1291-and-name-etymology.md)
 A. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai atspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**. M/N klausimas išspręstas pagal Bezzenbergerio nurodytą originalo patikrą; skirtumas *ww / uw* lieka tikrintinas pagal pergamento vaizdą.
 
 Salys (1930, p. 158) aiškiai siūlo **-uva priesagos** analizę, remdamasis lietuviškų kraštų vardų daryba. Tai mokslinė etimologinė hipotezė, o ne galutinis įrodymas: tiksli šaknies reikšmė lieka nežinoma.
+
+
+## 1253 m. dokumentų perdavimo grandinės
+
+1253-04-04 yra du atskiri susiję aktai: Bauer020 (vyskupo Heinricho aktas, kopija apie 1400 m.) ir erg0205 (Eberhardo von Sayn ordino pusės aktas, leidimo tekstas pagal XVI a. kopiją). 1253-07-20 taip pat yra du atskiri aktai: Bauer024 (lotyniškas Eberhardo von Sayn aktas) ir Bauer025 (vokiškas vyskupo atsakomasis aktas, perduotas per XIV a. vertimą). Jų vietovardžių formas būtina registruoti atskirai.
+
+Išsamus tekstologinis auditas: [full-source-audit-2026-12-20.md](full-source-audit-2026-12-20.md).
