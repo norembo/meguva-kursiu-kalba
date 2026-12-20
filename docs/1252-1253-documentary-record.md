@@ -39,7 +39,7 @@ Tiksli diena paliekama neišspręsta. Žr. docs/full-source-audit-2026-12-20.md.
 - Herder-Institut: Bauer020.
 - Data ir vieta: Goldingen, 1253-04-04.
 - Datavimo formulė: *II nonas Aprilis*.
-- Perdavimo grandinė: kopija apie 1400 m.; GStAPK, XX. HA, OBA 19.
+- Teksto pagrindas: kopija apie 1400 m.; GStAPK, XX. HA, OBA 19. Herder-Institut komentare taip pat nurodoma, kad vyskupo išduotas originalus egzempliorius 1621 m. buvo tarp dokumentų, išgabentų iš Mintaujos į Švediją. Tai atskiras originalo perdavimo faktas; šio leidimo tekstas remiasi kopija apie 1400 m.
 - Megowe vietovardžių sąrašai:
   - I dalis: **Palange, Maytinite, Kaukis, Dwyristis, Dupie**;
   - II dalis: **Nebarge, Lachsdine, Aggenyne**;
@@ -117,7 +117,13 @@ Lentelė rodo tik dokumentų leidimuose pateiktas formas. Ji **neįrodo** fonolo
 5. Dokumentų formų palyginimas savaime neleidžia atkurti kuršių fonologijos ar gramatikos.
 6. Herder-Institut komentare nurodoma, kad daugelio vietų dabartinė lokalizacija nėra patikimai nustatyta; vietovardžių sąrašo negalima automatiškai perkelti į dabartinį žemėlapį.
 
-## 7. Ko negalima teigti
+## 7. „Terrae incultae“ ir gyvenvietės
+
+1253 m. Bauer020 lotyniškame tekste vartojama *terras incultas nondum divisas* („dar nepadalytas, neįdirbtas žemes“). Herder-Institut komentare aiškiai skiriamos *terrae inhabitate* ir *terrae inculte*: pietų Kurše buvo sėslių gyventojų, ką rodo ir dokumento nuostata, kad ribų ginčus spręstų vietos vyresnieji. Vis dėlto leidimo komentaras pabrėžia, kad didelė pietų Kuršo teritorijų dalis XIII a. buvo menkai įsisavinta / apgyvendinta, o dauguma sąrašo vietų niekada nepateko į vyskupo ar Ordino valdžią. Dabartinių Lietuvos vietų lokalizacijos šio leidimo ribose neįmanoma patikimai nustatyti.
+
+Todėl *incultae* negalima versti „negyvenamos“ ir negalima iš šio termino daryti išvados, kad ten nebuvo žmonių.
+
+## 8. Ko negalima teigti
 
 - Kad visi sąraše esantys vietovardžiai yra kuršiškos kilmės.
 - Kad *Palange* automatiškai įrodo dabartinio Palangos vardo etimologiją.
@@ -125,7 +131,7 @@ Lentelė rodo tik dokumentų leidimuose pateiktas formas. Ji **neįrodo** fonolo
 - Kad rašybos skirtumai tiksliai atspindi tarminį tarimą.
 - Kad *terras incultas* reiškia, jog teritorijoje nebuvo žmonių.
 
-## 8. Kitas tyrimo žingsnis
+## 9. Kitas tyrimo žingsnis
 
 1. Tikrinti originalų 1252-07-29 pergamentą, ypač *Megowwe / Megouwe* raidžių seką.
 2. Patikrinti 1252 m. vyskupo atsakomojo akto datavimo formulę ir Bunge p. 298.
