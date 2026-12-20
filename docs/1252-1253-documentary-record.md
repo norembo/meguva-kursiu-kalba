@@ -65,7 +65,7 @@ Salys (1930, p. 150–151) pažymi, kad Bunge UB I, sp. 328 nurodyta **balandži
 
 Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. registruojama kaip spaudos klaida, o ne lygiavertė alternatyvi data.
 
-## 4. 1253 m. liepos 20 d. – du susiję, atskiri aktai
+## 4. 1253 m. dalybų patvirtinimas: liepos 20 d. ir rugpjūčio mėnesio neatitikimas
 
 ### 4.1. Bauer024 – Eberhardo von Sayn lotyniškas aktas
 
@@ -80,7 +80,9 @@ Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. regist
 ### 4.2. Bauer025 – vyskupo Heinricho vokiškas atsakomasis aktas
 
 - Herder-Institut: Bauer025.
-- Data: 1253 m. liepos 20 d.
+- Herder-Institut antraštėje data pateikta laužtiniuose skliaustuose: **[1253-07-20]**. Salys (1930, p. 151) taip pat nurodo 1253 m. liepos 20 d.
+- Tačiau išlikusio vokiško teksto pabaigoje parašyta *in deme oysten maende* – rugpjūčio mėnuo; tikslios dienos tekste nėra. Viduramžių žemutinės vokiečių kalbos forma *oystenmaent / oysten maent* reiškia rugpjūčio mėnesį (EWA, „ougusto“).
+- Todėl Bauer025 datą laikome **neišspręsta: Herder / Salys – [liepos 20 d.], dokumento teksto formulė – rugpjūtis**. Tai gali būti data, perkelta iš susijusio Bauer024 akto, o ne savarankiškai išlikusi dienos data.
 - Perdavimo grandinė: pagrindinis tekstas – A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje (B). Herder-Institut variantų aparate taip pat pateikia liudijimą C iš pergamento OF 72b; jis pažeistas vandens, o prieinamoje pastaboje jo data aiškiai nenurodyta.
 - Teritorijos pavadinimas įžangoje: **Megowen**.
 - Vyskupo dalyje: **Matwa, Govrene**.
@@ -88,11 +90,11 @@ Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. regist
 
 Šaltinis: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
 
-**Svarbu:** Bauer024 ir Bauer025 yra du atskiri, susiję dokumentai. Bauer025 pagrindiniame tekste forma **Megowen**, o variacijų liudijime C (OF 72b) pateikta **Megowe**. Ši forma paliudyta vokiško vertimo perdavimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje. C liudijimas pažeistas vandens, jo data prieinamoje pastaboje nenurodyta.
+**Svarbu:** Bauer024 ir Bauer025 yra du atskiri, susiję dokumentai. Bauer024 turi aiškią lotynišką datavimo formulę, atitinkančią 1253-07-20. Bauer025 pagrindiniame tekste forma **Megowen**, o variacijų liudijime C (OF 72b) pateikta **Megowe**. Ši forma paliudyta vokiško vertimo perdavimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje. Bauer025 data lieka ginčytina, nes antraštė / Salys nurodo liepos 20 d., o teksto pabaiga – rugpjūčio mėnesį.
 
 ## 5. Vietovardžių formų palyginimas
 
-| Vardas / grupė | Bauer020, 1253-04-04 | erg0205, 1253-04-04 | Bauer024, 1253-07-20 | Bauer025, 1253-07-20 |
+| Vardas / grupė | Bauer020, 1253-04-04 | erg0205, 1253-04-04 | Bauer024, 1253-07-20 | Bauer025, data ginčytina |
 |---|---|---|---|---|
 | Žemės vardas | Megowe | Megowe | Megowe | Megowen (C: Megowe) |
 | Palangos forma | Palange | Palange | Palangen | Palanghen |
@@ -113,7 +115,7 @@ Lentelė rodo tik dokumentų leidimuose pateiktas formas. Ji **neįrodo** fonolo
 1. Mėguvos teritorijos vardas **Megowe** paliudytas 1253 m. dalybų dokumentuose.
 2. 1253 m. balandžio 4 d. dokumentų poroje yra trys Megowe vietovių grupės; liepos 20 d. aktuose jos vėl pateikiamos, bet su tekstiniais variantais.
 3. **Palange / Palangen / Palanghen** yra ankstyvos dokumentinės Palangos vardo formos.
-4. **Megowen** paliudyta vokiškoje Bauer025 perdavimo tradicijoje.
+4. **Megowen** paliudyta vokiškoje Bauer025 perdavimo tradicijoje; paties akto data nėra galutinai nustatyta.
 5. Dokumentų formų palyginimas savaime neleidžia atkurti kuršių fonologijos ar gramatikos.
 6. Herder-Institut komentare nurodoma, kad daugelio vietų dabartinė lokalizacija nėra patikimai nustatyta; vietovardžių sąrašo negalima automatiškai perkelti į dabartinį žemėlapį.
 
