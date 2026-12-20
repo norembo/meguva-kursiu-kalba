@@ -45,3 +45,12 @@ Tai yra mokslininko etimologinė analizė, o ne pirminio dokumento reikšmės pa
 - Herder-Institut Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
 - Herder-Institut Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
 - Herder-Institut Bauer025, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1
+
+
+## 6. Vėlesnės sintezės ir Būgos vaidmens ribos
+
+Jonas Kabelka, *Baltų filologijos įvadas* (1982), p. 68, pateikia formas **Mėguva, Mėgava** ir istorinius variantus **Megowe, Megowen, Negouwe**, vardą priskirdamas kuršiškam sluoksniui. Šiame puslapyje jis nepateikia Mėguvos šaknies etimologijos. Todėl Mėgava registruojama kaip vėlesnėje mokslinėje sintezėje paliudyta lietuviška forma, bet ne kaip atskirai patikrinta XIII a. dokumento forma.
+
+Salio nuorodos į **Būga, LKŽ II, CXXIII–CXXIV** pateikiamos prie vietovardžių lokalizavimo / kuršiškų vietovardžių aptarimo. Iš patikrinto Salio teksto negalima daryti išvados, kad Būga pasiūlė būtent Mėguvos vardo šaknies etimologiją. Šiuo metu tokio Būgos aiškinimo neradome; jo nepriskiriame.
+
+Šaltinis: Kabelka, *Baltų filologijos įvadas* (1982), p. 68: https://tautosmenta.lt/wp-content/uploads/lituanistika/Kabelka_1982_LT.pdf
