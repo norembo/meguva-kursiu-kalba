@@ -116,10 +116,10 @@ Salys iš tiesų siūlo -uva priesagos analizę, tačiau tai etimologinė hipote
 
 ## Bezzenbergerio ir Salio tekstų patikra
 
-19. **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, in *Tauta ir žodis*, VI, p. 173–314; skyrius „Megowe“, atskiro atspaudo vidinė puslapių numeracija, p. 158.  
+21. **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, in *Tauta ir žodis*, VI, p. 173–314; skyrius „Megowe“, atskiro atspaudo vidinė puslapių numeracija, p. 158.  
     Skaitmeninė prieiga: https://uni100.vdu.lt/61f974a831595 arba https://dom.lndb.lv/data/obj/file/16678932.pdf  
     Bezzenbergeris nurodo, kad Bunge 1252-07-29 akto spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Salys (1930, p. 158) aptaria Megouwe, Megowe, Megowen formas ir siūlo -uva priesagos analizę.
 
-20. **Bunge, Friedrich Georg von (red.). (1853).** *Liv-, Est- und Kurländisches Urkundenbuch*, Abteilung I, Band 1 (1093–1300), Reval.  
+22. **Bunge, Friedrich Georg von (red.). (1853).** *Liv-, Est- und Kurländisches Urkundenbuch*, Abteilung I, Band 1 (1093–1300), Reval.  
     PDF / TEI prieiga per Baltische Historische Kommission: https://www.balt-hiko.de/liv-est-und-kurlaendisches-urkundenbuch/  
     Bunge spaudinio 1252-07-29 įrašą vėliau pataiso Bezzenbergeris, remdamasis originaliu pergamentu: spaudinyje Negowwe, originale Megowwe.
