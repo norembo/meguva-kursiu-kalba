@@ -94,7 +94,7 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 
 18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, PDF p. 172.  
     https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf  
-    Aptaria formas Megouwe, Megowe, Megowen, tačiau šioje vietoje nepateikia įrodyto -uva priesagos aiškinimo. Vardo šaknies etimologija lieka atvira.
+    Aptaria formas Megouwe, Megowe, Megowen ir siūlo lietuvių kraštų vardams būdingą -uva priesagą. Tai etimologinė hipotezė, ne įrodyta šaknies reikšmė.
 
 
 19. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer025, Kuršo vyskupo atsakomasis dalybų aktas, 1253-07-20.  
