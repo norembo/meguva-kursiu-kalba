@@ -7,14 +7,13 @@ Herder-Institut skaitmeniniame leidinyje užfiksuotas 1291 m. sausio 6 d. Memely
 - Dokumento aprašas: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1049
 - Data ir vieta: Memelis, 1291-01-06.
 - Dokumento tipas: Kuršo vyskupijai priklausiusių žemių padalijimas į tris dalis.
-- Teksto pagrindas: *Preußisches Urkundenbuch* 1,2, Nr. 571; leidinio pastaboje nurodyta, kad pagrindas – XVI a. kopialinė knyga. Herder-Institut apraše: kopija XVI a. pradžios, popierius.
+- Teksto pagrindas: *Preußisches Urkundenbuch* 1,2, Nr. 571; leidimo pagrindas – XVI a. pradžios kopialinė knyga. Herder-Institut apraše nurodoma popierinė kopija.
 
 Lotyniško teksto pradžioje žemės išvardytos taip: *Bihavelant, Ceclis, Dontzare, Megowe et Pilsaten*. Vadinasi, 1291 m. Mėguvos vardas tebėra vartojamas kaip atskiros teritorijos pavadinimas.
 
 ### 1291 m. dokumente prie Donzare ir Megowe priskirtos vietos
 
-Dokumento 45 eilutėje / dalyje nurodoma:
-
+Dokumento tekste nurodomi:
 - Gaurenen;
 - Velimen;
 - aštuoni unci Ampilten;
@@ -26,69 +25,60 @@ Dokumento 45 eilutėje / dalyje nurodoma:
 
 Tai dokumento sąrašo transkripcija. Kiekvienos vietos tapatybė turi būti tikrinama atskirai; sąrašo negalima automatiškai perkelti į dabartinį žemėlapį.
 
-Dokumento 50 eilutėje pakartojama, kad *Loke* ir *Dames* yra Donzare ir Megowe žemėse. Tai padeda patikrinti dokumento vidaus struktūrą, bet neleidžia tiksliai nustatyti visų vietų ribų.
+Dokumento tekste *Loke* ir *Dames* pakartotinai priskiriami Donzare ir Megowe žemėms. Tai padeda patikrinti dokumento vidaus struktūrą, bet neleidžia tiksliai nustatyti visų vietų ribų.
 
-## 2. Vardo rašybos formų grandinė
-
-Šiuo metu patikrinti dokumentiniai variantai:
+## 2. Mėguvos vardo dokumentinių formų grandinė
 
 | Data | Forma | Šaltinio / perdavimo pastaba |
 |---|---|---|
 | 1252-07-29 | **Megowwe / Megouwe** | Bezzenbergerio originalo skaitymas / Herder-Institut transkripcija to paties pergamento. |
-| 1252-08 (Herder: 08-01; Salys/Bunge: 08-12) | **Megowe** | Vokiškas tekstas, perduotas per apie 1340 m. vertimą; išlikusio teksto pabaigoje dienos skaitmens nėra. |
-| 1253-04-04 | **Megowe** | Lotyniškas tekstas, išlikęs per apie 1400 m. kopiją. |
-| 1253-07-20 | **Megowe** | Lotyniškas tekstas; leidime nurodytas notaro patvirtintas 1253 m. kopijos liudijimas ir vėlesnė kopijų tradicija. |
+| 1252 m. rugpjūtis | **Megowe** | Vyskupo atsakomojo akto XIV a. vokiško vertimo tradicija; Herder antraštė 08-01, Salys/Bunge 08-12, teksto dienos skaitmens nėra. |
+| 1253-04-04 | **Megowe** | Du atskiri susiję aktai: Bauer020 (vyskupo) ir erg0205 (ordino pusės); skirtingos kopijų tradicijos. |
+| 1253-07-20 | **Megowe / Megowen** | Bauer024 lotyniškas aktas: Megowe; Bauer025 vokiško vertimo tradicija: Megowen. |
 | 1291-01-06 | **Megowe** | Lotyniškas tekstas, kurio leidimo pagrindas – XVI a. pradžios kopialinė knyga. |
 
-**Megowen** paliudyta ir 1253-07-20 Bauer025 vokiškoje XIV a. vertimo tradicijoje. Tai dokumentinis liudijimas per vėlyvesnį vertimą, ne XIII a. lotyniško originalo tiesioginė rašyba.
+**Megowen** paliudyta Bauer025 vokiškoje XIV a. vertimo tradicijoje. Tai dokumentinis liudijimas per vėlyvesnį vertimą, ne XIII a. lotyniško originalo tiesioginė rašyba.
 
 ## 3. A. Salio etimologinė pastaba
 
-Antanas Salys veikale *Die žemaitischen Mundarten*, I dalyje (1930), skyriuje „Das kurische Zemaiten“, poskyryje „Megowe“, aptaria Mėguvos teritorijos ribas, vietovardžius ir patį žemės vardą.
+Antanas Salys veikale *Die žemaitischen Mundarten* (1930), skyriuje „Das kurische Zemaiten“, poskyryje „Megowe“, aptaria Mėguvos teritorijos ribas, vietovardžius ir patį žemės vardą.
 
-Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kraštų vardams dažnai būdinga priesaga **-uva**. Jis šaknies balsio kokybę siūlo lyginti su Mēgalis vietovardžiu prie Klaipėdos ir, remdamasis Bezzenbergerio argumentu, atmeta Mėguvos sutapatinimą su Mėgaliais prie Klaipėdos. Tai Salio etimologinė hipotezė, o ne įrodyta šaknies reikšmė.
+Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kraštų vardams dažnai būdinga priesaga **-uva**. Jis šaknies balsio kokybę siūlo lyginti su Mēgalis vietovardžiu prie Klaipėdos ir, remdamasis Bezzenbergerio argumentu, atmeta Mėguvos sutapatinimą su Mėgaliais prie Klaipėdos.
 
-Jonas Kabelka (1982, p. 68) vėliau pateikia ir formą **Mėgava**, šalia Megowe, Megowen, Negouwe, tačiau šiame fragmente Mėguvos šaknies etimologijos nesiūlo. Salio nuorodos į Būgą susijusios su vietovardžių medžiaga ir lokalizavimu; kol kas neturime pagrindo Būgai priskirti konkrečią Mėguvos vardo šaknies etimologiją.
+Tai Salio etimologinė hipotezė, o ne įrodyta šaknies reikšmė. To paties skyriaus galūnių aptarime Salys perspėja, kad galūnių aiškinimas kaip „vandenys“ yra aksioma, kuriai trūksta įrodymo. Ši pastaba riboja semantinį aiškinimą, bet nereiškia, kad Salys atsisakė -uva analizės.
 
-Tai svarbi mokslinė analizė, bet ne galutinė šaknies etimologija:
-- Salio analizė yra istorinės kalbotyros interpretacija, o ne tiesioginis dokumento teiginys.
-- Reikia patikrinti, kokiais ankstesniais tyrimais ir šaltinių formomis Salys rėmėsi.
-- Salio galūnės analogijos savaime nenustato nei šaknies reikšmės, nei pirminės vardo kalbos.
-- Negalima iš šio vieno vietovardžio rekonstruoti visos kuršių kalbos gramatikos.
+Skaitmeninė reprodukcija: Antanas Salys, *Raštai IV: Lietuvių kalbos tarmės* (Roma, 1992), PDF p. 172; atitinkama spausdinto darbo vieta – p. 158: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
 
-Skaitmeninis leidinys: Antanas Salys, *Raštai IV: Lietuvių kalbos tarmės* (Roma, 1992), kuriame perspausdintas / reprodukuotas ankstesnis darbas; PDF p. 172 (spausdinto teksto skyriaus puslapis 19 pagal vidinę numeraciją): https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+## 4. Kiti vardo variantai ir vėlesnės interpretacijos
 
-## 4. Geografinės pastabos ir neatitikimai
+Jonas Kabelka (1982, p. 68) pateikia Mėguvos / Mėgavos pavadinimo variantus, tarp jų **Megowe, Megowen, Negouwe**. Ši mokomoji sintezė naudinga variantų istorijai, bet nėra pirminis dokumentas ir pati savaime neišsprendžia Negouwe formos tekstologinio statuso.
+
+1252 m. liepos 29 d. originalo formos **Megowwe** ir Bunge spaudinio **Negowwe** neatitikimą užfiksavo **Augustas Bezzenbergeris (1894, p. 95–96)**, o ne Salys. Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, bet p. 158 aptaria **Megouwe, Megowe, Megowen** ir nurodo Bezzenbergerio pataisą.
+
+## 5. Geografinės pastabos
 
 Salys Mėguvos rytinę ribą sieja su Akmenos upe, pietinę – su linija piečiau Palangos, Virkštininkų ir Kretingos, o šiaurinę – su Duvsare. Jis pabrėžia, kad tik maždaug pusė dokumentuose užrašytų vietovardžių yra identifikuojami.
 
-Jo aptariamas 1285 m. dokumentas Palangen priskiria Memelio apylinkių kastelatūroms / Pilsaten kontekstui. Tai įspėjimas, kad Palangos vardo teritorinis priskyrimas skirtinguose dokumentuose ir administraciniuose aprašymuose turi būti tikrinamas atskirai. Negalima vien iš 1253 m. Mėguvos vietovardžių sąrašo daryti išvados, kad kiekviename vėlesniame laikotarpyje Palanga visada priklausė tai pačiai administracinei žemei.
+Jo aptariamas 1285 m. dokumentas Palangen priskiria Memelio apylinkių kastelatūrų / Pilsaten kontekstui. Tai įspėjimas, kad Palangos vardo teritorinis priskyrimas skirtinguose dokumentuose ir administraciniuose aprašymuose turi būti tikrinamas atskirai. Negalima vien iš 1253 m. Mėguvos vietovardžių sąrašo daryti išvados, kad kiekviename vėlesniame laikotarpyje Palanga visada priklausė tai pačiai administracinei žemei.
 
-## 5. Dabartinė išvada
+Išsamiau apie Salio siūlytas vietovardžių tapatybes ir ribų rekonstrukciją: [Mėguvos vietovardžiai: Salio lokalizacijų registras](meguva-toponym-localizations.md).
+
+## 6. Dabartinė išvada
 
 1. Mėguvos vardas **Megowe** dokumentuose paliudytas ir 1291 m., ne tik XIII a. viduryje.
-2. Rašybos formų grandinėje tvirčiausi tiesiogiai patikrinti variantai šiuo metu yra **Megouwe** (1252) ir **Megowe** (1252, 1253, 1291).
-3. **Megowen** paliudyta Bauer025 XIV a. vokiško vertimo tradicijoje; šios formos šaltinio perdavimo pobūdis aiškiai skiriasi nuo lotyniškų aktų.
+2. 1252 m. liepos 29 d. originalo skaitymas pagal Bezzenbergerį yra **Megowwe**, o Herder-Institut transkripcija – **Megouwe**.
+3. **Megowen** paliudyta Bauer025 XIV a. vokiško vertimo tradicijoje; šios formos perdavimo pobūdis skiriasi nuo lotyniškų aktų.
 4. A. Salys siūlo **-uva** priesagos analizę, tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
 5. Iki tol žodžio reikšmė ir tiksli kalbinė kilmė lieka nepatvirtinta.
-
-
-### Pirminių tekstų kontrolė (2026-12)
-
-Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**. Bezzenbergeris (1894, p. 95–96) nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut vyskupo atsakomojo akto antraštėje nurodo 1252-08-01, o Salys (1930, p. 150), cituodamas Bunge, – 1252-08-12. Išlikusio vokiško teksto pabaigoje dienos skaitmens nėra; skirtumas lieka neišspręstas.
-
-Papildomai patikrintas 1253-07-20 vyskupo atsakomasis aktas Bauer025. Jame XIV a. vokiško vertimo tradicijoje randama forma **Megowen**. Tai patvirtina, kad forma nėra vien Salio moderni interpretacija, tačiau ji nėra lotyniško XIII a. originalo tiesioginė rašyba.
 
 ## Šaltiniai
 
 - Herder-Institut, erg0141, 1291-01-06: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1049
-- Salys, Antanas. *Die žemaitischen Mundarten*, I dalis (1930); perspausdinta / reprodukuota: *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, p. 172 PDF: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
-- Herder-Institut, erg0203, 1252-07-29: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
-- Herder-Institut, Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
+- Salys, Antanas. *Die žemaitischen Mundarten* (1930), p. 150–151 ir poskyris „Megowe“, p. 158; reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- Bezzenberger, August. (1894), p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
+- Herder-Institut, erg0203, 1252-07-29: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1130
+- Herder-Institut, Bauer013a, 1252 m. rugpjūtis: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
 - Herder-Institut, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- Herder-Institut, erg0205, 1253-04-04: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 - Herder-Institut, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-
-
-### Tekstologinė korekcija: Bezzenbergeris ir Salys
-
-1252 m. liepos 29 d. originalo formos **Megowwe** ir Bunge spaudinio **Negowwe** neatitikimą užfiksavo **Augustas Bezzenbergeris (1894, p. 95–96)**, o ne Salys. Salys (1930, p. 158) savo ruožtu pateikia formas Megouwe, Megowe, Megowen ir siūlo -uva priesagos analizę. Šie du moksliniai pastebėjimai atskiriami: pirmasis yra dokumento skaitymo korekcija, antrasis – vietovardžio darybos hipotezė.
+- Herder-Institut, Bauer025, 1253-07-20: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
