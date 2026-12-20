@@ -89,7 +89,7 @@ Lentelė rodo dokumentuose užrašytų formų palyginimą, o ne įrodytą fonolo
 
 ## Ankstesni 1252 m. liudijimai
 
-Atskiras tyrimo failas [1252 m. Megowe paminėjimai](1252-megowe-attestations.md) nustato, kad ankstyviausias šiame projekte patikrintas liudijimas yra **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama **Megowe** (vėlyvesnio vokiško vertimo tradicija). 1252 m. balandžio 19 d. patikrintame akte šio vietovardžio nėra.
+Atskiras tyrimo failas [1252 m. Megowe paminėjimai](1252-megowe-attestations.md) nustato, kad ankstyviausias šiame projekte patikrintas liudijimas yra **Megowwe / Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte (Bezzenbergerio originalo skaitymas / Herder-Institut transkripcija). 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama **Megowe** (vėlyvesnio vokiško vertimo tradicija). 1252 m. balandžio 19 d. patikrintame akte šio vietovardžio nėra.
 
 
 ## 7. Papildomas 1253 m. liepos 20 d. vyskupo atsakomasis aktas (Bauer025)
