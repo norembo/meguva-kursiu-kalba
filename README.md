@@ -38,8 +38,15 @@ Tikslas – rinkti, aprašyti ir kritiškai vertinti duomenis apie senąją kur�
 
 Kuršių kalba laikoma išnykusia baltų kalba, tačiau jos vieta baltų kalbų klasifikacijoje ir atskirų formų interpretacija išlieka diskusijų objektas. Tiesioginių kalbos tekstų išlikę labai mažai; tyrimai remiasi vietovardžiais, asmenvardžiais, istorinių šaltinių duomenimis ir galimais kalbiniais pėdsakais kaimyninėse kalbose.
 
+## Pirmojo tyrimo etapo išvados
+
+- VLE nurodo Mėguvą kaip pietų kuršių istorinę žemę, kuriai priklausė Palanga, Šventoji ir Kretinga; pirmasis paminėjimas – 1252 m.
+- V. Kardelis (2017) pabrėžia, kad turimų kalbinių duomenų nepakanka aiškiai atskirti kuršių kalbą nuo kitų mažųjų baltų kalbų vien pagal tradiciškai nurodomus požymius.
+- L. Vaba (2014) pažymi, kad kuršių kalbos tekstų beveik neišliko; išimtimi laikoma Simono Grunau kronikoje pateikta malda, kurios kalbinė tapatybė pati yra neaiški.
+- Todėl pradinis žodynas lieka tuščias, o žinomi „kuršiški“ žodžiai pirmiausia registruojami kaip tikrintini tyrimo pėdsakai.
+
 ## Statusas
 
-Projektas pradėtas. Pirmasis etapas – šaltinių registras, terminų atskyrimas ir tyrimo metodikos nustatymas. Žodynas sąmoningai tuščias: pirmiausia surinksime patikimus duomenis.
+Projektas pradėtas. Pirmasis šaltinių patikros etapas atliktas; toliau plečiame bibliografiją, tiriame Mėguvos dokumentus ir registruojame leksinius bei vietovardžių kandidatus jų nepatvirtindami iš anksto.
 
 Pagrindinė dokumentacijos kalba – lietuvių.
