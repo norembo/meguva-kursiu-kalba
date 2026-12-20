@@ -46,14 +46,14 @@ Dokumento 50 eilutėje pakartojama, kad *Loke* ir *Dames* yra Donzare ir Megowe 
 
 Antanas Salys veikale *Die žemaitischen Mundarten*, I dalyje (1930), skyriuje „Das kurische Zemaiten“, poskyryje „Megowe“, aptaria Mėguvos teritorijos ribas, vietovardžius ir patį žemės vardą.
 
-Salys aptaria istorines formas **Megouwe, Megowe, Megowen** ir siūlo, kad pavadinime atpažįstama lietuvių kalbos kraštų vardams būdinga priesaga **-uva**. Tačiau jo paties ankstesnėje dokumentų citatoje (1930 m., p. 150) 1252 m. liepos 29 d. akto forma pateikta kaip **Negouwe**, o Herder-Institut dabartinė transkripcija pateikia **Megouwe**. Salys taip pat datuoja vyskupo atsakomąjį aktą rugpjūčio 12 d., o Herder-Institut – rugpjūčio 1 d. Šie skirtumai užregistruoti kaip neišspręsti tekstologiniai klausimai. Jis taip pat aptaria šaknies balsio kokybę ir atmeta sutapatinimą su Mėgaliais prie Klaipėdos, remdamasis Bezzenbergerio argumentu.
+Salys aptaria istorines formas **Megowwe / Megouwe, Megowe, Megowen**. Jis neįrodo paprastos **-uva** priesagos: Megowe galūnę lygina su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua. Jis perspėja, kad šių galūnių aiškinimas kaip „vandenys“ nėra įrodytas. Salys taip pat nurodo, kad 1252 m. liepos 29 d. originalo forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Jis atmeta sutapatinimą su Mėgaliais prie Klaipėdos, remdamasis garsų raidos ir vietovardžio istorijos argumentais.
 
 Jonas Kabelka (1982, p. 68) vėliau pateikia ir formą **Mėgava**, šalia Megowe, Megowen, Negouwe, tačiau šiame fragmente Mėguvos šaknies etimologijos nesiūlo. Salio nuorodos į Būgą susijusios su vietovardžių medžiaga ir lokalizavimu; kol kas neturime pagrindo Būgai priskirti konkrečią Mėguvos vardo šaknies etimologiją.
 
 Tai svarbi mokslinė analizė, bet ne galutinė šaknies etimologija:
 - Salio analizė yra istorinės kalbotyros interpretacija, o ne tiesioginis dokumento teiginys.
 - Reikia patikrinti, kokiais ankstesniais tyrimais ir šaltinių formomis Salys rėmėsi.
-- Priesagos -uva buvimas savaime neatsako, kokia buvo šaknies reikšmė ar kokia kalba vardas pirmiausia sudarytas.
+- Salio galūnės analogijos savaime nenustato nei šaknies reikšmės, nei pirminės vardo kalbos.
 - Negalima iš šio vieno vietovardžio rekonstruoti visos kuršių kalbos gramatikos.
 
 Skaitmeninis leidinys: Antanas Salys, *Raštai IV: Lietuvių kalbos tarmės* (Roma, 1992), kuriame perspausdintas / reprodukuotas ankstesnis darbas; PDF p. 172 (spausdinto teksto skyriaus puslapis 19 pagal vidinę numeraciją): https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
@@ -69,13 +69,13 @@ Jo aptariamas 1285 m. dokumentas Palangen priskiria Memelio apylinkių kastelat�
 1. Mėguvos vardas **Megowe** dokumentuose paliudytas ir 1291 m., ne tik XIII a. viduryje.
 2. Rašybos formų grandinėje tvirčiausi tiesiogiai patikrinti variantai šiuo metu yra **Megouwe** (1252) ir **Megowe** (1252, 1253, 1291).
 3. **Megowen** yra mokslinėje literatūroje minima forma, kurios pirminį dokumentinį liudijimą dar reikia surasti.
-4. A. Salio siūlymas sieti vardą su vietovardžių priesaga **-uva** yra svarbi hipotezė, kurią reikia sugretinti su ankstesniais Bezzenbergerio ir kitų autorių darbais.
+4. A. Salys nepateikia galutinės šaknies etimologijos; jo aptarta galūnių analogija nesuteikia pagrindo teigti, kad vardas turi priesagą **-uva**.
 5. Iki tol žodžio reikšmė ir tiksli kalbinė kilmė lieka nepatvirtinta.
 
 
 ### Pirminių tekstų kontrolė (2026-12)
 
-Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**, o Salys, cituodamas Bunge leidimą, 1930 m. p. 150 pateikia **Negouwe**. Herder-Institut vyskupo atsakomąjį aktą datuoja 1252-08-01, o Salys nurodo 1252-08-12. Kol nepalyginti Bunge leidimo puslapiai ir rankraštiniai duomenys, šių skirtumų nesprendžiame.
+Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**, o Salys (1930, p. 245–246) nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut vyskupo atsakomąjį aktą datuoja 1252-08-01, o Salys nurodo 1252-08-12. Kol nepalyginti Bunge leidimo puslapiai ir rankraštiniai duomenys, šių skirtumų nesprendžiame.
 
 Papildomai patikrintas 1253-07-20 vyskupo atsakomasis aktas Bauer025. Jame XIV a. vokiško vertimo tradicijoje randama forma **Megowen**. Tai patvirtina, kad forma nėra vien Salio moderni interpretacija, tačiau ji nėra lotyniško XIII a. originalo tiesioginė rašyba.
 
