@@ -25,6 +25,11 @@ Patikrinti vietovardžių ir vandenvardžių formas pagal istorinius šaltinius.
 Failas: toponyms/meguva.md  
 Sudėtingumas: 4
 
+### task-meguva-009 — Žodyno ir kuronizmų šaltinių auditas
+Peržiūrėti archyvuotą pradinį žodyną. Kiekvienam galimam kuronizmui rasti konkretų akademinį šaltinį, puslapį, pirminę formą ir įrodymą, kad tai kuronizmas. Atskirti žemaičių tarmėje paliudytą žodį nuo tiesioginio xcu paliudijimo. Be šaltinio įrašas į aktyvų žodyną negrąžinamas.
+Failas: dictionary/dictionary.csv
+Sudėtingumas: 5
+
 ### task-meguva-008 — Gramatinių paliudijimų paieška
 Ieškoti tikrų istorinių xcu gramatinių duomenų. Neužpildyti spragų kitų kalbų paradigmomis. Jei duomenų nerandama, dokumentuoti paieškos ribas ir palikti kategoriją nenustatytą.
 Failas: grammar/attestations.md  
