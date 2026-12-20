@@ -17,9 +17,9 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, 
 
 - Herder-Institut Bauer013a antraštė datuoja aktą **1252-08-01**; tekstas remiasi A. Bauerio nuorašu iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
 - Salys (1930, p. 150), cituodamas Bunge *UB* I, p. 298, nurodo **1252-08-12**.
-- Herder-Institut publikuoto vokiško teksto pabaigoje yra *in dem manede des oysten*, bet nėra aiškaus dienos skaitmens.
+- Herder-Institut publikuoto vokiško teksto pabaigoje yra *in dem manede des oysten*; EWA rodo, kad *oystenmaent / oysten maent* reiškia rugpjūčio mėnesį, tačiau dienos skaitmens tekste nėra.
 
-**Būsena:** neišspręsta diena. Kol nesutikrintas Bunge p. 298 ir datavimo formulės perdavimas, negalima rinktis vienos datos kaip galutinės.
+**Būsena:** mėnuo – rugpjūtis; tiksli diena neišspręsta. Kol nesutikrintas Bunge p. 298 ir datavimo formulės perdavimas, negalima rinktis vienos datos kaip galutinės.
 
 ## 3. 1253-04-04: du susiję dokumentai
 
