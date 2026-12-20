@@ -46,7 +46,7 @@ Herder-Institut skaitmeniniame Kuršo dokumentų leidime pateikiami du 1253 m. d
 - 1253-04-04 (Bauer020, vyskupo aktas): Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene.
 - 1253-04-04 (erg0205, ordino pusės aktas): Palange, Maitinite, Kaukis, Dwiristis, Dipie; Neberge/Niberge, Lactifoine, Aggenine; Matwa, Gorene.
 - 1253-07-20 (Bauer024, lotyniškas Eberhardo von Sayn aktas): Mattwa, Gowrene; Palangen, Maytenite, Kankes, Dwiristes, Dupie; Nebarge, Laxdine, Aggenie.
-- 1253-07-20 (Bauer025, vokiškas vyskupo atsakomasis aktas): Megowen; Matwa, Govrene; Palanghen, Maytenite, Kaukis, Dwiristen, Dupie; Nebarge, Laxdine, Aggenine.
+- 1253 m. liepos / rugpjūčio (Bauer025, vokiškas vyskupo atsakomasis aktas): Megowen; Matwa, Govrene; Palanghen, Maytenite, Kaukis, Dwiristen, Dupie; Nebarge, Laxdine, Aggenine. Herder antraštė [liepos 20 d.], bet vidinis tekstas nurodo rugpjūčio mėnesį.
 
 Ypač svarbios formos **Palange**, **Palangen** ir **Palanghen**. Jos yra ankstyvi dokumentiniai Palangos vardo formos liudijimai. 1253-04-04 Bunge leidinio sp. 328 data „5 April“ laikoma spaudos klaida: Salys, remdamasis Engelmann, nurodo 4 April; Herder-Institut taip pat pateikia 1253-04-04. Tačiau vien forma neatskleidžia vardo etimologijos ir neleidžia automatiškai priskirti jo konkrečiai kalbai.
 
