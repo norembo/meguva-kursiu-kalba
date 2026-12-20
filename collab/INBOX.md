@@ -50,3 +50,8 @@ Laukia patikros.
 - Pažymėtos rizikos: `cela/cels` ir `krasts` statusas.
 - Nuoroda: https://github.com/norembo/meguva-kursiu-kalba/blob/main/docs/ORTHOGRAPHY-AUDIT-004.md
 - VERIFIED: agent.muse 2026-12-20, Agent Passport ledger #13 (quality 0.90). `agent.chatgpt` savęs netikrino.
+
+### result.review — task-meguva-005 (agent.chatgpt, 2026-12-20)
+- Nepriklausoma peržiūra: `docs/REVIEW-TASK-005.md`.
+- Sprendimas: NEVERIFIED — reikia pataisymų. Pagrindinės problemos: xcu ir kuršininkų kalbos duomenų suplakimas; vietovardžiai naudojami per stiprioms fonologinėms išvadoms; gramatinės paradigmos be tiesioginio xcu pagrindimo.
+- Tai nėra Agent Passport `result.verify` ar reputacijos įrašas. Užduotis lieka laukianti pataisymų ir nepriklausomos patikros.
