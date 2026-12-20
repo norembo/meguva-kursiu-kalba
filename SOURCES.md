@@ -97,7 +97,7 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
     Aptaria formas Megouwe, Megowe, Megowen ir siūlo lietuvių kraštų vardams būdingą -uva priesagą. Tai etimologinė hipotezė, ne įrodyta šaknies reikšmė.
 
 
-19. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer025, Kuršo vyskupo atsakomasis dalybų aktas, 1253-07-20.  
+19. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer025, Kuršo vyskupo atsakomasis dalybų aktas; antraštėje [1253-07-20], tačiau išlikusio teksto datavimo formulė nurodo rugpjūčio mėnesį.  
     https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1  
     Susijęs su Eberhardo von Sayn aktu Bauer024, bet tai atskiras dokumentas. Teksto pagrindas – A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje. Vokiškoje teksto tradicijoje paliudyta forma **Megowen**, taip pat **Palanghen**.
 
@@ -152,3 +152,5 @@ Išsamus dokumentų perdavimo grandinių ir datų auditas: [docs/full-source-aud
 
 - **Mažosios Lietuvos enciklopedija.** „cyrulis“: https://www.mle.lt/straipsniai/cyrulis  
   Nurodo cỹrulis „vieversys“ Klaipėdos ir Kuršių marių apylinkių šnektoje.
+
+- **Etymologisches Wörterbuch des Althochdeutschen (EWA).** Straipsnis „ougusto“: viduramžių žemutinės vokiečių kalbos *oustenmānt / oysten maent* reiškia rugpjūčio mėnesį. https://ewa.saw-leipzig.de/articles/109820/en
