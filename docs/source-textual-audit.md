@@ -7,8 +7,8 @@ Projektas turi atskirti dokumento originalą, kritinio leidimo tekstą, vėlyvą
 ## 1. 1252 m. liepos 29 d. forma
 
 - Herder-Institut, erg0203, nurodo originalų pergamentą ir transkribuoja **Megouwe**: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
-- A. Salys, *Die žemaitischen Mundarten* (1930), p. 245–246, pastaboje apie Bunge *UB I*, Nr. 236, sp. 295, aiškiai rašo, kad Bunge spaudinyje yra klaida **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**.
-- Taigi M/N klausimas išspręstas pagal Salio nurodytą originalo patikrą: originalo pradžia **M-**, ne **N-**. Herder-Institut **Megouwe** ir Salio **Megowwe** skirtumas (uw / ww) dar tikrintinas pagal pergamento vaizdą.
+- A. Bezzenbergeris (1894, p. 95–96), pastaboje apie Bunge *UB I*, Nr. 236, sp. 295, aiškiai rašo, kad Bunge spaudinyje yra klaida **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**.
+- Taigi M/N klausimas išspręstas pagal Bezzenbergerio nurodytą originalo patikrą: originalo pradžia **M-**, ne **N-**. Herder-Institut **Megouwe** ir Salio **Megowwe** skirtumas (uw / ww) dar tikrintinas pagal pergamento vaizdą.
 
 ## 2. 1252 m. vyskupo atsakomojo akto data
 
