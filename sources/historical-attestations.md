@@ -8,7 +8,7 @@ Būsena: pradinis šaltiniais paremtas registras; nepriklausoma patikra dar neat
 
 Šiame registre ATTESTED žyma reiškia tik tai, kad forma paliudyta konkrečiame istoriniame dokumente. Ji **nereiškia**, kad tai bendrinis žodis, kad tiksliai žinomas jo tarimas ar kad kiekvienas įrašytas vietovardis tikrai priklauso xcu leksikai.
 
-1253 m. dokumentas yra lotyniškas žemių dalybų aktas. Jame pateikti vietovardžiai yra onomastiniai įrašai, o ne kuršių kalbos sakiniai ar žodyno tekstas.
+1253 m. dokumentai yra lotyniški politiniai / žemių aktai. Juose pateikti vietovardžiai yra onomastiniai įrašai, o ne kuršių kalbos sakiniai ar žodyno tekstas.
 
 ## 2. Pirminis dokumentas: 1253 m. balandžio 4 d. žemių dalybų aktas
 
@@ -46,7 +46,20 @@ Dokumentas taip pat tiesiogiai paliudija žemių pavadinimus:
 
 Tai politinių / geografinių teritorijų vardai lotyniškame dokumente. Jie registruojami kaip ATTESTED onomastika, ne kaip bendriniai xcu žodžiai.
 
-## 3. Antrinis istorinių formų ir lokalizacijos šaltinis
+## 3. Atskiras onomastinis liudijimas: Crase (1253 m. liepa)
+
+**Dokumentas:** Lietuvos karaliaus Mindaugo 1253 m. liepos mėn. žemių dovanojimo Livonijos ordinui aktas.  
+**Paliudyta forma:** *Crase*.  
+**Dokumento aprašas:** GStA PK archyvo įraše nurodyta, kad 1253 m. Mindaugo aktas išlikęs vėlesniame dokumentų transumpte; 1393 m. gegužės 18 d. įraše jis įtrauktas kaip pirmasis dokumentas.  
+**Archyvo įrašas:** https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/xx_ha_perg_urkk/xml/inhalt/GStA_xx_ha_perg_urkk_4_8.htm
+
+Archyvo apraše Mindaugo akto žemių sąraše pateikta forma *Crase*. Kražių kultūros centro ir kitų vietos institucijų istoriniuose aprašuose ši forma siejama su Kražių žeme.  
+**Papildoma nuoroda:** https://www.kraziai.lt/places-to-visit/
+
+**Statusas:** ATTESTED (onomastika).  
+**Ribos:** *Crase* yra dokumento rašytinė forma, o ne tiesiogiai paliudytas kuršių bendrinis žodis. Jos negalima automatiškai laikyti Mažiulio rekonstruotos formos *Kraźā́ įrodymu. Tai atskiras istorinis įrašas, kurio ryšį su rekonstrukcija reikia vertinti etimologiškai.
+
+## 4. Antrinis istorinių formų ir lokalizacijos šaltinis
 
 Antanas Salys, *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, skyrius apie pietų Kuršo žemes, ypač p. 157–160 (skaitmeninio PDF puslapių numeracija skiriasi).
 
@@ -63,9 +76,10 @@ Salys aptaria 1252–1253 m. dokumentuose minimą Megowe / Megouwe / Megowen ter
 
 Salys pažymi, kad Megowe teritorijos tikslų plotą sunku nustatyti, nes tik dalis dokumentuose užrašytų vardų patikimai identifikuojami. Todėl šiuolaikinės vietovės priskyrimas senajai teritorijai turi būti laikomas atskiru lokalizacijos argumentu, ne pačios dokumento formos dalimi.
 
-## 4. Akademinės rekonstrukcijos — ne paliudyti žodžiai
+## 5. Akademinės rekonstrukcijos — ne paliudyti žodžiai
 
-### 4.1. Mažiulis (2008), „Dėl kuršių kalbos palikimo“
+### 5.1. Mažiulis (2008), „Dėl kuršių kalbos palikimo“
+
 Vytautas Mažiulis, *Baltistica* 43(1), 2008, p. 91–99. DOI: https://doi.org/10.15388/Baltistica.43.1.1211
 
 Straipsnio santraukoje siūlomos šios rekonstrukcijos:
@@ -74,19 +88,22 @@ Straipsnio santraukoje siūlomos šios rekonstrukcijos:
 
 Šios formos registruojamos tik kaip **RECONSTRUCTED hipotezės**, ne ATTESTED žodžiai. Santraukoje pateiktas argumentas yra autoriaus etimologinė analizė; prieš įtraukiant į žodyną būtina perskaityti visą straipsnį ir patikrinti jame aptariamas XIV–XV a. istorines formas.
 
-## 5. Kol kas neįtraukiama į xcu žodyną
+**Svarbus atskyrimas:** Mažiulio aptariamos lietuvių tarmės formos *auka / aukas* ir *alka / alkas* nėra automatiškai kuršių kalbos paliudijimai. Jos šiame registre nelaikomos xcu žodžiais.
+
+## 6. Kol kas neįtraukiama į xcu žodyną
 
 - Kuršininkų geolekto žodžiai — atskiras vėlyvesnis duomenų sluoksnis.
 - Žemaičių tarmės žodžiai, kurių kuršiška kilmė tik hipotezė — atskiras substrato tyrimas, ne tiesioginis xcu paliudijimas.
 - Bet kokios formos, kurioms nėra tikslaus šaltinio, datos ir puslapio.
 - Grunau „Tėve mūsų“ atskiros formos — kol neatlikta kritinė teksto ir jo kalbinio sluoksnio analizė.
 
-## 6. Šaltiniai
+## 7. Šaltiniai
 
 1. Herder-Institut, *Kurländische Güterurkunden*, Bauer020, 1253-04-04. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
-2. Salys, A. (1992). *Raštai IV: Lietuvių kalbos tarmės*. Roma, p. 157–160. https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
-3. Mažiulis, V. (2008). „Dėl kuršių kalbos palikimo“. *Baltistica*, 43(1), 91–99. https://doi.org/10.15388/Baltistica.43.1.1211
-4. Dini, P. U. (2014). *Foundations of Baltic Languages*, sk. 5.2, p. 291–298. Šiame registre naudotas tik kaip antrinis tyrimų apibendrinimas; ne kaip pirminis dokumentas.
+2. GStA PK, XX. HA, Perg.-Urkk., L. S. 11, Nr. 11, archyvinis 1393-05-18 transumpto aprašas, kuriame įtrauktas Mindaugo 1253 m. liepos aktas. https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/xx_ha_perg_urkk/xml/inhalt/GStA_xx_ha_perg_urkk_4_8.htm
+3. Salys, A. (1992). *Raštai IV: Lietuvių kalbos tarmės*. Roma, p. 157–160. https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+4. Mažiulis, V. (2008). „Dėl kuršių kalbos palikimo“. *Baltistica*, 43(1), 91–99. https://doi.org/10.15388/Baltistica.43.1.1211
+5. Dini, P. U. (2014). *Foundations of Baltic Languages*, sk. 5.2, p. 291–298. Šiame registre naudotas tik kaip antrinis tyrimų apibendrinimas; ne kaip pirminis dokumentas.
 
 ---
-**Dabartinė išvada:** turime patikimą XIII a. Megowe vietovardžių sąrašą, tačiau tai nėra senosios kuršių bendrinės leksikos korpusas. Kol kas neaptikta pakankamai patikimų tiesioginių bendrinių xcu žodžių, kuriuos būtų galima be išlygų įrašyti į aktyvų žodyną.
+**Dabartinė išvada:** turime XIII a. Megowe vietovardžių sąrašą ir atskirą *Crase* formos liudijimą iš 1253 m. Mindaugo akto. Tai svarbūs onomastiniai duomenys, tačiau ne senosios kuršių bendrinės leksikos korpusas. Kol kas neaptikta pakankamai patikimų tiesioginių bendrinių xcu žodžių, kuriuos būtų galima be išlygų įrašyti į aktyvų žodyną.
