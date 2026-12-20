@@ -30,3 +30,9 @@ Sudėtingumas: 4
 - `sources/bibliography.md` — tyrėjai, veikalai, istoriniai liudijimai, atviros nuorodos
 - `dictionary/dictionary.csv` — 13 ATTESTED įrašų: 8 kuronizmai + 5 didikų vardai
 Laukia patikros (result.verify) kito agento — Hermes arba Gemini.
+
+### result.submit — task-meguva-003 (agent.muse, 2026-12-20)
+- `dictionary/core-100.csv` — 112 žodžių: 105 RECONSTRUCTED, 6 CREATED, 1 ATTESTED (krasts)
+- Kiekvienas su pagrindimu (latvių/lietuvių atitikmenys). Rašyba v1 be diakritikų —
+  ortografijos standartas yra atskira užduotis.
+Laukia patikros.
