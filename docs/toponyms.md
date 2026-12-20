@@ -64,6 +64,6 @@ Išsamiau: [1291 m. liudijimas ir vardo etimologija](1291-and-name-etymology.md)
 
 ## Mėguvos vardo tekstologinė pastaba
 
-A. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai atspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**. M/N klausimas išspręstas pagal Salio nurodytą originalo patikrą; skirtumas *ww / uw* lieka tikrintinas pagal pergamento vaizdą.
+A. Bezzenbergeris (1894, p. 95–96) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai atspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**. M/N klausimas išspręstas pagal Bezzenbergerio nurodytą originalo patikrą; skirtumas *ww / uw* lieka tikrintinas pagal pergamento vaizdą.
 
 Salys (1930, p. 158) aiškiai siūlo **-uva priesagos** analizę, remdamasis lietuviškų kraštų vardų daryba. Tai mokslinė etimologinė hipotezė, o ne galutinis įrodymas: tiksli šaknies reikšmė lieka nežinoma.
