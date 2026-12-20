@@ -69,13 +69,13 @@ Jo aptariamas 1285 m. dokumentas Palangen priskiria Memelio apylinkių kastelat�
 1. Mėguvos vardas **Megowe** dokumentuose paliudytas ir 1291 m., ne tik XIII a. viduryje.
 2. Rašybos formų grandinėje tvirčiausi tiesiogiai patikrinti variantai šiuo metu yra **Megouwe** (1252) ir **Megowe** (1252, 1253, 1291).
 3. **Megowen** yra mokslinėje literatūroje minima forma, kurios pirminį dokumentinį liudijimą dar reikia surasti.
-4. A. Salys nepateikia galutinės šaknies etimologijos; jo aptarta galūnių analogija nesuteikia pagrindo teigti, kad vardas turi priesagą **-uva**.
+4. A. Salys siūlo **-uva** priesagos analizę, tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
 5. Iki tol žodžio reikšmė ir tiksli kalbinė kilmė lieka nepatvirtinta.
 
 
 ### Pirminių tekstų kontrolė (2026-12)
 
-Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**, o Salys (1930, p. 245–246) nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut vyskupo atsakomąjį aktą datuoja 1252-08-01, o Salys nurodo 1252-08-12. Kol nepalyginti Bunge leidimo puslapiai ir rankraštiniai duomenys, šių skirtumų nesprendžiame.
+Herder-Institut 1252 m. liepos 29 d. akto transkripcija pateikia **Megouwe**. Bezzenbergeris (1894, p. 95–96) nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut vyskupo atsakomąjį aktą datuoja 1252-08-01, o Salys nurodo 1252-08-12. Kol nepalyginti Bunge leidimo puslapiai ir rankraštiniai duomenys, šių skirtumų nesprendžiame.
 
 Papildomai patikrintas 1253-07-20 vyskupo atsakomasis aktas Bauer025. Jame XIV a. vokiško vertimo tradicijoje randama forma **Megowen**. Tai patvirtina, kad forma nėra vien Salio moderni interpretacija, tačiau ji nėra lotyniško XIII a. originalo tiesioginė rašyba.
 
@@ -87,3 +87,8 @@ Papildomai patikrintas 1253-07-20 vyskupo atsakomasis aktas Bauer025. Jame XIV a
 - Herder-Institut, Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
 - Herder-Institut, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 - Herder-Institut, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+
+
+### Tekstologinė korekcija: Bezzenbergeris ir Salys
+
+1252 m. liepos 29 d. originalo formos **Megowwe** ir Bunge spaudinio **Negowwe** neatitikimą užfiksavo **Augustas Bezzenbergeris (1894, p. 95–96)**, o ne Salys. Salys (1930, p. 158) savo ruožtu pateikia formas Megouwe, Megowe, Megowen ir siūlo -uva priesagos analizę. Šie du moksliniai pastebėjimai atskiriami: pirmasis yra dokumento skaitymo korekcija, antrasis – vietovardžio darybos hipotezė.
