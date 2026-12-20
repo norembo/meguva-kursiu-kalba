@@ -44,15 +44,16 @@ Patikrintame lotyniškame tekste **Megowe / Megouwe neminima**. Dokumentas susij
 1. Ankstyviausias šiame projekte patikrintas Mėguvos vardo dokumentas yra 1252 m. liepos 29 d. Eberhardo von Sayn aktas.
 2. Bezzenbergeris nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; skirtumas *ww / uw* dar tikrintinas pagal pergamento vaizdą.
 3. Vyskupo atsakomajame akte Herder-Institut antraštė pateikia 1252-08-01, o Salys – 1252-08-12; pats išlikęs vokiškas tekstas perduotas per apie 1340 m. vertimą ir dienos skaitmens nepateikia. Jame randama **Megowe**.
-5. „Ankstyviausias patikrintas šiame projekte“ nereiškia, kad garantuotai nėra ankstesnio paminėjimo dar nepatikrintame archyve ar dokumentų leidime.
+4. „Ankstyviausias patikrintas šiame projekte“ nereiškia, kad garantuotai nėra ankstesnio paminėjimo dar nepatikrintame archyve ar dokumentų leidime.
 
 ## Šaltiniai
 
 - Herder-Institut, erg0203, 1252-07-29: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
 - Bezzenberger, August. (1894). „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 79–136, ypač p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
 - Salys, Antanas. *Die žemaitischen Mundarten* (1930), skyrius „Megowe“, p. 158: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
-- Herder-Institut, Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
-- Salys, Antanas. *Die žemaitischen Mundarten* (1930), p. 150 ir poskyris „Megowe“, p. 158; reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf.
+- Herder-Institut, Bauer013a, antraštė 1252-08-01, vokiško teksto formulė nurodo rugpjūčio mėnesį: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
+- Salys, Antanas. *Die žemaitischen Mundarten* (1930), p. 150–151 ir poskyris „Megowe“, p. 158; reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf.
+- EWA, „ougusto“ (mndd. *oystenmaent / oysten maent* = August): https://ewa.saw-leipzig.de/articles/109820/en.
 - Herder-Institut, Bauer013, 1252-04-19: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=18
 
 
