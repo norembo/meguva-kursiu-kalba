@@ -72,7 +72,7 @@ Herder-Institut komentaras pažymi, kad 1253 m. pietų Kurše buvo sėslių gyve
 - https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 - https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf (Salys, 1930, p. 150–151)
 
-## 4. 1253-07-20 dokumentų pora
+## 4. 1253 m. dalybų patvirtinimas: liepos 20 d. ir rugpjūčio mėnesio konfliktas
 
 ### 4.1. Bauer024 – Eberhardo von Sayn lotyniškas aktas
 
