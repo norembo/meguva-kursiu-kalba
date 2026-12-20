@@ -13,6 +13,8 @@
 - Augustas Bezzenbergeris (1894, p. 95–96, pastaba): patikrinęs Karaliaučiaus archyvo pergamentą, nurodo, kad originale yra **Megowwe**, ne *Negowwe*. Toje pačioje pastaboje taiso ir kitas Bunge spaudinio vietas (*Memela* → *Memala*, *Lammetin* → *Lamethin*).
 - Herder-Institut erg0203 skaitmeninė transkripcija: **Megouwe**.
 
+Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio formą **Negouwe**; p. 158 jis aptaria **Megouwe, Megowe, Megowen** ir nurodo Bezzenbergerio pataisą.
+
 **Išvada:** pradžios raidė M yra patikimai paremta Bezzenbergerio originalo patikra; *Megowwe* / *Megouwe* ortografinis skirtumas lieka nepatikrintas pagal viešai peržiūrėtą pergamento vaizdą. Nerašyti, kad Salys buvo originalo skaitymo korekcijos autorius.
 
 Šaltiniai:
