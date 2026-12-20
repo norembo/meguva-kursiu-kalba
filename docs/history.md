@@ -28,8 +28,20 @@ Kuršininkų kalbos duomenys gali būti lyginamasis šaltinis, bet jų negalima 
 
 ## 4. Palanga ir Mėguvos klausimas
 
-Projektas orientuojasi į Palangos ir istorinės Mėguvos regiono paveldą. Teritorinės ribos, gyvenviečių priskyrimas ir konkrečių vietovardžių etimologijos turi būti tikrinami pagal atskirus istorinius ir archeologinius šaltinius. Šiuo dokumentu netvirtinama, kad kiekvienas dabartinis Palangos apylinkių vietovardis yra kuršiškos kilmės.
+Visuotinė lietuvių enciklopedija Mėguvą apibrėžia kaip pietų kuršių istorinę žemę. Jai priskiriama Palanga, Šventoji ir Kretinga; pirmasis Mėguvos paminėjimas siejamas su 1252 m. Livonijos ordino magistro ir Kuršo vyskupo sutartimi. Enciklopedija taip pat nurodo, kad po XIII a. antrosios pusės karinių sukrėtimų kraštą vėliau valdė žemaičiai, o 1422 m. Mėguva buvo prijungta prie Žemaitijos seniūnijos.
 
-## 5. Pagrindinė išvada
+Šie faktai aprašo viduramžių politinę ir teritorinę istoriją. Jie savaime nenusako dabartinių Palangos gyventojų tapatybės ir neįrodo, kad visi vietovardžiai ar dabartinės tarmės ypatybės yra kuršiškos.
+
+## 5. Kiek turime kalbos?
+
+Lembit Vaba (2014) nurodo, kad kuršių kalbos tekstų neišliko, išskyrus Simono Grunau kronikoje pateiktą „Tėve mūsų“ tekstą, kurio kalbinė tapatybė neaiški: jis gali būti kuršių kalba su latviškais elementais arba senąja latvių kalba su kuršiškais elementais. Vaba taip pat pažymi, kad išlikę duomenys per menki kuršių morfologijai atkurti.
+
+Vytautas Kardelis (2017) dar griežčiau perspėja: patikimų kalbinių duomenų ir aiškių argumentų, leidžiančių atskirti kuršių kalbą nuo jotvingių, žiemgalių ir sėlių, nepakanka. Istorinės teritorijos ir vietovardžiai vieni patys nėra patikimas kalbos tapatybės kriterijus.
+
+## 6. Pagrindinė išvada
+
+Mėguvos istorinis ryšys su pietų kuršiais yra dokumentuojamas enciklopediniuose ir istoriniuose šaltiniuose. Tačiau senosios kuršių kalbos rekonstrukcija lieka ribota. Projekto tikslas – ne sukurti tariamai pilną kalbą, o tiksliai parodyti, ką žinome, ką siūlo mokslininkai ir ko dar negalime įrodyti.
+
+## 7. Pagrindinė išvada
 
 Galima tirti kuršiškąjį paveldą, bet negalima sukurti tariamai pilnos „senosios kuršių kalbos“ iš kelių neaiškios kilmės žodžių. Projekto vertė bus jo šaltinių kokybė, aiškus neapibrėžtumo žymėjimas ir galimybė patikrinti kiekvieną teiginį.
