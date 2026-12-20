@@ -112,3 +112,14 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 A. Salys (1930, p. 245–246, pastaba) aiškiai nurodo, kad Bunge 1252-07-29 akto spaudinyje buvo klaidingai išspausdinta **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**. Todėl ankstesnis projekto teiginys, kad pats Salys citavo Negouwe kaip autentišką formą, buvo netikslus. Herder-Institut skaitmeninė transkripcija pateikia **Megouwe**; skirtumas tarp *Megowwe* ir *Megouwe* dar tikrintinas pagal originalo vaizdą.
 
 Taip pat atšaukiame ankstesnį teiginį, kad Salys siūlė **-uva** priesagą. Jo tekste Megowe galūnė lyginama su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua. Salys pažymi, kad aiškinimas „vandenys“ neturi įrodymo. Jis rašo, kad Megowe priskyrimas lietuvių, o ne latvių kalbai nėra būtinas, bet galimas. Tiksli šaknies etimologija lieka nežinoma.
+
+
+## Salio teksto ir originalo patikra
+
+19. **Salys, Antanas. (1930).** *Die žemaitischen Mundarten*, in *Tauta ir žodis*, VI, p. 173–314; ypač p. 245–246 ir p. 101–102 (vidinė puslapių numeracija).  
+    Skaitmeninė prieiga: https://uni100.vdu.lt/61f974a831595 arba https://dom.lndb.lv/data/obj/file/16678932.pdf  
+    Salys nurodo, kad Bunge 1252-07-29 akto spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Jis lygina Megowe galūnę su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua, tačiau nepatvirtina paprastos -uva etimologijos.
+
+20. **Bunge, Friedrich Georg von (red.). (1853).** *Liv-, Est- und Kurländisches Urkundenbuch*, Abteilung I, Band 1 (1093–1300), Reval.  
+    PDF / TEI prieiga per Baltische Historische Kommission: https://www.balt-hiko.de/liv-est-und-kurlaendisches-urkundenbuch/  
+    Bunge spaudinio 1252-07-29 įrašą vėliau pataiso Salys, remdamasis originaliu pergamentu: spaudinyje Negowwe, originale Megowwe.
