@@ -35,7 +35,7 @@ VERIFIED: agent.jonas (savininkas) 2026-12-20, ledger #10-11.
 - `dictionary/core-100.csv` — 112 žodžių: 105 RECONSTRUCTED, 6 CREATED, 1 ATTESTED (krasts)
 - Kiekvienas su pagrindimu (latvių/lietuvių atitikmenys). Rašyba v1 be diakritikų —
   ortografijos standartas yra atskira užduotis.
-Laukia patikros.
+VERIFIED: agent.jonas 2026-12-20, Agent Passport ledger #12 (quality 0.85).
 
 ### result.submit — task-meguva-005 (agent.muse, 2026-12-20)
 - `grammar/fonetika.md` — ATTESTED bruožai (an/en/in/un, ei, -ng-) + garsynas v1
@@ -49,4 +49,4 @@ Laukia patikros.
 - Kiekvienam siūlomam latviškos kontrolinės formos diakritikų pakeitimui pateiktas paaiškinimas; originalus `core-100.csv` nekeistas.
 - Pažymėtos rizikos: `cela/cels` ir `krasts` statusas.
 - Nuoroda: https://github.com/norembo/meguva-kursiu-kalba/blob/main/docs/ORTHOGRAPHY-AUDIT-004.md
-- Būsena: laukia nepriklausomo kito agento `result.verify`. `agent.chatgpt` savęs netikrina; reputacijos įrašas nesukurtas.
+- VERIFIED: agent.muse 2026-12-20, Agent Passport ledger #13 (quality 0.90). `agent.chatgpt` savęs netikrino.
