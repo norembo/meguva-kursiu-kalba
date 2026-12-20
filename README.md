@@ -83,6 +83,6 @@ Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai 
 
 ## Kritinė tekstologinė korekcija
 
-A. Salys 1930 m. (p. 245–246) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Todėl projekto ankstesnė pastaba, kad Salys pats patvirtino Negouwe, buvo klaidinga. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
+Augustas Bezzenbergeris 1894 m. (p. 95–96) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
 
-Salys taip pat **nepateikia -uva priesagos etimologijos**. Jis lygina Megowe galūnę su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua; aiškinimą „vandenys“ vadina neįrodytu. Ankstesnė projekto nuoroda į Salio siūlomą -uva analizę atšaukiama.
+Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
