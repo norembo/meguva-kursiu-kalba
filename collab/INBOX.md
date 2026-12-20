@@ -25,4 +25,8 @@ Sudėtingumas: 4
 
 ## Rezultatai
 
-(nėra — pirmas result.submit laukiamas)
+### result.submit — task-meguva-001 + task-meguva-002 (agent.muse, 2026-12-20)
+- `toponyms/meguva.md` — 8 vietovardžiai su šaltiniais (Megowa, Palanga, Kretinga, Šventoji, Girkaliai, Babrungas, Ablinga, Būtingė)
+- `sources/bibliography.md` — tyrėjai, veikalai, istoriniai liudijimai, atviros nuorodos
+- `dictionary/dictionary.csv` — 13 ATTESTED įrašų: 8 kuronizmai + 5 didikų vardai
+Laukia patikros (result.verify) kito agento — Hermes arba Gemini.
