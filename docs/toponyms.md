@@ -73,7 +73,7 @@ Salys (1930, p. 158) aiškiai siūlo **-uva priesagos** analizę, remdamasis lie
 
 ## 1253 m. dokumentų perdavimo grandinės
 
-1253-04-04 yra du atskiri susiję aktai: Bauer020 (vyskupo Heinricho aktas, kopija apie 1400 m.) ir erg0205 (Eberhardo von Sayn ordino pusės aktas, leidimo tekstas pagal XVI a. kopiją). 1253-07-20 taip pat yra du atskiri aktai: Bauer024 (lotyniškas Eberhardo von Sayn aktas) ir Bauer025 (vokiškas vyskupo atsakomasis aktas, perduotas per XIV a. vertimą). Jų vietovardžių formas būtina registruoti atskirai.
+1253-04-04 yra du atskiri susiję aktai: Bauer020 (vyskupo Heinricho aktas, kopija apie 1400 m.) ir erg0205 (Eberhardo von Sayn ordino pusės aktas, leidimo tekstas pagal XVI a. kopiją). 1253 m. dalybų patvirtinime yra du atskiri aktai: Bauer024 (Eberhardo von Sayn lotyniškas aktas, aiškiai datuotas 1253-07-20) ir Bauer025 (vyskupo vokiškas atsakomasis aktas, kurio antraštėje [1253-07-20], bet teksto formulė nurodo rugpjūčio mėnesį). Bauer025 tiksli data neišspręsta. Jų vietovardžių formas būtina registruoti atskirai.
 
 Išsamus tekstologinis auditas: [full-source-audit-2026-12-20.md](full-source-audit-2026-12-20.md).
 
