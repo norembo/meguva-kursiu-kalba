@@ -3,6 +3,7 @@
 Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal patį leidinį ir puslapius.
 
 ## Senosios kuršių kalbos ir vakarų baltų tyrimai
+- Mažiulis, V. (2008). „Dėl kuršių kalbos palikimo“. *Baltistica*, 43(1), 91–99. DOI: https://doi.org/10.15388/Baltistica.43.1.1211. Aptariamos galimos kuršiškos vietovardžių etimologijos ir rekonstruotos formos; žr. atskirą [rekonstrukcijų registrą](lexical-hypotheses.md). Rekonstrukcijų nelaikyti tiesioginiais paliudytais žodžiais.
 - Endzelīns, J. (1912). Über die Nationalität und Sprache der Kuren. Finnisch-Ungarische Forschungen XII. Istorinė diskusija apie kuršių kilmę ir kalbą; būtina remtis originaliu tekstu, ne antriniais aprašais.
 - Dini, P. U. (2014). Foundations of Baltic Languages. Vilnius University. Baltų kalbų klasifikacijos kontekstas.
 - Žulkus, V. (2004). Kuršiai Baltijos jūros erdvėje. Versus Aureus. Archeologinis ir istorinis kontekstas.
