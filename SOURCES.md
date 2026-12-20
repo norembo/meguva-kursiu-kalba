@@ -134,9 +134,8 @@ Augustas Bezzenbergeris (1894, p. 95–96) aiškiai nurodo, kad Bunge 1252-07-29
 
 Išsamus dokumentų perdavimo grandinių ir datų auditas: [docs/full-source-audit-2026-12-20.md](docs/full-source-audit-2026-12-20.md).
 
+- **Etymologisches Wörterbuch des Althochdeutschen (EWA).** Straipsnis „ougusto“: viduramžių žemutinės vokiečių kalbos *oustenmānt / oysten maent* reiškia rugpjūčio mėnesį. https://ewa.saw-leipzig.de/articles/109820/en.
 
-- **Kiseliūnaitė, Dalia. (2022).** *Kuršių nerijos kuršininkų kalba. I dalis: Fonetika ir fonologija.* Vilnius: Lietuvių kalbos institutas. DOI: https://doi.org/10.35321/e-pub.41.kursininku-kalba-I-dalis.  
-  Aprašo vėlesnį Kuršių nerijos baltų geolektą, kurio ištakos siejamos su iš Kuršo atvykusių kolonistų dialektais; šis šaltinis naudojamas kuršininkų kalbos atskyrimui nuo XIII a. senosios kuršių kalbos.
 
 
 ## Leksinių substrato kandidatų šaltiniai
@@ -153,4 +152,3 @@ Išsamus dokumentų perdavimo grandinių ir datų auditas: [docs/full-source-aud
 - **Mažosios Lietuvos enciklopedija.** „cyrulis“: https://www.mle.lt/straipsniai/cyrulis  
   Nurodo cỹrulis „vieversys“ Klaipėdos ir Kuršių marių apylinkių šnektoje.
 
-- **Etymologisches Wörterbuch des Althochdeutschen (EWA).** Straipsnis „ougusto“: viduramžių žemutinės vokiečių kalbos *oustenmānt / oysten maent* reiškia rugpjūčio mėnesį. https://ewa.saw-leipzig.de/articles/109820/en
