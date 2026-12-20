@@ -86,3 +86,10 @@ Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai 
 Augustas Bezzenbergeris 1894 m. (p. 95–96) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
 
 Salys iš tiesų siūlo **-uva priesagos analizę** (1930, p. 158), tačiau tai etimologinė hipotezė; tiksli šaknies reikšmė lieka neįrodyta.
+
+
+## Pilnas šaltinių auditas (2026-12-20)
+
+Pridėtas [dokumentų ir teiginių auditas](docs/full-source-audit-2026-12-20.md). Jame atskirti 1252-07-29 originalas, 1252 m. vyskupo atsakomojo akto datos neatitikimas, du 1253-04-04 dokumentai ir du 1253-07-20 dokumentai. Patikslinta, kad 1253 m. balandžio 5 d. Bunge leidinio data yra spaudos klaida pagal Salio nurodytą Engelmann pastabą; dokumentų data – balandžio 4 d.
+
+Pagrindiniai atviri klausimai: 1252 m. atsakomojo akto tiksli diena, 1252 m. originalo *Megowwe / Megouwe* raidžių kolacija ir atskirų 1253 m. vietovardžių lokalizacija.
