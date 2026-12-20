@@ -72,3 +72,10 @@ Atlikta ankstesnių įrašų kontrolė. 1252-07-29 akto Herder-Institut transkri
 Atskirtas ir 1253-07-20 vyskupo atsakomasis aktas Bauer025 nuo Eberhardo von Sayn akto Bauer024. Bauer025 vokiškoje XIV a. vertimo tradicijoje paliudyta forma **Megowen**. Daugiau: `docs/1252-megowe-attestations.md` ir `docs/1252-1253-documentary-record.md`.
 
 Pagrindinė dokumentacijos kalba – lietuvių.
+
+
+## Svarbi Salio teksto korekcija
+
+A. Salys 1930 m. (p. 245–246) nurodo, kad Bunge 1252-07-29 dokumento spaudinyje klaidingai buvo **Negowwe**, o originaliame pergamente – **Megowwe**. Todėl projekto ankstesnė pastaba, kad Salys pats patvirtino Negouwe, buvo klaidinga. Herder-Institut transkribuoja **Megouwe**; ww / uw skirtumą dar reikia patikrinti pagal originalo vaizdą.
+
+Salys taip pat **nepateikia -uva priesagos etimologijos**. Jis lygina Megowe galūnę su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua; aiškinimą „vandenys“ vadina neįrodytu. Ankstesnė projekto nuoroda į Salio siūlomą -uva analizę atšaukiama.
