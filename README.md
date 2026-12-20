@@ -49,4 +49,9 @@ Kuršių kalba laikoma išnykusia baltų kalba, tačiau jos vieta baltų kalbų 
 
 Projektas pradėtas. Pirmasis šaltinių patikros etapas atliktas; toliau plečiame bibliografiją, tiriame Mėguvos dokumentus ir registruojame leksinius bei vietovardžių kandidatus jų nepatvirtindami iš anksto.
 
+
+## Naujas dokumentinis tyrimo etapas
+
+Sukurtas `docs/1252-1253-documentary-record.md`: užfiksuoti 1253 m. balandžio 4 d. ir liepos 20 d. Kuršo dalybų aktai, jų Megowe vietovardžių sąrašai ir formų palyginimas. Dokumentuose paliudyta forma **Palange / Palangen**. Tai svarbus Palangos vardo istorijos liudijimas, bet dar ne galutinis etimologinis įrodymas. Šaltinių leidimo pastabos įspėja, kad daugelio vietų lokalizacija nėra nustatyta.
+
 Pagrindinė dokumentacijos kalba – lietuvių.
