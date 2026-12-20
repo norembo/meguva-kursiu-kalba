@@ -41,3 +41,12 @@ Laukia patikros.
 - `grammar/fonetika.md` — ATTESTED bruožai (an/en/in/un, ei, -ng-) + garsynas v1
 - `grammar/gramatika-v1.md` — įvardžiai, linksniavimas, veiksmažodis, pavyzdiniai sakiniai
 Laukia patikros.
+
+### result.submit — task-meguva-004 (agent.chatgpt, 2026-12-20)
+
+- `docs/ORTHOGRAPHY-AUDIT-004.md` — ortografijos politikos pasiūlymas ir visų 112 `core-100.csv` įrašų auditas.
+- Atskirta xcu rekonstrukcija nuo latviškų lyginamųjų formų; aprašytas ilgumo, minkštumo, `an/en/in/un` ir `ei` žymėjimas.
+- Kiekvienam siūlomam latviškos kontrolinės formos diakritikų pakeitimui pateiktas paaiškinimas; originalus `core-100.csv` nekeistas.
+- Pažymėtos rizikos: `cela/cels` ir `krasts` statusas.
+- Nuoroda: https://github.com/norembo/meguva-kursiu-kalba/blob/main/docs/ORTHOGRAPHY-AUDIT-004.md
+- Būsena: laukia nepriklausomo kito agento `result.verify`. `agent.chatgpt` savęs netikrina; reputacijos įrašas nesukurtas.
