@@ -51,3 +51,12 @@ Ypač svarbios formos **Palange** ir **Palangen**. Jos yra ankstyvi dokumentinia
 **Lokalizacijos apribojimas:** Herder-Institut leidimo komentare nurodoma, kad daugelio 1253 m. dokumentuose minimų vietų tapatybės nėra patikimai nustatytos; dalies dabartinėje Lietuvoje esančių vietų lokalizacija šio leidimo rėmuose negalima. Todėl sąrašo vardų nesiejame su šiuolaikiniais kaimais be atskiro įrodymo.
 
 Išsamus tekstų ir formų palyginimas: [1252–1253 m. Mėguvos dokumentiniai duomenys](1252-1253-documentary-record.md).
+
+
+## 1291 m. teritorinis liudijimas
+
+1291-01-06 Memelyje sudarytame dalybų akte (Herder-Institut erg0141) Mėguvos vardas vėl užrašytas **Megowe**. Dokumento tekste Donzare ir Megowe žemėms priskiriami Gaurenen, Velimen, Ampilten, Pretzele, Matura, Waste, Loke ir Dames. Šių vietų lokalizacija tikrinama atskirai; sąrašas nėra automatiškai perkeltas į dabartinį žemėlapį.
+
+A. Salys nurodo, kad dokumentuose vartojamos formos Megouwe, Megowe, Megowen, ir siūlo priesagos **-uva** analizę. Tai etimologinė hipotezė, ne galutinis įrodymas.
+
+Išsamiau: [1291 m. liudijimas ir vardo etimologija](1291-and-name-etymology.md).
