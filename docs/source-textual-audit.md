@@ -32,7 +32,7 @@ Salys (1930, p. 150) pagrindinėje citatoje perima Bunge spaudinio **Negouwe**, 
 ## 4. 1253-07-20: Bauer024 ir Bauer025
 
 - **Bauer024** – Eberhardo von Sayn lotyniškas aktas; notaro 1253 m. patvirtinta kopija, išlikusi apie 1400 m. nuoraše. Jame Megowe, Mattwa/Gowrene, Palangen/Maytenite/Kankes/Dwiristes/Dupie, Nebarge/Laxdine/Aggenie. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- **Bauer025** – vyskupo Heinricho atsakomasis aktas; A. Bauerio nuorašas iš XIV a. vokiško vertimo, taip pat nurodytas XV a. pergamentinis nuorašas. Jame **Megowen**, Matwa/Govrene, Palanghen/Maytenite/Kaukis/Dwiristen/Dupie, Nebarge/Laxdine/Aggenine. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- **Bauer025** – vyskupo Heinricho atsakomasis aktas; pagrindinis tekstas pagal A. Bauerio nuorašą iš XIV a. vokiško vertimo (B). Variacijų aparate pateikiamas ir pergamentinis liudijimas C (OF 72b), pažeistas vandens; prieinamoje pastaboje jo data nenurodyta. Jame **Megowen**, Matwa/Govrene, Palanghen/Maytenite/Kaukis/Dwiristen/Dupie, Nebarge/Laxdine/Aggenine. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
 
 Tai du atskiri susiję aktai. **Megowen** paliudyta vokiškoje vertimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje.
 
