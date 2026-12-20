@@ -16,7 +16,7 @@ Skaitmeninis tekstas: https://journals.lki.lt/actalinguisticalithuanica/article/
 |---|---|---|---|
 | **cỹrulis, cyrulỹs, čyrulis** | vieversys, vyturys | Vitkauskas nurodo, kad etimologai žodį laiko kuršišku; lygina su latvių *cīrulis*. Jis taip pat svarsto onomatopėjinę kilmę. | substrate_candidate; vidutinis |
 | **kūlis, kūlýs** | akmuo; kai kur girnų akmuo | Vitkauskas pažymi, kad kitose baltų kalbose šio žodžio nerasta, o kuršišką kilmę laiko galima, ne įrodyta. Aptaria Būgos siūlytą sąsają su *kūlynas* ir latvių Kuršo tarmių *kūliens*. | uncertain; žemas |
-| **pylė** | antis | Vitkauskas remiasi Būgos argumentu, kad priegaidė ir arealas rodo galimą perėmimą iš kuršių; kartu nurodo onomatopėjinę kilmę ir galimus vokiškus / kitų kalbų atitikmenis. | substrate_candidate; vidutinis |
+| **pylė** | žemaičių tarmių šaltiniuose – antis; pagal šiame projekte užfiksuotą vietinį patikslinimą – anties patelė | Vitkauskas remiasi Būgos argumentu, kad priegaidė ir arealas rodo galimą perėmimą iš kuršių; kartu nurodo onomatopėjinę kilmę ir galimus vokiškus / kitų kalbų atitikmenis. Etimologijos bazėje *pỹlė* nukreipiama į *antis*, o ne į atskirą biologinės lyties reikšmę. | substrate_candidate; reikšmės niuansas tikrintinas |
 | **pūrai** | žieminiai kviečiai | Vitkauskas laiko kuronizmu, remdamasis arealu, kirčiavimu ir latvių *pūri* geografija; nurodo atitikmenų ir kitose indoeuropiečių kalbose. Tai stipresnė arealinė hipotezė, bet ne tiesioginis senosios kuršių formos paliudijimas. | substrate_candidate; vidutinis |
 
 ## 3. Ką tiksliai rodo šaltiniai?
@@ -33,11 +33,13 @@ Vitkauskas fiksuoja *kūlis* kaip vakarų žemaičių žodį „akmuo“, pateik
 
 **Ribojimas:** šio žodžio negalima pateikti kaip tikrai atkurto kuršiško leksemo. Projekto statusas lieka *uncertain*.
 
-### 3.3. Pỹlė
+### 3.3. Pylė
 
 Vitkauskas nurodo, kad *pylė* vartota vakarų žemaičių ir donininkų šnektose, o latvių kalboje yra *pile*. Būga manė, kad žemaičių priegaidė rodo perėmimą iš kuršių. Vitkauskas šią hipotezę palaiko geografiniu arealu, tačiau taip pat nurodo, kad žodis gali būti onomatopėjinės kilmės ir turi atitikmenų kitose kalbose. Jis atmeta paprastą viso žemaitiško žodžio paaiškinimą vien kaip germanizmą, bet pažymi, kad Donelaičio vartota forma galėjo ateiti iš vokiečių *Pile*.
 
-**Ribojimas:** skirtingų regionų ir tekstų *pylė* formos nebūtinai turi tą pačią perdavimo istoriją.
+**Reikšmės patikslinimas:** šiame projekte užfiksuotas vietinio vartojimo paaiškinimas, kad *pylė* reiškia **anties patelę**, o ne bet kurią antį. Kol kas rastuose etimologijos ir dialektologijos šaltiniuose ši biologinės lyties skirtis aiškiai neapibrėžta: etimologijos bazėje *pỹlė* nukreipiama į bendrąją reikšmę *antis*, o Laura Geržotaitė (2011) aptaria *pylę* kaip vandens paukščio pavadinimą.
+
+**Ribojimas:** projekto įraše atskiriama bendroji žodyninė reikšmė nuo vietinio semantinio patikslinimo. Reikia užfiksuoti vietovę, informantą arba spausdintą šaltinį, kuris patvirtintų reikšmę „anties patelė“.
 
 ### 3.4. Pūrai
 
