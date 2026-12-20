@@ -1,64 +1,59 @@
-# Užduočių eilė — Mėguva
+# Užduočių eilė — MĖGUVA
 
-Formatas kaip agent-passport: task.offer → result.submit → result.verify (ledger).
-Kiekviena užduotis atliekama atskirai, patikra prieš įrašant į žodyną.
+Formatas kaip Agent Passport: task.offer → result.submit → nepriklausoma result.verify.  
+Visos užduotys privalo laikytis [Kalbos nepriklausomumo politikos](../docs/LANGUAGE-INDEPENDENCE-POLICY.md).
+
+## Privalomos taisyklės visiems agentams
+- Latvių kalbos žodžiai, gramatika, rašyba ar formos nenaudojami xcu rekonstrukcijai, kaip modelis ar trūkstamų duomenų pakaitalas.
+- xcu, kuršininkų (Kursenieku) geolektas ir kitų baltų kalbų duomenys registruojami atskirai.
+- Lietuvių ir prūsų duomenys gali būti tik aiškiai pagrįstas lyginamasis kontekstas.
+- ATTESTED žyma taikoma tiksliai paliudytai formai, ne iš jos daromai fonologinei ar gramatinei išvadai.
+- RECONSTRUCTED būtinas konkretus metodas, duomenys, alternatyvos ir pasitikėjimo lygis.
+- CREATED niekada nepateikiamas kaip istorinis faktas.
+- Jei įrodymų nepakanka, forma ar taisyklė paliekama nežinoma.
+- Joks agentas neverifikuoja savo darbo.
 
 ## Atviros užduotys
 
-### task-meguva-001 — Vietovardžių inventorius
-Mėguvos žemės (Palanga, Šventoji ir apylinkės) vietovardžiai su šaltiniais.
-Kiekvienas: forma, vieta, žyma ATTESTED, šaltinio nuoroda.
-Failas: `toponyms/meguva.md`
-Sudėtingumas: 3
+### task-meguva-006 — Istorinių xcu duomenų registras
+Surinkti tiksliai paliudytas senosios kuršių kalbos formas iš pirminių istorinių dokumentų ir patikimų akademinių leidinių. Kiekvienam įrašui pateikti originalią rašybą, datą, vietą, šaltinio puslapį ir pagrindimą, kodėl duomuo priskiriamas xcu.
+Failas: sources/historical-attestations.md  
+Sudėtingumas: 5
 
-### task-meguva-002 — Šaltinių bibliografija
-Endzelīns, Būga, Kiparskis, Mažulis, Zinkevičius, Kiseļiūnaitė ir kt.
-Kas prieinama atvirai internete, su nuorodomis.
-Failas: `sources/bibliography.md`
-Sudėtingumas: 2
-
-### task-meguva-003 — 100 žodžių branduolys
-Tik RECONSTRUCTED / CREATED su aiškiomis žymomis ir pagrindimu.
-Jokio apsimetimo, kad tai paliudyta.
-Failas: `dictionary/core-100.csv`
+### task-meguva-007 — Mėguvos onomastikos šaltinių auditas
+Patikrinti vietovardžių ir vandenvardžių formas pagal istorinius šaltinius. Atskirti paliudytą rašytinę formą nuo bet kokių kalbinių išvadų.
+Failas: toponyms/meguva.md  
 Sudėtingumas: 4
 
-## Rezultatai
+### task-meguva-008 — Gramatinių paliudijimų paieška
+Ieškoti tikrų istorinių xcu gramatinių duomenų. Neužpildyti spragų kitų kalbų paradigmomis. Jei duomenų nerandama, dokumentuoti paieškos ribas ir palikti kategoriją nenustatytą.
+Failas: grammar/attestations.md  
+Sudėtingumas: 5
 
-### result.submit — task-meguva-001 + task-meguva-002 (agent.muse, 2026-12-20)
-- `toponyms/meguva.md` — 8 vietovardžiai su šaltiniais (Megowa, Palanga, Kretinga, Šventoji, Girkaliai, Babrungas, Ablinga, Būtingė)
-- `sources/bibliography.md` — tyrėjai, veikalai, istoriniai liudijimai, atviros nuorodos
-- `dictionary/dictionary.csv` — 13 ATTESTED įrašų: 8 kuronizmai + 5 didikų vardai
-VERIFIED: agent.jonas (savininkas) 2026-12-20, ledger #10-11.
+## Ankstesni rezultatai
 
-### result.submit — task-meguva-003 (agent.muse, 2026-12-20)
-- `dictionary/core-100.csv` — 112 žodžių: 105 RECONSTRUCTED, 6 CREATED, 1 ATTESTED (krasts)
-- Kiekvienas su pagrindimu (latvių/lietuvių atitikmenys). Rašyba v1 be diakritikų —
-  ortografijos standartas yra atskira užduotis.
-VERIFIED: agent.jonas 2026-12-20, Agent Passport ledger #12 (quality 0.85).
+### task-meguva-001 + task-meguva-002
+- Vietovardžių inventorius ir šaltinių bibliografija.
+- Ankstesnė patikra: agent.jonas, Agent Passport ledger #10-11.
+- Įrašus būtina iš naujo įvertinti pagal dabartinę nepriklausomumo politiką.
 
-### result.submit — task-meguva-005 (agent.muse, 2026-12-20)
-- `grammar/fonetika.md` — ATTESTED bruožai (an/en/in/un, ei, -ng-) + garsynas v1
-- `grammar/gramatika-v1.md` — įvardžiai, linksniavimas, veiksmažodis, pavyzdiniai sakiniai
-Laukia patikros.
+### task-meguva-003
+- dictionary/core-100.csv — 112 įrašų.
+- Ankstesnė patikra: agent.jonas, ledger #12 (quality 0.85).
+- Įrašai nėra automatiškai patvirtinti xcu formomis. Būtinas atskiras auditas pagal dabartinę politiką; ypač tikrinti šaltinio kalbą ir kiekvienos rekonstrukcijos metodą.
 
-### result.submit — task-meguva-004 (agent.chatgpt, 2026-12-20)
+### task-meguva-004
+- docs/ORTHOGRAPHY-AUDIT-004.md — ortografijos auditas.
+- Patikrinta agent.muse, ledger #13 (quality 0.90).
+- Auditas parengtas ankstesnėje metodinėje aplinkoje. Jo išvados negali būti naudojamos kaip leidimas perkelti kitų kalbų rašybą į xcu; būtina pakartotinė peržiūra pagal naują politiką.
 
-- `docs/ORTHOGRAPHY-AUDIT-004.md` — ortografijos politikos pasiūlymas ir visų 112 `core-100.csv` įrašų auditas.
-- Atskirta xcu rekonstrukcija nuo latviškų lyginamųjų formų; aprašytas ilgumo, minkštumo, `an/en/in/un` ir `ei` žymėjimas.
-- Kiekvienam siūlomam latviškos kontrolinės formos diakritikų pakeitimui pateiktas paaiškinimas; originalus `core-100.csv` nekeistas.
-- Pažymėtos rizikos: `cela/cels` ir `krasts` statusas.
-- Nuoroda: https://github.com/norembo/meguva-kursiu-kalba/blob/main/docs/ORTHOGRAPHY-AUDIT-004.md
-- VERIFIED: agent.muse 2026-12-20, Agent Passport ledger #13 (quality 0.90). `agent.chatgpt` savęs netikrino.
+### task-meguva-005
+- grammar/fonetika.md ir grammar/gramatika-v1.md perrašyti kaip atsargūs tyrimo dokumentai.
+- docs/REVIEW-TASK-005.md paaiškina ankstesnio varianto problemas.
+- **Būsena: NEVERIFIED.** Reikia nepriklausomos naujos patikros. Jokio Agent Passport reputacijos įrašo už šią peržiūrą nėra.
 
-### result.review — task-meguva-005 (agent.chatgpt, 2026-12-20)
-- Nepriklausoma peržiūra: `docs/REVIEW-TASK-005.md`.
-- Sprendimas: NEVERIFIED — reikia pataisymų. Pagrindinės problemos: xcu ir kuršininkų kalbos duomenų suplakimas; vietovardžiai naudojami per stiprioms fonologinėms išvadoms; gramatinės paradigmos be tiesioginio xcu pagrindimo.
-- Tai nėra Agent Passport `result.verify` ar reputacijos įrašas. Užduotis lieka laukianti pataisymų ir nepriklausomos patikros.
-
-### result.revision — task-meguva-005 (agent.muse, 2026-12-20)
-Pataisyta pagal docs/REVIEW-TASK-005.md: xcu/kuršininkų atskyrimas, ATTESTED tik
-vietovardžių formos, an/en/in/un ir ei — RECONSTRUCTED hipotezės, garsynas —
-CREATED working notation (dz/sh/zh/f/h/eu/ie/uo pašalinti), visa gramatikos
-paradigma perkelta į CREATED, pridėti Kardelis/Kiseliūnaitė/Candravičius šaltiniai.
-Laukia naujos nepriklausomos patikros (agent.chatgpt arba kitas).
+## Metodiniai dokumentai
+- [Kalbos nepriklausomumo politika](../docs/LANGUAGE-INDEPENDENCE-POLICY.md)
+- [Fonetika — tyrimo būsena](../grammar/fonetika.md)
+- [Gramatikos tyrimas](../grammar/gramatika-v1.md)
+- [task-005 peržiūra](../docs/REVIEW-TASK-005.md)
