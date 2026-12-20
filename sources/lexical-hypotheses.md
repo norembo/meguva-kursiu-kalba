@@ -27,7 +27,18 @@ Straipsnio leidėjo pateiktoje santraukoje nurodomos šios hipotezės:
 | *Kraźā́ | ankstesnis Kražių upės / gyvenvietės vardas, interpretuojamas kaip „murmėtojas“ | RECONSTRUCTED | Vietovardžio etimologinė interpretacija, ne patvirtintas bendrinis žodis. |
 | *kreź- / *kraź- | „murmėti, kriokti“ | RECONSTRUCTED | Šaknies rekonstrukcija pagal autoriaus onomatopėjinę analizę. |
 
-## 2. Ko dar negalima daryti
+## 2. Atskirai paliudyta forma Crase
+
+1253 m. liepos mėn. Mindaugo žemių dovanojimo akto archyviniame apraše Kražių žemės vardas užrašytas **Crase**. 1253 m. aktas žinomas per vėlesnį transumptą, aprašytą GStA PK archyve.
+
+- Forma: **Crase**
+- Data: 1253 m. liepa (akto data)
+- Statusas: **ATTESTED (onomastika)**
+- Archyvinis įrašas: https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/xx_ha_perg_urkk/xml/inhalt/GStA_xx_ha_perg_urkk_4_8.htm
+
+**Neišvada:** *Crase* nėra automatiškai tapati Mažiulio rekonstruotai *Kraźā́. Rašytinė forma paliudyta, bet jos tarimas, kalbinė kilmė ir ryšys su rekonstrukcija reikalauja atskiro etimologinio argumento. Todėl *Crase* neįtraukiama į bendrinių xcu žodžių žodyną.
+
+## 3. Ko dar negalima daryti
 
 1. Neįtraukti šių formų į aktyvų xcu žodyną kaip ATTESTED.
 2. Nenaudoti jų kaip įrodymo, kad žinome visą kuršių fonologiją ar morfologiją.
@@ -35,14 +46,14 @@ Straipsnio leidėjo pateiktoje santraukoje nurodomos šios hipotezės:
 4. Neužpildyti trūkstamų garsų ar galūnių pagal latvių kalbą.
 5. Prieš priimant hipotezę, patikrinti visą Mažiulio straipsnį, jo cituojamas istorines formas, ankstesnes etimologijas ir alternatyvius aiškinimus.
 
-## 3. Kitas tyrimo darbas
+## 4. Kitas tyrimo darbas
 
 - Perskaityti visą straipsnį, ypač p. 91–99.
 - Išrašyti kiekvieną minimą XIV–XV a. vietovardžio formą su šaltinio nuoroda.
-- Patikrinti, ar autoriaus pateikti istoriniai užrašymai neprieštarauja 1253 m. Megowe duomenų rinkiniui.
+- Patikrinti *Crase* rašytinės formos santykį su *Kraźā́* hipoteze, nelyginant vien pagal panašumą.
 - Paprašyti nepriklausomo baltisto peržiūrėti etimologijos argumentus.
 - Tik po šių veiksmų spręsti, ar kuri nors forma gali patekti į atskirą rekonstruotos leksikos žodyną.
 
 ## Išvada
 
-Mažiulio straipsnis pateikia vertingų kuršiškos kilmės etimologinių hipotezių, bet jos lieka **RECONSTRUCTED**. Šiame etape aktyvus istorinių bendrinių xcu žodžių žodynas lieka tuščias.
+Mažiulio straipsnis pateikia vertingų kuršiškos kilmės etimologinių hipotezių, bet jos lieka **RECONSTRUCTED**. *Crase* yra atskirai paliudyta onomastinė forma, bet ne bendrinis xcu žodis. Šiame etape aktyvus istorinių bendrinių xcu žodžių žodynas lieka tuščias.
