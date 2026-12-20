@@ -50,12 +50,11 @@ Todėl projekte atskiriame tris teiginių lygius: (1) Mėguvos priklausymą isto
 
 Mėguvos istorinis ryšys su pietų kuršiais yra dokumentuojamas enciklopediniuose ir istoriniuose šaltiniuose. Tačiau senosios kuršių kalbos rekonstrukcija lieka ribota. Projekto tikslas – ne sukurti tariamai pilną kalbą, o tiksliai parodyti, ką žinome, ką siūlo mokslininkai ir ko dar negalime įrodyti.
 
-## 8. Pagrindinė išvada
+## 8. Metodinė išvada
 
 Galima tirti kuršiškąjį paveldą, bet negalima sukurti tariamai pilnos „senosios kuršių kalbos“ iš kelių neaiškios kilmės žodžių. Projekto vertė bus jo šaltinių kokybė, aiškus neapibrėžtumo žymėjimas ir galimybė patikrinti kiekvieną teiginį.
 
-
-## 8. Kuršininkų kalbos chronologinis atskyrimas
+## 9. Kuršininkų kalbos chronologinis atskyrimas
 
 D. Kiseliūnaitės 2022 m. monografijos aprašas Kuršininkų kalbą apibrėžia kaip Kuršių nerijos baltų geolektą, kurio ištakos siejamos su iš Kuršo atvykusiais kolonistais maždaug XV–XVIII a. Šį geolektą tyrinėjame atskirai nuo XIII a. senosios kuršių kalbos. Kuršininkų medžiaga gali padėti tirti vėlesnius kalbų kontaktus ir reliktus, bet jos formos negali būti automatiškai įrašomos į senosios kuršių kalbos žodyną.
 
