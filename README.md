@@ -62,12 +62,12 @@ Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas 
 
 ## 1291 m. liudijimas ir vardo etimologija
 
-1291 m. sausio 6 d. Memelyje sudarytame dalybų akte Mėguva vėl minima forma **Megowe**. Dokumentas leidžia sekti vardo vartojimą po 1252–1253 m., nors jo tekstas išlikęs per XVI a. pradžios kopialinės knygos tradiciją. A. Salys (1930) aptaria variantus Megouwe, Megowe, Megowen ir siūlo vietovardžių priesagos **-uva** analizę; tai laikome moksline hipoteze. Išsamiau: `docs/1291-and-name-etymology.md`.
+1291 m. sausio 6 d. Memelyje sudarytame dalybų akte Mėguva vėl minima forma **Megowe**. Dokumentas leidžia sekti vardo vartojimą po 1252–1253 m., nors jo tekstas išlikęs per XVI a. pradžios kopialinės knygos tradiciją. A. Salys (1930) aptaria Megowwe / Megouwe, Megowe ir Megowen formas, tačiau nepateikia paprastos **-uva** priesagos etimologijos. Išsamiau: `docs/1291-and-name-etymology.md`.
 
 
 ## Šaltinių tekstologinė patikra
 
-Atlikta ankstesnių įrašų kontrolė. 1252-07-29 akto Herder-Institut transkripcija skaito **Megouwe**, o Salys, cituodamas Bunge leidimą, pateikia **Negouwe**. 1252 m. vyskupo atsakomojo akto data skiriasi: Herder-Institut nurodo rugpjūčio 1 d., Salys – rugpjūčio 12 d. Abu neatitikimai pažymėti kaip neišspręsti, kol nepatikrinti Bunge leidimo puslapiai ir rankraščiai.
+Atlikta ankstesnių įrašų kontrolė. Salys (1930, p. 245–246) nurodo, kad 1252-07-29 originaliame pergamente buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; *ww / uw* skirtumas dar tikrintinas pagal pergamento vaizdą. 1252 m. vyskupo atsakomojo akto data skiriasi: Herder-Institut nurodo rugpjūčio 1 d., Salys – rugpjūčio 12 d.
 
 Atskirtas ir 1253-07-20 vyskupo atsakomasis aktas Bauer025 nuo Eberhardo von Sayn akto Bauer024. Bauer025 vokiškoje XIV a. vertimo tradicijoje paliudyta forma **Megowen**. Daugiau: `docs/1252-megowe-attestations.md` ir `docs/1252-1253-documentary-record.md`.
 
