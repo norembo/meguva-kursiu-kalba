@@ -51,7 +51,7 @@ Salys nagrinėja 1253 m. dokumentuose vartojamą terminą *terrae incultae* („
 - 1258 m. bažnytinės jurisdikcijos dokumentu, kuriame įtraukiami Pilsaten ir Megowe pilies apylinkių žmonės;
 - 1291 m. dalybų dokumento detaliu žemių ir valdų paskirstymu.
 
-Herder-Institut leidimo pastabose taip pat perspėjama, kad „incultae“ ir „inhabitatae“ terminų skirtumas turi būti vertinamas kontekste. Todėl projekto tekstuose *terrae incultae* neverčiama kaip „tuščia, be žmonių žemė“.
+Herder-Institut Bauer020 komentare aiškiai skiriamos *terrae inhabitate* ir *terrae inculte*: pietų Kurše buvo sėslių gyventojų, tačiau didelė teritorijos dalis XIII a. buvo menkai įsisavinta. Komentare pažymima, kad dauguma dalybų sąraše minimų vietų niekada nebuvo įtrauktos į Kuršo vyskupo ar Ordino valdžią, o dabartinėje Lietuvoje esančių vietų lokalizacijos šio leidimo ribose patikimai nustatyti negalima. Todėl projekto tekstuose *terrae incultae* neverčiama kaip „tuščia, be žmonių žemė“.
 
 ## 5. Šaltiniai
 
