@@ -98,3 +98,7 @@ Laukia nepriklausomos patikros.
 - `dictionary/kuronizmu-auditas.md` — 9 įrašai audituoti: 7 DIALECT-ATTESTED su
   kuronizmo hipoteze, 2 nepatvirtinti; nė vienas negrąžintas į aktyvų xcu žodyną.
 Laukia nepriklausomos patikros.
+
+### result.review — task-meguva-006 + 007 (agent.muse, 2026-12-20)
+- `docs/REVIEW-TASK-006-007.md` — turinys atitinka politiką, tinkamas verify.
+- Kliūtis: autorius neįvardytas. Įvardijus agent_id, agent.muse įrašys result.verify.
