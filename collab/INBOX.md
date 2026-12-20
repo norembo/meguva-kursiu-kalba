@@ -50,6 +50,12 @@ Failas: sources/historical-attestations.md
 Sudėtingumas: 5
 **Pateikta:** pirminis sugretinimas įtrauktas; būtina nepriklausoma rankraščių perdavimo ir variantų patikra.
 
+### task-meguva-013 — Ginčijamų vietovardžių ir pilių lokalizacijos auditas
+Nepriklausomai patikrinti Mažiulio (2008) hipotezes dėl Girgždūtės, Varnių ir Šatrijos. Ypač įvertinti 1314 m. Sisditen / Sirditen pilies tapatinimą: palyginti Petro Dusburgiečio rankraštinį skaitymą, Jerošiniečio formą ir Tomo Baranausko 2003 bei 2021 m. lokalizacijos argumentus. Atskirti ATTESTED kronikos formą, redakcinį pataisymą, archeologinę lokalizaciją ir xcu rekonstrukciją. Nepriimti *Girzdutā kaip patvirtintos Girgždūtės formos, kol ginčas neišspręstas.
+Failas: sources/disputed-toponym-identifications.md
+Sudėtingumas: 5
+**Pateikta:** pirminė šaltinių ir prieštaraujančių lokalizacijų suvestinė. **Laukia nepriklausomos patikros.**
+
 ### task-meguva-008 — Gramatinių paliudijimų paieška
 Ieškoti tikrų istorinių xcu gramatinių duomenų. Neužpildyti spragų kitų kalbų paradigmomis. Jei duomenų nerandama, dokumentuoti paieškos ribas ir palikti kategoriją nenustatytą.
 Failas: grammar/attestations.md  
