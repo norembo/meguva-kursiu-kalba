@@ -25,5 +25,13 @@ Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal pat�
 - 1560 m. pranešimas apie Šventosios bažnyčios inventoriuje minėtas kuršių kalbos knygas — dokumento originalas ir interpretacija turi būti patikrinti.
 - Grunau „Tėve mūsų“ tekstas — ginčytinas; nenaudoti kaip patikimo xcu teksto be atskiros kritinės analizės.
 
+
+## Kuršiško substrato tyrimai šiaurės žemaičių tarmėje
+- Pakalniškienė, D.; Lubienė, J. (2018). „Šiaurės žemaičių kūno dalių pavadinimai. Kuršiškasis pėdsakas?“ In: *Vakarykščio pasaulio atgarsiai*, p. 40–49. https://www.lituanistika.lt/content/80188. Substrato hipotezių tyrimas; atskiros tarmės leksemos nėra automatiniai xcu paliudijimai.
+- Lubienė, J.; Pakalniškienė, D. (2025). *Šiaurės žemaičių patarmės somatonimai*. D. 1: *Galūnių pavadinimai: paplitimas, semantika, konceptualieji požymiai*. Klaipėda: Klaipėdos universiteto leidykla. https://biblioteka.lt/klaipedos-knyga/nominantes/siaures-zemaiciu-patarmes-somatonimai/. Tarmės duomenų ir geografijos šaltinis, ne savaiminis kuršiškos kilmės įrodymas.
+
+## Kuršių nerijos onomastika ir kuršininkų sluoksnis — atskirti nuo xcu
+- Kiseliūnaitė, D. (2005). *Kuršių nerijos vietų vardai*. Vietovardžių, istorinių formų ir kontaktų tyrimas. Skaitmeninė kopija: https://prussia.online/Data/Book/ku/kuriu-nerijos-vietu-vardai/Kiseli%C5%ABnait%C4%97%20D.%20Kur%C5%A1iu%CC%88%20Nerijos%20vietu%CC%88%20vardai%20%282005%29%2C%20OCR.pdf. Kuršininkų / vėlesnio sluoksnio duomenys nelaikomi tiesioginiu senosios xcu kalbos paliudijimu.
+
 ## Bibliografijos naudojimo taisyklė
 Bibliografinis įrašas nėra automatinis įrodymas. Kiekvienam žodyno ar gramatikos teiginiui būtina nurodyti konkretų puslapį, originalią formą ir paaiškinti, kodėl duomuo priskiriamas xcu. Kuršininkų šaltiniai negali būti perkelti į xcu be aiškaus ir patikrinamo substrato argumento.
