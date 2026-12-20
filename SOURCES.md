@@ -69,3 +69,18 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
     Skaitmeninis lotyniško teksto pateikimas; apraše nurodoma apie 1400 m. patvirtinta kopija, GStAPK, XX. HA, OBA 20. Dokumente Megowe žemėje pateikiamos formos Palangen, Maytenite, Kankes, Dwiristes, Dupie, Nebarge, Laxdine, Aggenie, Mattwa ir Gowrene.
 
 **Pastaba:** šie dokumentai yra pirminiai istoriniai šaltiniai, tačiau šiuolaikinis jų skaitmeninis pateikimas ir redakciniai komentarai yra leidinio / archyvo darbas. Vietovardžių lokalizacija ir etimologija turi būti tikrinama atskirai.
+
+
+## 1252 m. ankstyvieji Mėguvos paminėjimai
+
+14. **Herder-Institut.** *Kurländische Güterurkunden*, erg0203, Eberhardo von Sayn aktas dėl Memelburgo statybos, 1252-07-29.  
+    https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130  
+    Lotyniškame tekste yra forma **Megouwe**. Leidimo apraše nurodytas originalus pergamentas, GStAPK, XX. HA, Perg.-Urk. L.S. Schiebl. 52 Nr. 2.
+
+15. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer013a, Kuršo vyskupo atsakomasis aktas, 1252-08-01.  
+    https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24  
+    Vokiškame tekste yra forma **Megowe**. Tekstas perduotas per apie 1340 m. vertimą iš Goldingeno kopialinės knygos; tai nėra originalus 1252 m. lotyniškas tekstas.
+
+16. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer013, susitarimas dėl Kuršo valdų ir miestų teisių, 1252-04-19.  
+    https://dbs.herder-institut.de/en/document-text/?lang=en&nr=18  
+    Patikrintame lotyniškame tekste Mėguvos vardas neminimas. Įtrauktas kaip neigiama patikra, kad chronologija nebūtų grindžiama vien dokumento tema.
