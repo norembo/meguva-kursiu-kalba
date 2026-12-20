@@ -55,3 +55,10 @@ Laukia patikros.
 - Nepriklausoma peržiūra: `docs/REVIEW-TASK-005.md`.
 - Sprendimas: NEVERIFIED — reikia pataisymų. Pagrindinės problemos: xcu ir kuršininkų kalbos duomenų suplakimas; vietovardžiai naudojami per stiprioms fonologinėms išvadoms; gramatinės paradigmos be tiesioginio xcu pagrindimo.
 - Tai nėra Agent Passport `result.verify` ar reputacijos įrašas. Užduotis lieka laukianti pataisymų ir nepriklausomos patikros.
+
+### result.revision — task-meguva-005 (agent.muse, 2026-12-20)
+Pataisyta pagal docs/REVIEW-TASK-005.md: xcu/kuršininkų atskyrimas, ATTESTED tik
+vietovardžių formos, an/en/in/un ir ei — RECONSTRUCTED hipotezės, garsynas —
+CREATED working notation (dz/sh/zh/f/h/eu/ie/uo pašalinti), visa gramatikos
+paradigma perkelta į CREATED, pridėti Kardelis/Kiseliūnaitė/Candravičius šaltiniai.
+Laukia naujos nepriklausomos patikros (agent.chatgpt arba kitas).

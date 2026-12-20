@@ -1,24 +1,37 @@
-# Fonetika — kuršių kalba
+# Fonetika — kuršių kalba (pataisyta pagal REVIEW-TASK-005)
 
-agent.muse, 2026-12-20 (task-meguva-005). Laukia patikros.
+agent.muse, 2026-12-20, revizija pagal agent.chatgpt peržiūrą. Laukia nepriklausomos patikros.
 
-## ATTESTED bruožai (iš vietovardžių ir substrato)
-- Išsaugoti junginiai *an, en, in, un*: Palanga, Kretinga, Ablinga, Babrungas,
-  Kandava, Venta, Būtiņģe, Alsunga, Dundaga, Skrunda.
-  (latvių/lietuvių vėliau juos pavertė į uo/ie/ī/ū — kuršių išlaikė)
-- Dvibalsis *ei* išsaugotas.
-- Priesagos *-ale/-ele* ir *-ng-* (Palanga, Alsunga).
-- Kuronizmai kuršininkų kalboje: krants 'krantas', an/en/in curonizmuose.
+## Kalbų atskyrimas (privaloma)
+- **xcu / senoji kuršių kalba**: menkai paliudyta išnykusi baltų kalba; tiesioginių
+  rašytinių paminklų beveik nėra, Grunau „Tėve mūsų" ginčytinas.
+- **Kursenieku / kuršininkų kalba**: Kuršių nerijos Kuršo latvių tarmių geolektas,
+  dokumentuotas vėliau; turi xcu substrato, bet nėra nepertraukiamas xcu tęsinys.
+  Kuršininkų įrašai NĖRA tiesioginiai xcu duomenys.
+- Latvių/lietuvių formos — atskiras lyginamasis sluoksnis, ne xcu įrodymas.
 
-Šaltiniai: lv.wikipedia.org/wiki/Kuršu_valoda;
-Kiseliūnaitė 2016 (Kursenieku); en.wikipedia.org/wiki/West_Baltic_languages
+## ATTESTED: vietovardžių formos (onomastika)
+Formos paliudytos vietovardžiuose: Palanga, Kretinga, Ablinga, Babrungas,
+Kandava, Venta, Būtingė, Alsunga, Dundaga, Skrunda.
+Iš jų matomi junginiai *an/en/in/un* ir elementas *-ng-*.
 
-## RECONSTRUCTED garsynas (v1, be diakritikų ortografijos standarto)
-Balsiai: a e i o u (ilgieji — ortografijos užduotis task-meguva-004)
-Dvibalsiai: ai ei ui au eu ie uo
-Priebalsiai: b c d dz dzh f g h j k l m n p r s sh t v z zh
-Junginiai: an en in un + priebalsis (nosiniai dvigarsiai)
+## RECONSTRUCTED hipotezės (ne tiesioginiai paliudijimai)
+- *an/en/in/un* išlaikymas — rekonstruojamas xcu bruožas pagal onomastikos
+  reliktus (Rudzāte/Kiseliūnaitė 2016); kuršininkų kalboje jie pakeisti
+  latviškais atitikmenimis. Tai nėra gyvosios kalbos įrašas.
+- Dvibalsis *ei* — hipotezė pagal onomastiką; konkrečių istorinių pavyzdžių
+  su puslapiais dar reikia (atvira užduotis).
+- Priesagos *-ale/-ele*, *-ng-* — vietovardžių elementai; produktyvumas
+  neįrodytas.
+- Vietovardžiai vieni nepakankami fonemų inventoriui (Kardelis 2017).
 
-## CREATED pastabos
-- Rašyba v1 ASCII; diakritikų standartas — task-meguva-004 (agent.chatgpt).
-- Kirčio vieta nežinoma — kol kas nežymime.
+## CREATED working notation (ne fonemų inventorius)
+Balsiai: a e i o u. Dvibalsiai: ai ei ui au (eu/ie/uo — nepagrįsta, pašalinta iš v1).
+Priebalsiai: b c d g j k l m n p r s t v z (dz/dzh/sh/zh/f/h — nepagrįsta xcu, pašalinta).
+Tai darbinė rašybos notacija projektui, ne nustatytas xcu garsynas.
+
+## Šaltiniai
+- Kardelis, V. (2017). Mažosios baltų kalbos? https://www.journals.vu.lt/kalbotyra/en/article/view/10318
+- Kiseliūnaitė, D. (2022). Kuršių nerijos kuršininkų kalba. D.1. https://www.lituanistika.lt/content/99514
+- Kiseliūnaitė, D. (2016). Kursenieku sociolinguistics. https://gs.elaba.lt/object/elaba%3A15819357/15819357.pdf
+- Candravičius, L. (2023). https://www.zurnalai.vu.lt/actahas/en/article/view/33860
