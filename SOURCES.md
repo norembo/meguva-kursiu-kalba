@@ -95,3 +95,8 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, PDF p. 172.  
     https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf  
     Aptaria formas Megouwe, Megowe, Megowen ir siūlo vietovardžių darybai būdingą -uva priesagą. Tai etimologinė hipotezė, ne galutinai įrodyta kilmė.
+
+
+19. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer025, Kuršo vyskupo atsakomasis dalybų aktas, 1253-07-20.  
+    https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1  
+    Susijęs su Eberhardo von Sayn aktu Bauer024, bet tai atskiras dokumentas. Teksto pagrindas – A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje. Vokiškoje teksto tradicijoje paliudyta forma **Megowen**, taip pat **Palanghen**.
