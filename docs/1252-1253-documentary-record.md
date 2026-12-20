@@ -81,7 +81,7 @@ Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. regist
 
 - Herder-Institut: Bauer025.
 - Data: 1253 m. liepos 20 d.
-- Perdavimo grandinė: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; taip pat nurodomas XV a. pergamentinis nuorašas.
+- Perdavimo grandinė: pagrindinis tekstas – A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje (B). Herder-Institut variantų aparate taip pat pateikia liudijimą C iš pergamento OF 72b; jis pažeistas vandens, o prieinamoje pastaboje jo data aiškiai nenurodyta.
 - Teritorijos pavadinimas įžangoje: **Megowen**.
 - Vyskupo dalyje: **Matwa, Govrene**.
 - Ordino dalyje: **Palanghen, Maytenite, Kaukis, Dwiristen, Dupie**; kitoje dalyje – **Nebarge, Laxdine, Aggenine**.
