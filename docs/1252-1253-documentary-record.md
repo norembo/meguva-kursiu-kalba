@@ -2,106 +2,146 @@
 
 ## Tyrimo tikslas
 
-Užfiksuoti ankstyvuosius Mėguvos (Megowe) paminėjimus ir 1253 m. dokumentuose pateiktas šios žemės vietovardžių formas. Šis failas registruoja dokumentų tekstą, o ne iš anksto priskiria visus vardus kuršių kalbai.
+Užfiksuoti Mėguvos žemės vardo ir prie jos priskirtų vietovardžių formas. Šiame faile atskiriami dokumentai, jų tekstinės perdavimo grandinės ir vėlesnių tyrėjų interpretacijos. Vietovardžio buvimas sąraše savaime neįrodo jo kuršiškos etimologijos.
 
-## 1. 1253 m. balandžio 4 d. dalybų aktas
+## 1. 1252 m. liepos 29 d. – Eberhardo von Sayn aktas
 
-- Vieta ir data: Goldingen (dab. Kuldīga), 1253-04-04.
-- Išdavėjas: Kuršo vyskupas Heinrichas.
-- Dokumento aprašas: Herder-Institut, *Kurländische Güterurkunden*, įrašas Bauer020.
-- Perdavimo / išlikimo pastaba: aprašoma kopija apie 1400 m.; archyvinė nuoroda GStAPK, XX. HA, OBA 19.
-- Tekstas: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- Herder-Institut: erg0203.
+- Data: 1252-07-29; datavimo formulė *quarto kalendas Augusti*.
+- Turinys: susitarimas dėl Memelburgo pilies statybos ir Ordino pajamų iš Kuršo žemių.
+- Perdavimo grandinė: išlikęs originalus pergamentas; GStAPK, XX. HA, Perg.-Urk. L.S. Schiebl. 52 Nr. 2.
+- Herder-Institut transkripcija: **Megouwe**.
+- Bezzenbergeris (1894, p. 95–96) nurodo, kad Bunge spaudinyje klaidingai buvo **Negowwe**, o originale – **Megowwe**.
 
-Dokumentas kalba apie dar nepadalytas Kuršo žemes, lotyniškai įvardytas *terras incultas*, tarp jų – *Megowe*. Mėguvos vardas čia pateikiamas kaip vienas iš teritorinių vienetų. Dokumente išvardyti trijų dalių vietovių vardai.
+Išvada: pradžios raidė **M-** paremta Bezzenbergerio originalo patikra; *Megowwe / Megouwe* raidžių skirtumas dar turi būti sutikrintas pagal pergamento vaizdą.
 
-### 1253 m. balandžio tekste prie Megowe pateiktos formos
+Šaltinis: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1130
 
-- Pirmoji dalis: **Palange, Maytinite, Kaukis, Dwyristis, Dupie**.
-- Antroji dalis: **Nebarge, Lachsdine, Aggenyne**.
-- Trečioji dalis: **Matwa, Gourene**.
+## 2. 1252 m. vyskupo atsakomasis aktas
 
-Svarbu: dokumento dalys reiškia teritorijų / valdų paskirstymo dalis, ne kalbinius dialektus ar gyvenviečių rangą.
+- Herder-Institut: Bauer013a.
+- Dokumento tipas: Kuršo vyskupo Heinricho atsakomasis aktas dėl tos pačios Memelburgo statybos sutarties.
+- Perdavimo grandinė: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; tai nėra išlikęs 1252 m. lotyniškas originalas.
+- Herder-Institut antraštė: **1252-08-01**.
+- Salys (1930, p. 150), cituodamas Bunge UB I, p. 298, nurodo **1252-08-12**.
+- Išlikusiame vokiškame tekste teritorija įvardyta **Megowe**; pabaigos datavimo formulė pateikta kaip *in dem manede des oysten*, be aiškaus dienos skaitmens.
 
-## 2. 1253 m. liepos 20 d. dalybų aktas
+Tiksli diena paliekama neišspręsta. Žr. docs/full-source-audit-2026-12-20.md.
 
-- Vieta ir data: Goldingen, 1253-07-20.
-- Išdavėjas: Eberhard von Sayn, Vokiečių ordino pareigūnas Livonijoje.
-- Dokumento aprašas: Herder-Institut, *Kurländische Güterurkunden*, įrašas Bauer024.
-- Išlikimo pastaba: tekstas perduotas per maždaug 1400 m. patvirtintą kopiją; archyvinė nuoroda GStAPK, XX. HA, OBA 20.
-- Tekstas: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+Šaltinis: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=24
 
-Dokumente nurodoma, kad Kuršo vyskupui teko viena dalis, o Ordinui ir broliams – dvi dalys. Mėguvos vardas rašomas **Megowe**.
+## 3. 1253 m. balandžio 4 d. – dalybų dokumentų pora
 
-### 1253 m. liepos tekste prie Megowe pateiktos formos
+1253 m. balandžio 4 d. išliko du susiję, bet atskiri dalybų aktai. Abu naudoja teritorijos formą **Megowe**, tačiau jų tekstai perduoti skirtingomis kopijų grandinėmis.
 
-- Vyskupo dalis: **Mattwa, Gowrene**.
-- Ordino dalis: **Palangen, Maytenite, Kankes, Dwiristes, Dupie**.
-- Kitoje Ordino dalyje: **Nebarge, Laxdine, Aggenie**.
+### 3.1. Bauer020 – Kuršo vyskupo Heinricho aktas
 
-Dokumentas taip pat mini upes *Mynia* ir *Memellia* bei jų santaką aprašydamas kitų teritorijų ribas. Tai gali padėti geografiniam kontekstui, bet savaime nenustato kiekvieno Megowe vietovardžio tikslios vietos.
+- Herder-Institut: Bauer020.
+- Data ir vieta: Goldingen, 1253-04-04.
+- Datavimo formulė: *II nonas Aprilis*.
+- Perdavimo grandinė: kopija apie 1400 m.; GStAPK, XX. HA, OBA 19.
+- Megowe vietovardžių sąrašai:
+  - I dalis: **Palange, Maytinite, Kaukis, Dwyristis, Dupie**;
+  - II dalis: **Nebarge, Lachsdine, Aggenyne**;
+  - III dalis: **Matwa, Gourene**.
 
-## 3. Formų palyginimas
+Šaltinis: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
 
-| 1253-04-04 | 1253-07-20 | Pastaba |
-|---|---|---|
-| Palange | Palangen | Aiškus rašybos / linksniavimo variantas dokumentuose; siejimas su dabartine Palanga tikrintinas pagal atskirą vietovardžio tyrimą. |
-| Maytinite | Maytenite | Artima forma, bet be papildomų šaltinių nelaikoma galutinai nustatyta tapatybe. |
-| Kaukis | Kankes | Skirtingos formos; negalima automatiškai sutapatinti. |
-| Dwyristis | Dwiristes | Artimos formos; galimas rašybos / linksniavimo skirtumas, bet reikia rankraštinės tradicijos analizės. |
-| Dupie | Dupie | Sutampanti forma abiejuose tekstuose. |
-| Nebarge | Nebarge | Sutampanti forma. |
-| Lachsdine | Laxdine | Artimos rašybos formos. |
-| Aggenyne | Aggenie | Artimos rašybos formos. |
-| Matwa | Mattwa | Artimos rašybos formos. |
-| Gourene | Gowrene | Artimos rašybos formos. |
+### 3.2. erg0205 – Eberhardo von Sayn ordino pusės aktas
 
-Lentelė rodo dokumentuose užrašytų formų palyginimą, o ne įrodytą fonologinę kaitą. Skirtumus galėjo lemti kopijavimas, raštininkų praktika, lotyniška fleksija ar skirtinga dokumentų tekstinė tradicija.
+- Herder-Institut: erg0205.
+- Data ir vieta: Goldingen, 1253-04-04.
+- Perdavimo grandinė: leidimo tekstas paremtas 1940 m. Senās Latvijas vēstures avoti Nr. 359, kuriame naudota XVI a. kopija; Herder-Institut apraše nurodoma XVI a. kopija ir vertimas.
+- Megowe vietovardžių sąrašai:
+  - I dalis: **Palange, Maitinite, Kaukis, Dwiristis, Dipie**;
+  - II dalis: **Neberge / Niberge, Lactifoine, Aggenine**;
+  - III dalis: **Matwa, Gorene**.
 
-## 4. Ką galima teigti
+Šaltinis: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
 
-1. **Megowe** yra paliudyta kaip atskira pietų Kuršo teritorinė žemė 1253 m. dalybų dokumentuose.
-2. 1253 m. balandžio ir liepos tekstuose prie Megowe pateikiami vietovių / valdų vardų sąrašai.
-3. **Palange / Palangen** yra dokumentuose užrašytos formos, svarbios Palangos vardo istorijai.
-4. Abiejų dokumentų formų palyginimas atskleidžia variantus, bet pats savaime neleidžia atkurti kuršių fonologijos ar gramatikos.
-5. Herder-Institut leidimo pastabose pabrėžiama, kad daugumos dokumentuose minimų vietų tapatybės nėra patikimai nustatytos; dalis vietų dabartinėje Lietuvos teritorijoje negali būti identifikuotos vien šio leidimo pagrindu.
+### 3.3. Balandžio 4 ar 5 d.?
 
-## 5. Ko negalima teigti
+Salys (1930, p. 150–151) pažymi, kad Bunge UB I, sp. 328 nurodyta **balandžio 5 d.**, tačiau, remdamasis Engelmann (Mitteilungen IX, p. 429, past. 227), tai laiko spaudos klaida. Herder-Institut abiejų aktų datą pateikia balandžio 4 d.; Bauer020 lotyniška formulė *II nonas Aprilis* taip pat reiškia balandžio 4 d.
+
+Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. registruojama kaip spaudos klaida, o ne lygiavertė alternatyvi data.
+
+## 4. 1253 m. liepos 20 d. – du susiję, atskiri aktai
+
+### 4.1. Bauer024 – Eberhardo von Sayn lotyniškas aktas
+
+- Herder-Institut: Bauer024.
+- Data ir vieta: Goldingen, 1253-07-20; formulė *terciodecimo kalendas Augusti*.
+- Perdavimo grandinė: notaro 1253 m. patvirtinta kopija, išlikusi apie 1400 m. nuoraše; GStAPK, XX. HA, OBA 20.
+- Vyskupo dalyje prie Megowe: **Mattwa, Gowrene**.
+- Ordino dalyje: **Palangen, Maytenite, Kankes, Dwiristes, Dupie**; kitoje dalyje – **Nebarge, Laxdine, Aggenie**.
+
+Šaltinis: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+
+### 4.2. Bauer025 – vyskupo Heinricho vokiškas atsakomasis aktas
+
+- Herder-Institut: Bauer025.
+- Data: 1253 m. liepos 20 d.
+- Perdavimo grandinė: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; taip pat nurodomas XV a. pergamentinis nuorašas.
+- Teritorijos pavadinimas įžangoje: **Megowen**.
+- Vyskupo dalyje: **Matwa, Govrene**.
+- Ordino dalyje: **Palanghen, Maytenite, Kaukis, Dwiristen, Dupie**; kitoje dalyje – **Nebarge, Laxdine, Aggenine**.
+
+Šaltinis: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+
+**Svarbu:** Bauer024 ir Bauer025 yra du atskiri, susiję dokumentai. Bauer025 forma **Megowen** paliudyta XIV a. vokiško vertimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje.
+
+## 5. Vietovardžių formų palyginimas
+
+| Vardas / grupė | Bauer020, 1253-04-04 | erg0205, 1253-04-04 | Bauer024, 1253-07-20 | Bauer025, 1253-07-20 |
+|---|---|---|---|---|
+| Žemės vardas | Megowe | Megowe | Megowe | Megowen |
+| Palangos forma | Palange | Palange | Palangen | Palanghen |
+| Maytenite grupė | Maytinite | Maitinite | Maytenite | Maytenite |
+| Kaukis grupė | Kaukis | Kaukis | Kankes | Kaukis |
+| Dwiristis grupė | Dwyristis | Dwiristis | Dwiristes | Dwiristen |
+| Dupie | Dupie | Dipie | Dupie | Dupie |
+| Nebarge grupė | Nebarge | Neberge / Niberge | Nebarge | Nebarge |
+| Lazdininkų grupė | Lachsdine | Lactifoine | Laxdine | Laxdine |
+| Aggenyne grupė | Aggenyne | Aggenine | Aggenie | Aggenine |
+| Matwa grupė | Matwa | Matwa | Mattwa | Matwa |
+| Gourene grupė | Gourene | Gorene | Gowrene | Govrene |
+
+Lentelė rodo tik dokumentų leidimuose pateiktas formas. Ji **neįrodo** fonologinės kaitos. Skirtumus galėjo lemti raštininkai, kopijų tradicija, kalba (lotynų / vidurinioji žemutinė vokiečių), linksniavimas ir kritinio leidimo redakciniai sprendimai.
+
+## 6. Ką galima teigti
+
+1. Mėguvos teritorijos vardas **Megowe** paliudytas 1253 m. dalybų dokumentuose.
+2. 1253 m. balandžio 4 d. dokumentų poroje yra trys Megowe vietovių grupės; liepos 20 d. aktuose jos vėl pateikiamos, bet su tekstiniais variantais.
+3. **Palange / Palangen / Palanghen** yra ankstyvos dokumentinės Palangos vardo formos.
+4. **Megowen** paliudyta vokiškoje Bauer025 perdavimo tradicijoje.
+5. Dokumentų formų palyginimas savaime neleidžia atkurti kuršių fonologijos ar gramatikos.
+6. Herder-Institut komentare nurodoma, kad daugelio vietų dabartinė lokalizacija nėra patikimai nustatyta; vietovardžių sąrašo negalima automatiškai perkelti į dabartinį žemėlapį.
+
+## 7. Ko negalima teigti
 
 - Kad visi sąraše esantys vietovardžiai yra kuršiškos kilmės.
 - Kad *Palange* automatiškai įrodo dabartinio Palangos vardo etimologiją.
 - Kad *Kaukis* ir *Kankes* yra tas pats vardas.
 - Kad rašybos skirtumai tiksliai atspindi tarminį tarimą.
-- Kad *terras incultas* reiškia, jog teritorijoje nebuvo žmonių. Leidimo komentaras atkreipia dėmesį į terminų ir pietų Kuršo administracinės padėties interpretacijų diskusiją.
+- Kad *terras incultas* reiškia, jog teritorijoje nebuvo žmonių.
 
-## 6. Kitas tyrimo žingsnis
+## 8. Kitas tyrimo žingsnis
 
-1. Patikrinti 1252 m. sutarties, kurioje pirmą kartą minima Megowe, kritinį leidimą ir tikslią originalią formą.
-2. Palyginti 1253 m. balandžio ir liepos aktus su jų rankraštiniais / kopijų variantais.
-3. Kiekvieną vardą įtraukti į atskirą vietovardžių registrą tik su šaltinio data, dokumento forma, variantais ir lokalizacijos patikimumu.
-4. Ieškoti vėlesnių 14–16 a. dokumentų, kuriuose tie patys vardai galėtų būti atpažįstami.
+1. Tikrinti originalų 1252-07-29 pergamentą, ypač *Megowwe / Megouwe* raidžių seką.
+2. Patikrinti 1252 m. vyskupo atsakomojo akto datavimo formulę ir Bunge p. 298.
+3. Palyginti visus 1253 m. dokumentų variantų aparatus.
+4. Kiekvieną vietovardį registruoti atskirai, su visais variantais, šaltinio data ir lokalizacijos patikimumu.
+5. Ieškoti 14–16 a. dokumentų, kuriuose tie patys vardai galėtų būti atpažįstami.
 
 ## Šaltiniai
 
-- Herder-Institut, *Kurländische Güterurkunden*, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
-- Herder-Institut, *Kurländische Güterurkunden*, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
-- Visuotinė lietuvių enciklopedija, „Mėguva“ (1252 m. paminėjimo kontekstui): https://www.vle.lt/straipsnis/meguva/
+- Herder-Institut, Bauer020, 1253-04-04: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51
+- Herder-Institut, erg0205, 1253-04-04: https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1132
+- Herder-Institut, Bauer024, 1253-07-20: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=61&typ=
+- Herder-Institut, Bauer025, 1253-07-20: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
+- Salys, Antanas. *Die žemaitischen Mundarten* (1930), p. 150–151, 158; reprodukcija: https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- Bezzenberger, August. (1894). „Bemerkungen zu dem Werke von A. Bielenstein über die Geographie des Lettenlandes“, *Magazin*, Bd. XIX, St. III, p. 95–96: https://dom.lndb.lv/data/obj/file/16678932.pdf
 
+## Išsamus šaltinių auditas
 
-## Ankstesni 1252 m. liudijimai
-
-Atskiras tyrimo failas [1252 m. Megowe paminėjimai](1252-megowe-attestations.md) nustato, kad ankstyviausias šiame projekte patikrintas liudijimas yra **Megowwe / Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte (Bezzenbergerio originalo skaitymas / Herder-Institut transkripcija). 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama **Megowe** (vėlyvesnio vokiško vertimo tradicija). 1252 m. balandžio 19 d. patikrintame akte šio vietovardžio nėra.
-
-
-## 7. Papildomas 1253 m. liepos 20 d. vyskupo atsakomasis aktas (Bauer025)
-
-Anksčiau šiame faile išsamiai aptartas Eberhardo von Sayn aktas **Bauer024** (lotyniškas tekstas, notaro patvirtinta 1253 m. kopija, išlikusi apie 1400 m. nuoraše). Tačiau egzistuoja ir susijęs Kuršo vyskupo atsakomasis aktas **Bauer025**:
-
-- Herder-Institut įrašas: https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=65&typ=zusatz&varianten=1
-- Data: 1253 m. liepos 20 d.
-- Teksto pagrindas: A. Bauerio nuorašas iš XIV a. vokiško vertimo Goldingeno kopialinėje knygoje; tai nėra lotyniškas originalo tekstas.
-- Vokiškame tekste teritorijos vardas pateikiamas kaip **Megowen**.
-- To paties dokumento variantų aparate nurodomos formos **Megowe (Megowen)** ir **Megowen**; prie vietovių pateikiama **Palanghen**, Maytenite, Kaukis, Dwiristen, Dupie, o kitoje dalyje – Nebarge, Laxdine, Aggenine.
-
-Taigi Megowen nėra vien Salio vėliau paminėta forma: ji paliudyta ir 1253 m. liepos 20 d. vokiškoje dokumento perdavimo tradicijoje. Tačiau jos kalbinė vertė turi būti vertinama atsižvelgiant į tai, kad tai XIV a. vertimas / kopialinė tradicija.
-
-**Svarbus atskyrimas:** Bauer024 (Eberhardo von Sayn lotyniškas aktas) ir Bauer025 (vyskupo vokiškas atsakomasis aktas) yra du atskiri, susiję dokumentai. Jų tekstų formų negalima sujungti į vieną tariamą originalo transkripciją.
+Žr. docs/full-source-audit-2026-12-20.md.
