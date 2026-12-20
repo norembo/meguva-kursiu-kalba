@@ -39,7 +39,7 @@ Vokiškoje XIV a. vertimo tradicijoje randama forma **Megowe**. Herder-Institut 
 ### 1253 m. dalybų dokumentai
 
 - 1253-04-04 yra du atskiri susiję aktai: Bauer020 (vyskupo Heinricho) ir erg0205 (Eberhardo von Sayn ordino pusės).
-- 1253-07-20 taip pat yra du atskiri susiję aktai: Bauer024 (Eberhardo von Sayn lotyniškas aktas) ir Bauer025 (vyskupo Heinricho vokiškas atsakomasis aktas).
+- 1253-07-20 Bauer024 (Eberhardo von Sayn lotyniškas aktas) turi aiškią datavimo formulę. Susijusio Bauer025 (vyskupo Heinricho vokiško atsakomojo akto) Herder antraštėje data pateikta [1253-07-20], bet išlikusio teksto pabaiga *in deme oysten maende* reiškia rugpjūčio mėnesį. Bauer025 tiksli data lieka neišspręsta.
 - Šiuose dokumentuose paliudytos formos **Megowe** ir vokiškoje Bauer025 vertimo tradicijoje **Megowen**.
 - 1253-04-04 aktų vietovardžių sąrašuose randama **Palange**, o liepos 20 d. aktuose – **Palangen / Palanghen**.
 - Bunge leidinio sp. 328 nurodyta 1253-04-05 data, pagal Salio nurodytą Engelmann pastabą, yra spaudos klaida; dokumentų data – 1253-04-04.
@@ -114,3 +114,6 @@ Pagrindinė dokumentacijos kalba – lietuvių.
 ## Netiesioginiai duomenys iš lyvių kalbos
 
 Pridėtas [Vaba 2014 tyrimo registras](docs/indirect-livonian-evidence.md). Jame atskirai dokumentuojami galimi kuršių fonetikos, vietovardžių darybos ir leksikos pėdsakai Kuršo lyvių kalboje. Šios formos nėra įtraukiamos į senosios kuršių kalbos žodyną, nes tai netiesioginiai kontaktų duomenys.
+
+
+**Nauja tekstologinė pastaba:** Bauer025 Herder-Institut antraštėje datuojamas [1253-07-20], tačiau teksto pabaigos *in deme oysten maende* yra viduramžių žemutinės vokiečių kalbos rugpjūčio mėnesio pavadinimas (EWA, „ougusto“). Todėl Bauer025 tiksli data paliekama neišspręsta. Išsamiau – [pilname audite](docs/full-source-audit-2026-12-20.md).
