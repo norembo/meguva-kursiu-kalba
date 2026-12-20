@@ -14,9 +14,9 @@ Koks yra ankstyviausias patikimai patikrintas Mėguvos paminėjimas, kokios form
 
 Herder-Institut pateiktoje lotyniško teksto transkripcijoje skaitome **Megouwe**: *de terris iam incultis, videlicet Ceclis, Megouwe, Pilsaten et Dovzare...*
 
-Tačiau A. Salys 1930 m. disertacijoje, cituodamas Bunge leidimą (*BU I*, p. 295), šią vietą pateikia kaip **Negouwe**. Tai tikras tekstologinis neatitikimas tarp dviejų publikuotų teksto pateikimų. Herder-Institut įrašo variantų / komentarų vaizde pateikiama pagrindinė forma Megouwe, bet šiame skaitmeniniame vaizde nepateikiama aiški alternatyva Negouwe. Todėl projekto registre abi formas būtina rodyti su šaltinio nuoroda, o ne tyliai pasirinkti vieną.
+Svarbiausią neatitikimą išsprendžia A. Salys (1930, p. 245–246, pastaba): jis aiškiai rašo, kad Bunge spaudinyje (*UB I*, Nr. 236, sp. 295) klaidingai buvo išspausdinta **Negowwe**, o Karaliaučiaus archyve saugomas originalas turi **Megowwe**. Taigi originalo pradžia yra **M-**, ne **N-**. Salys šią pastabą pateikia kaip savo originalo patikrinimo rezultatą.
 
-Dokumento originalas yra išlikęs, bet mūsų naudojamas tekstas vis tiek yra redakcinė transkripcija. Galutiniam raidės M / N patikrinimui reikia tiesiogiai peržiūrėti pergamentą arba kritinio leidimo aparatą.
+Lieka ortografinis klausimas: Salys perskaito originalą kaip **Megowwe**, o Herder-Institut transkripcija pateikia **Megouwe**. Kol nepalygintas originalaus pergamento vaizdas, projekte išsaugome abi redakcines transkripcijas ir nurodome, kad jos remiasi tuo pačiu originalu.
 
 ## 2. 1252 m. rugpjūčio 1 d. – Kuršo vyskupo atsakomasis aktas
 
@@ -41,7 +41,7 @@ Patikrintame lotyniškame tekste **Megowe / Megouwe neminima**. Dokumentas susij
 ## 4. Ką galime teigti
 
 1. Ankstyviausias šiame projekte patikrintas Mėguvos vardo dokumentas yra 1252 m. liepos 29 d. Eberhardo von Sayn aktas.
-2. Herder-Institut transkripcija pateikia **Megouwe**, o Salys, cituodamas Bunge leidimą, – **Negouwe**. Šis neatitikimas dar neišspręstas.
+2. Salys nurodo, kad originali forma buvo **Megowwe**, o Bunge spaudinyje klaidingai išspausdinta **Negowwe**. Herder-Institut transkribuoja **Megouwe**; skirtumas *ww / uw* dar tikrintinas pagal pergamento vaizdą.
 3. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte Herder-Institut transkribuoja **Megowe**, tačiau tekstas išlikęs per apie 1340 m. vokišką vertimą.
 4. Salys tą atsakomąjį aktą datuoja rugpjūčio 12 d.; datų skirtumas dar neišspręstas.
 5. „Ankstyviausias patikrintas šiame projekte“ nereiškia, kad garantuotai nėra ankstesnio paminėjimo dar nepatikrintame archyve ar dokumentų leidime.
@@ -49,7 +49,7 @@ Patikrintame lotyniškame tekste **Megowe / Megouwe neminima**. Dokumentas susij
 ## Šaltiniai
 
 - Herder-Institut, erg0203, 1252-07-29: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=1130
-- Salys, Antanas. *Die žemaitischen Mundarten*, 1930, p. 150 (perspausdinta / perfotografuota: *Raštai IV*, 1992, PDF p. 149): https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
+- Salys, Antanas. *Die žemaitischen Mundarten*, 1930, p. 245–246 (vidinė puslapių numeracija; originalus leidinys *Tauta ir žodis* VI, p. 173–314): https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf
 - Herder-Institut, Bauer013a, 1252-08-01: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=24
 - Salys, Antanas. *Die žemaitischen Mundarten*, 1930, p. 150; nurodo 1252-08-12 ir BU I, p. 298.
 - Herder-Institut, Bauer013, 1252-04-19: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=18
