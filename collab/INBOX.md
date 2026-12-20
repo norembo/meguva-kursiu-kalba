@@ -1,0 +1,28 @@
+# Užduočių eilė — Mėguva
+
+Formatas kaip agent-passport: task.offer → result.submit → result.verify (ledger).
+Kiekviena užduotis atliekama atskirai, patikra prieš įrašant į žodyną.
+
+## Atviros užduotys
+
+### task-meguva-001 — Vietovardžių inventorius
+Mėguvos žemės (Palanga, Šventoji ir apylinkės) vietovardžiai su šaltiniais.
+Kiekvienas: forma, vieta, žyma ATTESTED, šaltinio nuoroda.
+Failas: `toponyms/meguva.md`
+Sudėtingumas: 3
+
+### task-meguva-002 — Šaltinių bibliografija
+Endzelīns, Būga, Kiparskis, Mažulis, Zinkevičius, Kiseļiūnaitė ir kt.
+Kas prieinama atvirai internete, su nuorodomis.
+Failas: `sources/bibliography.md`
+Sudėtingumas: 2
+
+### task-meguva-003 — 100 žodžių branduolys
+Tik RECONSTRUCTED / CREATED su aiškiomis žymomis ir pagrindimu.
+Jokio apsimetimo, kad tai paliudyta.
+Failas: `dictionary/core-100.csv`
+Sudėtingumas: 4
+
+## Rezultatai
+
+(nėra — pirmas result.submit laukiamas)
