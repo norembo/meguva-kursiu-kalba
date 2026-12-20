@@ -105,3 +105,10 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 20. **Kabelka, Jonas. (1982).** *Baltų filologijos įvadas.* Vilnius: Mokslas, p. 68.  
     https://tautosmenta.lt/wp-content/uploads/lituanistika/Kabelka_1982_LT.pdf  
     Pateikia Mėguvos / Mėgavos pavadinimo variantus (Megowe, Megowen, Negouwe) ir priskiria vardą kuršiškam sluoksniui, tačiau šiame fragmente nepateikia pačios šaknies etimologijos. Tai vėlesnė mokomoji sintezė, ne pirminis dokumentas.
+
+
+## Tekstologinė korekcija: 1252 m. forma ir Salio galūnės analizė
+
+A. Salys (1930, p. 245–246, pastaba) aiškiai nurodo, kad Bunge 1252-07-29 akto spaudinyje buvo klaidingai išspausdinta **Negowwe**, o Karaliaučiaus archyvo originale yra **Megowwe**. Todėl ankstesnis projekto teiginys, kad pats Salys citavo Negouwe kaip autentišką formą, buvo netikslus. Herder-Institut skaitmeninė transkripcija pateikia **Megouwe**; skirtumas tarp *Megowwe* ir *Megouwe* dar tikrintinas pagal originalo vaizdą.
+
+Taip pat atšaukiame ankstesnį teiginį, kad Salys siūlė **-uva** priesagą. Jo tekste Megowe galūnė lyginama su Bandowe, Letthovia, Nadrovia, Scalovia, Tolowa, Babutua, Pelkua ir Osua. Salys pažymi, kad aiškinimas „vandenys“ neturi įrodymo. Jis rašo, kad Megowe priskyrimas lietuvių, o ne latvių kalbai nėra būtinas, bet galimas. Tiksli šaknies etimologija lieka nežinoma.
