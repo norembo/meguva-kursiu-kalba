@@ -84,3 +84,14 @@ Prie kiekvieno žodyno ar vietovardžio įrašo nurodyti tikslų bibliografinį 
 16. **Herder-Institut.** *Kurländische Güterurkunden*, Bauer013, susitarimas dėl Kuršo valdų ir miestų teisių, 1252-04-19.  
     https://dbs.herder-institut.de/en/document-text/?lang=en&nr=18  
     Patikrintame lotyniškame tekste Mėguvos vardas neminimas. Įtrauktas kaip neigiama patikra, kad chronologija nebūtų grindžiama vien dokumento tema.
+
+
+## 1291 m. ir Mėguvos vardo etimologija
+
+17. **Herder-Institut.** *Kurländische Güterurkunden*, erg0141, Kuršo vyskupijos žemių dalybų aktas, Memelis, 1291-01-06.  
+    https://dbs.herder-institut.de/urkundentext/?lang=de&nr=1049  
+    Lotyniškame tekste vardas **Megowe** dar kartą paliudytas. Leidimo aprašas remiasi *Preußisches Urkundenbuch* 1,2, Nr. 571 ir nurodo XVI a. pradžios kopialinės knygos kopiją.
+
+18. **Salys, Antanas.** *Die žemaitischen Mundarten*, I dalis (1930), skyrius „Das kurische Zemaiten“, poskyris „Megowe“. Perspausdinta / reprodukuota leidinyje *Raštai IV: Lietuvių kalbos tarmės*, Roma, 1992, PDF p. 172.  
+    https://tautosmenta.lt/wp-content/uploads/lituanistika/Salys_1992_LT.pdf  
+    Aptaria formas Megouwe, Megowe, Megowen ir siūlo vietovardžių darybai būdingą -uva priesagą. Tai etimologinė hipotezė, ne galutinai įrodyta kilmė.
