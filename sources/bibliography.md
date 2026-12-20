@@ -26,6 +26,13 @@ Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal pat�
 - Grunau „Tėve mūsų“ tekstas — ginčytinas; nenaudoti kaip patikimo xcu teksto be atskiros kritinės analizės.
 
 
+## Pirminiai 1252–1253 m. kuršių žemių dokumentai
+- Herder-Institut, *Kurländische Güterurkunden*, Bauer013a, 1252-08-01, Kuršo vyskupo aktas dėl Memelio pilies statybos finansavimo. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=23. Paliudija teritorijos vardą Megowe.
+- Herder-Institut, *Kurländische Güterurkunden*, Bauer020, 1253-04-04, Kuršo vyskupo žemių dalybų aktas. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51.
+- Herder-Institut, *Kurländische Güterurkunden*, erg0205, 1253-04-04, Eberhardo von Sayn kontraktas / Ordino pusės liudytojas; redakcija pagal 1940 m. leidimą, paremtą XVI a. kopija. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=1133&typ=zusatz&varianten=1.
+- Herder-Institut, *Kurländische Güterurkunden*, Bauer024, 1253-07-20, Ordino pusės žemių dalybų aktas. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=61&typ=.
+- Herder-Institut, *Kurländische Güterurkunden*, Bauer025, 1253 m. dalybų akto vėlesnė žemutinės vokiečių kalbos vertimo tradicija. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=65&typ=zusatz.
+
 ## Kuršiško substrato tyrimai šiaurės žemaičių tarmėje
 - Pakalniškienė, D.; Lubienė, J. (2018). „Šiaurės žemaičių kūno dalių pavadinimai. Kuršiškasis pėdsakas?“ In: *Vakarykščio pasaulio atgarsiai*, p. 40–49. https://www.lituanistika.lt/content/80188. Substrato hipotezių tyrimas; atskiros tarmės leksemos nėra automatiniai xcu paliudijimai.
 - Lubienė, J.; Pakalniškienė, D. (2025). *Šiaurės žemaičių patarmės somatonimai*. D. 1: *Galūnių pavadinimai: paplitimas, semantika, konceptualieji požymiai*. Klaipėda: Klaipėdos universiteto leidykla. https://biblioteka.lt/klaipedos-knyga/nominantes/siaures-zemaiciu-patarmes-somatonimai/. Tarmės duomenų ir geografijos šaltinis, ne savaiminis kuršiškos kilmės įrodymas.
