@@ -20,7 +20,7 @@ Kiekvienam vietovardžiui registruoti:
 
 ## Pirmas patikrintas istorinis orientyras
 
-Visuotinė lietuvių enciklopedija nurodo, kad Mėguva pirmą kartą paminėta 1252 m. dokumente (lot. / vok. forma Megowe) ir kad jai priklausė Palanga, Šventoji bei Kretinga. Tai yra istorinės žemės pavadinimo paliudijimas, bet ne įrodymas, kad pats vardas Mėguva yra skaidriai išaiškintos kuršiškos kilmės žodis.
+Visuotinė lietuvių enciklopedija nurodo, kad Mėguva pirmą kartą paminėta 1252 m. dokumente ir kad jai priklausė Palanga, Šventoji bei Kretinga. Tikslinant konkrečias formas, 1252-07-29 Eberhardo von Sayn akto originalo skaitymą **Megowwe** nurodo Bezzenbergeris (1894), Herder-Institut transkribuoja **Megouwe**, o vyskupo atsakomojo akto XIV a. vokiško vertimo tradicijoje paliudyta **Megowe**. Tai yra istorinės žemės vardo paliudijimai, bet ne įrodymas, kad pats vardas turi galutinai išaiškintą kuršišką etimologiją.
 
 V. Žulkus aptaria 1252–1253 m. dokumentuose minimų gyvenviečių vardus, įskaitant Palangos formą Palange / Palanghen. Šias formas būtina tikrinti pagal kritinius dokumentų leidimus ir originalių dokumentų transkripcijas.
 
