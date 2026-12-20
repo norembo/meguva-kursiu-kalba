@@ -139,3 +139,18 @@ Išsamus dokumentų perdavimo grandinių ir datų auditas: [docs/full-source-aud
 
 - **Kiseliūnaitė, Dalia. (2022).** *Kuršių nerijos kuršininkų kalba. I dalis: Fonetika ir fonologija.* Vilnius: Lietuvių kalbos institutas. DOI: https://doi.org/10.35321/e-pub.41.kursininku-kalba-I-dalis.  
   Aprašo vėlesnį Kuršių nerijos baltų geolektą, kurio ištakos siejamos su iš Kuršo atvykusių kolonistų dialektais; šis šaltinis naudojamas kuršininkų kalbos atskyrimui nuo XIII a. senosios kuršių kalbos.
+
+
+## Leksinių substrato kandidatų šaltiniai
+
+- **Vitkauskas, Vytautas. (1966).** „Apie kai kurių žemaitiškų žodžių vartojimą“, *Lietuvių kalbotyros klausimai* VII, p. 155–169. Skaitmeninis tekstas: https://journals.lki.lt/actalinguisticalithuanica/article/download/1884/1985  
+  Pateikia cỹrulis / cyrulỹs, kūlis, pylė, pūrai vartojimo arealus, variantus ir kilmės argumentus. Autorius cyrulis ir pylė sieja su kuršių pėdsakais, kūlio kilmę laiko galima, o pūrai – tikėtinu kuronizmu; kiekvienam atvejui pateikia skirtingo stiprumo argumentus.
+
+- **Visuotinė lietuvių enciklopedija.** „Kalbos reliktai“: https://www.vle.lt/straipsnis/kalbos-reliktai/  
+  Cỹrulis / cyrulỹs, kūlis ir pỹlė įvardijami kaip galimai iš kuršių paveldėti žemaičių tarmių substrato elementai.
+
+- **Mažosios Lietuvos enciklopedija.** „Kuršių kalba“: https://www.mle.lt/straipsniai/kursiu-kalba  
+  Tarp kuronizmų išvardija cyrulis, pylė, kūlis ir pūrai. Tai enciklopedinė sintezė, todėl žodžių etimologijos tikrinamos pagal specializuotus dialektologinius darbus.
+
+- **Mažosios Lietuvos enciklopedija.** „cyrulis“: https://www.mle.lt/straipsniai/cyrulis  
+  Nurodo cỹrulis „vieversys“ Klaipėdos ir Kuršių marių apylinkių šnektoje.
