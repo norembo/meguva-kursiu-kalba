@@ -96,8 +96,8 @@ Pradinis žodynas sąmoningai tuščias: [dictionary/entries.json](dictionary/en
 1. Sutikrinti 1252-07-29 pergamento vaizdą ir *Megowwe / Megouwe* raidžių seką.
 2. Patikrinti 1252 m. vyskupo atsakomojo akto datavimo formulę ir Bunge *UB* I, p. 298.
 3. Patikrinti visų 1253 m. dokumentų variantų aparatus ir vietovardžių formas.
-4. Tikslinti Mėguvos vietovardžių lokalizacijas pagal vėlesnius dokumentus, archeologiją ir istorinę geografiją.
-5. Tikrinti kiekvieno leksinio kandidato arealą, ankstyviausius užrašymus ir konkuruojančias etimologijas.
+5. Tikslinti Mėguvos vietovardžių lokalizacijas pagal vėlesnius dokumentus, archeologiją ir istorinę geografiją.
+6. Tikrinti kiekvieno leksinio kandidato arealą, ankstyviausius užrašymus ir konkuruojančias etimologijas.
 
 ## Bibliografijos atramos
 
