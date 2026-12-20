@@ -88,13 +88,13 @@ Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. regist
 
 Šaltinis: https://dbs.herder-institut.de/en/document-text/?lang=en&nr=65
 
-**Svarbu:** Bauer024 ir Bauer025 yra du atskiri, susiję dokumentai. Bauer025 forma **Megowen** paliudyta XIV a. vokiško vertimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje.
+**Svarbu:** Bauer024 ir Bauer025 yra du atskiri, susiję dokumentai. Bauer025 pagrindiniame tekste forma **Megowen**, o variacijų liudijime C (OF 72b) pateikta **Megowe**. Ši forma paliudyta vokiško vertimo perdavimo tradicijoje, ne lotyniško XIII a. originalo tiesioginėje rašyboje. C liudijimas pažeistas vandens, jo data prieinamoje pastaboje nenurodyta.
 
 ## 5. Vietovardžių formų palyginimas
 
 | Vardas / grupė | Bauer020, 1253-04-04 | erg0205, 1253-04-04 | Bauer024, 1253-07-20 | Bauer025, 1253-07-20 |
 |---|---|---|---|---|
-| Žemės vardas | Megowe | Megowe | Megowe | Megowen |
+| Žemės vardas | Megowe | Megowe | Megowe | Megowen (C: Megowe) |
 | Palangos forma | Palange | Palange | Palangen | Palanghen |
 | Maytenite grupė | Maytinite | Maitinite | Maytenite | Maytenite |
 | Kaukis grupė | Kaukis | Kaukis | Kankes | Kaukis |
@@ -102,9 +102,9 @@ Projekto standartinė data: **1253-04-04**. Bunge sp. 328 balandžio 5 d. regist
 | Dupie | Dupie | Dipie | Dupie | Dupie |
 | Nebarge grupė | Nebarge | Neberge / Niberge | Nebarge | Nebarge |
 | Lazdininkų grupė | Lachsdine | Lactifoine | Laxdine | Laxdine |
-| Aggenyne grupė | Aggenyne | Aggenine | Aggenie | Aggenine |
-| Matwa grupė | Matwa | Matwa | Mattwa | Matwa |
-| Gourene grupė | Gourene | Gorene | Gowrene | Govrene |
+| Aggenyne grupė | Aggenyne | Aggenine | Aggenie | Aggenine (C: Aggemine) |
+| Matwa grupė | Matwa | Matwa | Mattwa | Matwa (C: Matwa) |
+| Gourene grupė | Gourene | Gorene | Gowrene | Govrene (C: Gowrene) |
 
 Lentelė rodo tik dokumentų leidimuose pateiktas formas. Ji **neįrodo** fonologinės kaitos. Skirtumus galėjo lemti raštininkai, kopijų tradicija, kalba (lotynų / vidurinioji žemutinė vokiečių), linksniavimas ir kritinio leidimo redakciniai sprendimai.
 
