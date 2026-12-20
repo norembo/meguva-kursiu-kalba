@@ -54,4 +54,9 @@ Projektas pradėtas. Pirmasis šaltinių patikros etapas atliktas; toliau pleči
 
 Sukurtas `docs/1252-1253-documentary-record.md`: užfiksuoti 1253 m. balandžio 4 d. ir liepos 20 d. Kuršo dalybų aktai, jų Megowe vietovardžių sąrašai ir formų palyginimas. Dokumentuose paliudyta forma **Palange / Palangen**. Tai svarbus Palangos vardo istorijos liudijimas, bet dar ne galutinis etimologinis įrodymas. Šaltinių leidimo pastabos įspėja, kad daugelio vietų lokalizacija nėra nustatyta.
 
+
+## 1252 m. dokumentų patikra
+
+Ankstyviausias šiame projekte tiesiogiai patikrintas Mėguvos vardo liudijimas – **Megouwe**, 1252 m. liepos 29 d. Eberhardo von Sayn akte. Leidimo apraše nurodytas originalus pergamentas. 1252 m. rugpjūčio 1 d. vyskupo atsakomajame akte randama forma **Megowe**, tačiau tekstas perduotas per apie 1340 m. vokišką vertimą. 1252 m. balandžio 19 d. aktas Mėguvos nemini. Išsamiau: `docs/1252-megowe-attestations.md`.
+
 Pagrindinė dokumentacijos kalba – lietuvių.
