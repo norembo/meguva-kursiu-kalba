@@ -37,3 +37,17 @@ Tai tyrimo objektai, o ne teiginys apie jų kuršišką kilmę:
 ## Taisyklė
 
 Joks vietovardis nebus pažymėtas kaip kuršiškas, kol nebus pateiktas konkretus mokslinis etimologijos šaltinis ir patikrintos alternatyvos.
+
+
+## 1253 m. dokumentuose paliudyti Mėguvos vietovardžiai
+
+Herder-Institut skaitmeniniame Kuršo dokumentų leidime pateikiami du 1253 m. dalybų aktai. Juose teritorija vadinama **Megowe**.
+
+- 1253-04-04 (Bauer020): Palange, Maytinite, Kaukis, Dwyristis, Dupie; Nebarge, Lachsdine, Aggenyne; Matwa, Gourene.
+- 1253-07-20 (Bauer024): Mattwa, Gowrene; Palangen, Maytenite, Kankes, Dwiristes, Dupie; Nebarge, Laxdine, Aggenie.
+
+Ypač svarbios formos **Palange** ir **Palangen**. Jos yra ankstyvi dokumentiniai Palangos vardo formos liudijimai. Tačiau vien forma neatskleidžia vardo etimologijos ir neleidžia automatiškai priskirti jo konkrečiai kalbai.
+
+**Lokalizacijos apribojimas:** Herder-Institut leidimo komentare nurodoma, kad daugelio 1253 m. dokumentuose minimų vietų tapatybės nėra patikimai nustatytos; dalies dabartinėje Lietuvoje esančių vietų lokalizacija šio leidimo rėmuose negalima. Todėl sąrašo vardų nesiejame su šiuolaikiniais kaimais be atskiro įrodymo.
+
+Išsamus tekstų ir formų palyginimas: [1252–1253 m. Mėguvos dokumentiniai duomenys](1252-1253-documentary-record.md).
