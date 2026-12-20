@@ -27,7 +27,7 @@ Būsena: pradinė bibliografija; kiekvieną teiginį būtina tikrinti pagal pat�
 
 
 ## Pirminiai 1252–1253 m. kuršių žemių dokumentai
-- Herder-Institut, *Kurländische Güterurkunden*, Bauer013a, 1252-08-01, Kuršo vyskupo aktas dėl Memelio pilies statybos finansavimo. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=23. Paliudija teritorijos vardą Megowe.
+- Herder-Institut, *Kurländische Güterurkunden*, Bauer013a, 1252-08-01, Kuršo vyskupo aktas dėl Memelio pilies statybos finansavimo. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=23. Transkripcijoje *Megowe* pateikta laužtiniuose skliaustuose kaip redakcinis papildymas; nelaikyti tiesioginiu šio vardo paliudijimu.
 - Herder-Institut, *Kurländische Güterurkunden*, Bauer020, 1253-04-04, Kuršo vyskupo žemių dalybų aktas. https://dbs.herder-institut.de/en/document-text/?lang=en&nr=51.
 - Herder-Institut, *Kurländische Güterurkunden*, erg0205, 1253-04-04, Eberhardo von Sayn kontraktas / Ordino pusės liudytojas; redakcija pagal 1940 m. leidimą, paremtą XVI a. kopija. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?nr=1133&typ=zusatz&varianten=1.
 - Herder-Institut, *Kurländische Güterurkunden*, Bauer024, 1253-07-20, Ordino pusės žemių dalybų aktas. https://dbs.herder-institut.de/kurlaendische-gueterurkunden/urkundentext/?anmerkungen=1&nr=61&typ=.
